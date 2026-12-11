@@ -3,7 +3,7 @@
   "areas": [
     {
       "area": "Board hardware",
-      "jobs": 44,
+      "jobs": 45,
       "avg_match": 72
     },
     {
@@ -115,9 +115,9 @@
     {
       "skill": "EMI / EMC",
       "area": "Board hardware",
-      "jobs": 25,
+      "jobs": 26,
       "my_level": 2,
-      "priority": 8.3
+      "priority": 8.7
     },
     {
       "skill": "UVM",
@@ -134,14 +134,14 @@
       "priority": 8.0
     },
     {
-      "skill": "PCB design",
+      "skill": "Power electronics",
       "area": "Board hardware",
-      "jobs": 22,
+      "jobs": 23,
       "my_level": 2,
-      "priority": 7.3
+      "priority": 7.7
     },
     {
-      "skill": "Power electronics",
+      "skill": "PCB design",
       "area": "Board hardware",
       "jobs": 22,
       "my_level": 2,
@@ -190,6 +190,13 @@
       "priority": 6.0
     },
     {
+      "skill": "Serial protocols",
+      "area": "Embedded",
+      "jobs": 18,
+      "my_level": 2,
+      "priority": 6.0
+    },
+    {
       "skill": "ML / AI accelerators",
       "area": "ML hardware",
       "jobs": 6,
@@ -197,18 +204,11 @@
       "priority": 6.0
     },
     {
-      "skill": "Serial protocols",
-      "area": "Embedded",
-      "jobs": 17,
-      "my_level": 2,
-      "priority": 5.7
-    },
-    {
       "skill": "Microcontrollers",
       "area": "Embedded",
-      "jobs": 17,
+      "jobs": 18,
       "my_level": 2,
-      "priority": 5.7
+      "priority": 6.0
     },
     {
       "skill": "TCL",
@@ -283,7 +283,7 @@
     {
       "skill": "Schematic design",
       "area": "Board hardware",
-      "jobs": 38,
+      "jobs": 39,
       "my_level": 3,
       "priority": 0.0
     },
@@ -297,14 +297,14 @@
     {
       "skill": "Analog circuits",
       "area": "Board hardware",
-      "jobs": 6,
+      "jobs": 7,
       "my_level": 3,
       "priority": 0.0
     },
     {
       "skill": "Circuit simulation",
       "area": "Board hardware",
-      "jobs": 10,
+      "jobs": 11,
       "my_level": 3,
       "priority": 0.0
     },
@@ -563,8 +563,8 @@
     {
       "company": "asteralabs",
       "title": "Principal Physical Design Engineer",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4746472005",
+      "location": "Ahmedabad, Gujarat, India",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4742864005",
       "skills": [
         "Verilog",
         "SystemVerilog",
@@ -583,8 +583,8 @@
     {
       "company": "asteralabs",
       "title": "Principal Physical Design Engineer",
-      "location": "Ahmedabad, Gujarat, India",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4742864005",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4746472005",
       "skills": [
         "Verilog",
         "SystemVerilog",
@@ -941,6 +941,23 @@
       ],
       "match": 30,
       "area": "Digital design"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior Engineer -  Hardware (Audio Power Amplifier)",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166652948-senior-engineer-hardware-audio-power-amplifier-",
+      "skills": [
+        "Schematic design",
+        "Analog circuits",
+        "Power electronics",
+        "EMI / EMC",
+        "Circuit simulation",
+        "Microcontrollers",
+        "Serial protocols"
+      ],
+      "match": 81,
+      "area": "Board hardware"
     },
     {
       "company": "BoschGroup",
