@@ -1,0 +1,1697 @@
+{
+  "updated": "2026-12-11",
+  "areas": [
+    {
+      "area": "Board hardware",
+      "jobs": 44,
+      "avg_match": 72
+    },
+    {
+      "area": "Embedded",
+      "jobs": 19,
+      "avg_match": 47
+    },
+    {
+      "area": "Digital design",
+      "jobs": 16,
+      "avg_match": 26
+    },
+    {
+      "area": "Verification",
+      "jobs": 6,
+      "avg_match": 27
+    },
+    {
+      "area": "DFT",
+      "jobs": 1,
+      "avg_match": 50
+    }
+  ],
+  "learn_next": [
+    {
+      "skill": "Post-silicon validation",
+      "area": "Verification",
+      "jobs": 25,
+      "my_level": 1,
+      "priority": 16.7
+    },
+    {
+      "skill": "High-speed interfaces",
+      "area": "Board hardware",
+      "jobs": 44,
+      "my_level": 2,
+      "priority": 14.7
+    },
+    {
+      "skill": "C++",
+      "area": "Programming",
+      "jobs": 20,
+      "my_level": 1,
+      "priority": 13.3
+    },
+    {
+      "skill": "SystemVerilog",
+      "area": "Digital design",
+      "jobs": 13,
+      "my_level": 0,
+      "priority": 13.0
+    },
+    {
+      "skill": "RTL design",
+      "area": "Digital design",
+      "jobs": 19,
+      "my_level": 1,
+      "priority": 12.7
+    },
+    {
+      "skill": "Python",
+      "area": "Programming",
+      "jobs": 19,
+      "my_level": 1,
+      "priority": 12.7
+    },
+    {
+      "skill": "Computer architecture",
+      "area": "ML hardware",
+      "jobs": 18,
+      "my_level": 1,
+      "priority": 12.0
+    },
+    {
+      "skill": "Embedded C",
+      "area": "Embedded",
+      "jobs": 18,
+      "my_level": 1,
+      "priority": 12.0
+    },
+    {
+      "skill": "Automotive (CAN / AUTOSAR)",
+      "area": "Embedded",
+      "jobs": 29,
+      "my_level": 2,
+      "priority": 9.7
+    },
+    {
+      "skill": "Synthesis",
+      "area": "Digital design",
+      "jobs": 9,
+      "my_level": 0,
+      "priority": 9.0
+    },
+    {
+      "skill": "Embedded Linux / drivers",
+      "area": "Embedded",
+      "jobs": 9,
+      "my_level": 0,
+      "priority": 9.0
+    },
+    {
+      "skill": "RTOS",
+      "area": "Embedded",
+      "jobs": 9,
+      "my_level": 0,
+      "priority": 9.0
+    },
+    {
+      "skill": "EMI / EMC",
+      "area": "Board hardware",
+      "jobs": 25,
+      "my_level": 2,
+      "priority": 8.3
+    },
+    {
+      "skill": "UVM",
+      "area": "Verification",
+      "jobs": 8,
+      "my_level": 0,
+      "priority": 8.0
+    },
+    {
+      "skill": "DFT (general)",
+      "area": "DFT",
+      "jobs": 12,
+      "my_level": 1,
+      "priority": 8.0
+    },
+    {
+      "skill": "PCB design",
+      "area": "Board hardware",
+      "jobs": 22,
+      "my_level": 2,
+      "priority": 7.3
+    },
+    {
+      "skill": "Power electronics",
+      "area": "Board hardware",
+      "jobs": 22,
+      "my_level": 2,
+      "priority": 7.3
+    },
+    {
+      "skill": "Emulation",
+      "area": "Verification",
+      "jobs": 7,
+      "my_level": 0,
+      "priority": 7.0
+    },
+    {
+      "skill": "AMBA / AXI",
+      "area": "Digital design",
+      "jobs": 7,
+      "my_level": 0,
+      "priority": 7.0
+    },
+    {
+      "skill": "Lint / CDC",
+      "area": "Digital design",
+      "jobs": 7,
+      "my_level": 0,
+      "priority": 7.0
+    },
+    {
+      "skill": "Coverage",
+      "area": "Verification",
+      "jobs": 6,
+      "my_level": 0,
+      "priority": 6.0
+    },
+    {
+      "skill": "Perl",
+      "area": "Programming",
+      "jobs": 6,
+      "my_level": 0,
+      "priority": 6.0
+    },
+    {
+      "skill": "Verilog",
+      "area": "Digital design",
+      "jobs": 9,
+      "my_level": 1,
+      "priority": 6.0
+    },
+    {
+      "skill": "ML / AI accelerators",
+      "area": "ML hardware",
+      "jobs": 6,
+      "my_level": 0,
+      "priority": 6.0
+    },
+    {
+      "skill": "Serial protocols",
+      "area": "Embedded",
+      "jobs": 17,
+      "my_level": 2,
+      "priority": 5.7
+    },
+    {
+      "skill": "Microcontrollers",
+      "area": "Embedded",
+      "jobs": 17,
+      "my_level": 2,
+      "priority": 5.7
+    },
+    {
+      "skill": "TCL",
+      "area": "Programming",
+      "jobs": 5,
+      "my_level": 0,
+      "priority": 5.0
+    },
+    {
+      "skill": "FPGA",
+      "area": "Digital design",
+      "jobs": 4,
+      "my_level": 0,
+      "priority": 4.0
+    },
+    {
+      "skill": "JTAG",
+      "area": "DFT",
+      "jobs": 5,
+      "my_level": 1,
+      "priority": 3.3
+    },
+    {
+      "skill": "Signal integrity",
+      "area": "Board hardware",
+      "jobs": 8,
+      "my_level": 2,
+      "priority": 2.7
+    },
+    {
+      "skill": "Testbench",
+      "area": "Verification",
+      "jobs": 2,
+      "my_level": 1,
+      "priority": 1.3
+    },
+    {
+      "skill": "Formal verification",
+      "area": "Verification",
+      "jobs": 7,
+      "my_level": 2.5,
+      "priority": 1.2
+    },
+    {
+      "skill": "Shell scripting",
+      "area": "Programming",
+      "jobs": 1,
+      "my_level": 0,
+      "priority": 1.0
+    },
+    {
+      "skill": "VHDL",
+      "area": "Digital design",
+      "jobs": 1,
+      "my_level": 0,
+      "priority": 1.0
+    },
+    {
+      "skill": "Low power (UPF)",
+      "area": "Digital design",
+      "jobs": 1,
+      "my_level": 0,
+      "priority": 1.0
+    },
+    {
+      "skill": "STA (timing)",
+      "area": "Digital design",
+      "jobs": 4,
+      "my_level": 3,
+      "priority": 0.0
+    },
+    {
+      "skill": "Schematic design",
+      "area": "Board hardware",
+      "jobs": 38,
+      "my_level": 3,
+      "priority": 0.0
+    },
+    {
+      "skill": "Lab equipment",
+      "area": "Board hardware",
+      "jobs": 12,
+      "my_level": 3,
+      "priority": 0.0
+    },
+    {
+      "skill": "Analog circuits",
+      "area": "Board hardware",
+      "jobs": 6,
+      "my_level": 3,
+      "priority": 0.0
+    },
+    {
+      "skill": "Circuit simulation",
+      "area": "Board hardware",
+      "jobs": 10,
+      "my_level": 3,
+      "priority": 0.0
+    },
+    {
+      "skill": "MATLAB",
+      "area": "Programming",
+      "jobs": 9,
+      "my_level": 3,
+      "priority": 0.0
+    }
+  ],
+  "jobs": [
+    {
+      "company": "tenstorrent",
+      "title": "CPU Core Design Verification Manager",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5231981007",
+      "skills": [
+        "RTL design",
+        "UVM",
+        "Testbench",
+        "Emulation",
+        "Post-silicon validation",
+        "Computer architecture"
+      ],
+      "match": 22,
+      "area": "Verification"
+    },
+    {
+      "company": "tenstorrent",
+      "title": "Sr/Staff Engineer, Design Verification,System IP",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5145059007",
+      "skills": [
+        "SystemVerilog",
+        "RTL design",
+        "AMBA / AXI",
+        "UVM",
+        "Coverage",
+        "High-speed interfaces",
+        "Python",
+        "TCL",
+        "Perl",
+        "Shell scripting",
+        "Computer architecture"
+      ],
+      "match": 15,
+      "area": "Digital design"
+    },
+    {
+      "company": "tenstorrent",
+      "title": "Staff Engineer, CPU Core Verification",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5140149007",
+      "skills": [
+        "RTL design",
+        "UVM",
+        "Coverage",
+        "Emulation",
+        "Post-silicon validation",
+        "Embedded C",
+        "C++",
+        "Computer architecture"
+      ],
+      "match": 21,
+      "area": "Verification"
+    },
+    {
+      "company": "tenstorrent",
+      "title": "System IP RTL Design Lead",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5146176007",
+      "skills": [
+        "Verilog",
+        "SystemVerilog",
+        "RTL design",
+        "Synthesis",
+        "Lint / CDC",
+        "AMBA / AXI",
+        "UVM",
+        "Formal verification",
+        "Emulation",
+        "Post-silicon validation",
+        "High-speed interfaces",
+        "Python",
+        "TCL",
+        "Computer architecture"
+      ],
+      "match": 23,
+      "area": "Digital design"
+    },
+    {
+      "company": "sambanovasystems",
+      "title": "Principal Engineer - SambaRack",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6145212004",
+      "skills": [
+        "Embedded C",
+        "C++",
+        "Python",
+        "Computer architecture"
+      ],
+      "match": 33,
+      "area": "Embedded"
+    },
+    {
+      "company": "sambanovasystems",
+      "title": "Senior Principal Engineer - SambaRack",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6145209004",
+      "skills": [
+        "Embedded C",
+        "C++",
+        "Python",
+        "Computer architecture"
+      ],
+      "match": 33,
+      "area": "Embedded"
+    },
+    {
+      "company": "sambanovasystems",
+      "title": "Software Architect - SambaRack",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6145198004",
+      "skills": [
+        "Embedded C",
+        "C++",
+        "Python",
+        "Computer architecture"
+      ],
+      "match": 33,
+      "area": "Embedded"
+    },
+    {
+      "company": "asteralabs",
+      "title": "Formal Verification Director",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4751453005",
+      "skills": [
+        "SystemVerilog",
+        "RTL design",
+        "Lint / CDC",
+        "AMBA / AXI",
+        "Formal verification",
+        "Emulation",
+        "High-speed interfaces",
+        "Python",
+        "TCL",
+        "Perl"
+      ],
+      "match": 22,
+      "area": "Digital design"
+    },
+    {
+      "company": "asteralabs",
+      "title": "IP Design Verification Director",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4670099005",
+      "skills": [
+        "RTL design",
+        "UVM",
+        "Formal verification",
+        "Coverage",
+        "High-speed interfaces"
+      ],
+      "match": 37,
+      "area": "Verification"
+    },
+    {
+      "company": "asteralabs",
+      "title": "Lead Firmware QA Engineer",
+      "location": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4655216005",
+      "skills": [
+        "Signal integrity",
+        "High-speed interfaces",
+        "Serial protocols",
+        "Python",
+        "ML / AI accelerators",
+        "Computer architecture"
+      ],
+      "match": 44,
+      "area": "Board hardware"
+    },
+    {
+      "company": "asteralabs",
+      "title": "Lead Logic Design Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4729059005",
+      "skills": [
+        "Verilog",
+        "SystemVerilog",
+        "RTL design",
+        "Synthesis",
+        "Lint / CDC",
+        "Post-silicon validation",
+        "High-speed interfaces"
+      ],
+      "match": 24,
+      "area": "Digital design"
+    },
+    {
+      "company": "asteralabs",
+      "title": "Lead SoC Design Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4758818005",
+      "skills": [
+        "SystemVerilog",
+        "RTL design",
+        "Synthesis",
+        "STA (timing)",
+        "Lint / CDC",
+        "AMBA / AXI",
+        "Post-silicon validation",
+        "DFT (general)",
+        "High-speed interfaces"
+      ],
+      "match": 30,
+      "area": "Digital design"
+    },
+    {
+      "company": "asteralabs",
+      "title": "Principal Engineer System Validation",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4759746005",
+      "skills": [
+        "Post-silicon validation",
+        "Schematic design",
+        "PCB design",
+        "High-speed interfaces",
+        "Embedded Linux / drivers",
+        "C++",
+        "Python",
+        "ML / AI accelerators",
+        "Computer architecture"
+      ],
+      "match": 41,
+      "area": "Board hardware"
+    },
+    {
+      "company": "asteralabs",
+      "title": "Principal Logic Design Engineer - UALink IP/Subsystem",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4735009005",
+      "skills": [
+        "Verilog",
+        "SystemVerilog",
+        "RTL design",
+        "Lint / CDC",
+        "High-speed interfaces",
+        "Computer architecture"
+      ],
+      "match": 28,
+      "area": "Digital design"
+    },
+    {
+      "company": "asteralabs",
+      "title": "Principal Physical Design Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4746472005",
+      "skills": [
+        "Verilog",
+        "SystemVerilog",
+        "RTL design",
+        "Synthesis",
+        "STA (timing)",
+        "Formal verification",
+        "DFT (general)",
+        "High-speed interfaces",
+        "Python",
+        "Perl"
+      ],
+      "match": 38,
+      "area": "Digital design"
+    },
+    {
+      "company": "asteralabs",
+      "title": "Principal Physical Design Engineer",
+      "location": "Ahmedabad, Gujarat, India",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4742864005",
+      "skills": [
+        "Verilog",
+        "SystemVerilog",
+        "RTL design",
+        "Synthesis",
+        "STA (timing)",
+        "Formal verification",
+        "DFT (general)",
+        "High-speed interfaces",
+        "Python",
+        "Perl"
+      ],
+      "match": 38,
+      "area": "Digital design"
+    },
+    {
+      "company": "asteralabs",
+      "title": "Principal SoC Design Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4758817005",
+      "skills": [
+        "SystemVerilog",
+        "RTL design",
+        "AMBA / AXI",
+        "High-speed interfaces"
+      ],
+      "match": 25,
+      "area": "Digital design"
+    },
+    {
+      "company": "asteralabs",
+      "title": "Senior Principal SoC Chip Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4758816005",
+      "skills": [
+        "RTL design",
+        "Synthesis",
+        "Post-silicon validation",
+        "DFT (general)",
+        "High-speed interfaces",
+        "Computer architecture"
+      ],
+      "match": 33,
+      "area": "Digital design"
+    },
+    {
+      "company": "asteralabs",
+      "title": "Silicon Design Architect",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4735007005",
+      "skills": [
+        "RTL design",
+        "AMBA / AXI",
+        "DFT (general)",
+        "High-speed interfaces",
+        "Computer architecture"
+      ],
+      "match": 33,
+      "area": "Digital design"
+    },
+    {
+      "company": "asteralabs",
+      "title": "SoC Design Director",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4706987005",
+      "skills": [
+        "Verilog",
+        "SystemVerilog",
+        "RTL design",
+        "Synthesis",
+        "AMBA / AXI",
+        "Post-silicon validation",
+        "DFT (general)",
+        "High-speed interfaces",
+        "Python",
+        "TCL",
+        "Perl"
+      ],
+      "match": 21,
+      "area": "Digital design"
+    },
+    {
+      "company": "asteralabs",
+      "title": "Soc Design Verification Director",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4703985005",
+      "skills": [
+        "RTL design",
+        "FPGA",
+        "UVM",
+        "Formal verification",
+        "Coverage",
+        "Emulation",
+        "High-speed interfaces"
+      ],
+      "match": 26,
+      "area": "Verification"
+    },
+    {
+      "company": "asteralabs",
+      "title": "Tech Lead– Verification Methodology/CAD",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4728420005",
+      "skills": [
+        "SystemVerilog",
+        "Lint / CDC",
+        "UVM",
+        "Coverage",
+        "High-speed interfaces",
+        "Embedded C",
+        "C++",
+        "Python",
+        "TCL",
+        "Perl"
+      ],
+      "match": 17,
+      "area": "Digital design"
+    },
+    {
+      "company": "netradyne",
+      "title": "Senior Engineer - Hardware",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.netradyne.com/company/careers?gh_jid=4741530005",
+      "skills": [
+        "Post-silicon validation",
+        "Schematic design",
+        "PCB design",
+        "High-speed interfaces",
+        "Power electronics",
+        "EMI / EMC",
+        "Lab equipment",
+        "Embedded Linux / drivers",
+        "Serial protocols",
+        "Python",
+        "Computer architecture"
+      ],
+      "match": 58,
+      "area": "Board hardware"
+    },
+    {
+      "company": "netradyne",
+      "title": "Senior QA Engineer - Vehicle Networks and Telematics",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.netradyne.com/company/careers?gh_jid=4739230005",
+      "skills": [
+        "Power electronics",
+        "Automotive (CAN / AUTOSAR)",
+        "Python"
+      ],
+      "match": 56,
+      "area": "Board hardware"
+    },
+    {
+      "company": "netradyne",
+      "title": "Senior Staff Engineer _ Embedded Software (BSP)",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.netradyne.com/company/careers?gh_jid=4748413005",
+      "skills": [
+        "Post-silicon validation",
+        "High-speed interfaces",
+        "Analog circuits",
+        "Embedded C",
+        "RTOS",
+        "Embedded Linux / drivers",
+        "Serial protocols",
+        "C++"
+      ],
+      "match": 42,
+      "area": "Embedded"
+    },
+    {
+      "company": "netradyne",
+      "title": "Senior Staff Hardware Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.netradyne.com/company/careers?gh_jid=4747482005",
+      "skills": [
+        "Post-silicon validation",
+        "DFT (general)",
+        "Schematic design",
+        "PCB design",
+        "Signal integrity",
+        "High-speed interfaces",
+        "Power electronics",
+        "EMI / EMC",
+        "Embedded Linux / drivers",
+        "Serial protocols",
+        "Computer architecture"
+      ],
+      "match": 55,
+      "area": "Board hardware"
+    },
+    {
+      "company": "netradyne",
+      "title": "Staff component Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.netradyne.com/company/careers?gh_jid=4747484005",
+      "skills": [
+        "Schematic design",
+        "PCB design"
+      ],
+      "match": 83,
+      "area": "Board hardware"
+    },
+    {
+      "company": "netradyne",
+      "title": "Staff Engineer - Embedded Software (BSP)",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.netradyne.com/company/careers?gh_jid=4748411005",
+      "skills": [
+        "Post-silicon validation",
+        "High-speed interfaces",
+        "Analog circuits",
+        "Embedded C",
+        "RTOS",
+        "Embedded Linux / drivers",
+        "Serial protocols",
+        "C++"
+      ],
+      "match": 42,
+      "area": "Embedded"
+    },
+    {
+      "company": "netradyne",
+      "title": "Staff Engineer Hardware",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.netradyne.com/company/careers?gh_jid=4747476005",
+      "skills": [
+        "Post-silicon validation",
+        "Schematic design",
+        "PCB design",
+        "High-speed interfaces",
+        "Power electronics",
+        "EMI / EMC",
+        "Lab equipment",
+        "Embedded Linux / drivers",
+        "Serial protocols",
+        "Computer architecture"
+      ],
+      "match": 60,
+      "area": "Board hardware"
+    },
+    {
+      "company": "netradyne",
+      "title": "Staff Engineer-RF",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.netradyne.com/company/careers?gh_jid=4747486005",
+      "skills": [
+        "Schematic design",
+        "PCB design",
+        "EMI / EMC",
+        "Lab equipment"
+      ],
+      "match": 83,
+      "area": "Board hardware"
+    },
+    {
+      "company": "netradyne",
+      "title": "Staff Mechanical Design Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.netradyne.com/company/careers?gh_jid=4747490005",
+      "skills": [
+        "DFT (general)",
+        "EMI / EMC"
+      ],
+      "match": 50,
+      "area": "DFT"
+    },
+    {
+      "company": "netradyne",
+      "title": "Staff PCB Layout Design Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://www.netradyne.com/company/careers?gh_jid=4747488005",
+      "skills": [
+        "Post-silicon validation",
+        "DFT (general)",
+        "Schematic design",
+        "PCB design",
+        "Signal integrity",
+        "High-speed interfaces",
+        "EMI / EMC",
+        "Serial protocols"
+      ],
+      "match": 62,
+      "area": "Board hardware"
+    },
+    {
+      "company": "quadric",
+      "title": "Senior/Staff Deep Learning Compiler Engineer",
+      "location": "India",
+      "url": "https://jobs.ashbyhq.com/quadric/3681acdc-35fc-44d0-b56b-02383eeaaca4",
+      "skills": [
+        "RTL design",
+        "FPGA",
+        "Emulation",
+        "Post-silicon validation",
+        "C++",
+        "Python",
+        "ML / AI accelerators",
+        "Computer architecture"
+      ],
+      "match": 21,
+      "area": "Digital design"
+    },
+    {
+      "company": "quadric",
+      "title": "Senior SoC Design Verification Engineer",
+      "location": "Pune, Maharashtra, INDIA",
+      "url": "https://jobs.ashbyhq.com/quadric/5611dbad-8214-4b9e-be31-deb1ffd3fc8f",
+      "skills": [
+        "Verilog",
+        "SystemVerilog",
+        "UVM",
+        "Coverage",
+        "Testbench",
+        "High-speed interfaces",
+        "C++",
+        "Python",
+        "ML / AI accelerators",
+        "Computer architecture"
+      ],
+      "match": 23,
+      "area": "Verification"
+    },
+    {
+      "company": "quadric",
+      "title": "Safety Software Lead",
+      "location": "India",
+      "url": "https://jobs.ashbyhq.com/quadric/d76dc795-4507-4996-bed0-d5978370b704",
+      "skills": [
+        "Embedded C",
+        "Automotive (CAN / AUTOSAR)",
+        "C++",
+        "ML / AI accelerators"
+      ],
+      "match": 33,
+      "area": "Embedded"
+    },
+    {
+      "company": "quadric",
+      "title": "SoC RTL Design Engineer",
+      "location": "Pune, Maharashtra, INDIA",
+      "url": "https://jobs.ashbyhq.com/quadric/714a7370-cb68-428b-897a-657018ef405a",
+      "skills": [
+        "Verilog",
+        "SystemVerilog",
+        "RTL design",
+        "Synthesis",
+        "STA (timing)",
+        "FPGA",
+        "High-speed interfaces",
+        "C++",
+        "ML / AI accelerators",
+        "Computer architecture"
+      ],
+      "match": 30,
+      "area": "Digital design"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Expert - Tech Lead  Circuit Design Engineer_VM",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166611348-expert-tech-lead-circuit-design-engineer-vm",
+      "skills": [
+        "Analog circuits",
+        "Power electronics"
+      ],
+      "match": 83,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior Hardware Design Engineer for Consumer Electronics",
+      "location": "bengaluru, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166450636-senior-hardware-design-engineer-for-consumer-electronics",
+      "skills": [
+        "Post-silicon validation",
+        "Schematic design",
+        "PCB design",
+        "High-speed interfaces",
+        "Power electronics",
+        "EMI / EMC",
+        "Circuit simulation",
+        "Microcontrollers",
+        "Serial protocols",
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 70,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior High Speed Hardware Engineer",
+      "location": "bengaluru, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166426799-senior-high-speed-hardware-engineer",
+      "skills": [
+        "Post-silicon validation",
+        "DFT (general)",
+        "Schematic design",
+        "PCB design",
+        "Signal integrity",
+        "High-speed interfaces",
+        "EMI / EMC",
+        "Circuit simulation",
+        "Lab equipment",
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 70,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior Hardware Design Engineer – Braking Systems",
+      "location": "coimbatore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165900418-senior-hardware-design-engineer-braking-systems",
+      "skills": [
+        "Schematic design",
+        "Power electronics",
+        "EMI / EMC",
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 75,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Embedded SW Developer",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165535449-embedded-sw-developer",
+      "skills": [
+        "Schematic design",
+        "High-speed interfaces",
+        "Embedded C",
+        "Serial protocols"
+      ],
+      "match": 67,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Hardware Design Engineer",
+      "location": "bengaluru, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165377483-hardware-design-engineer",
+      "skills": [
+        "Schematic design",
+        "PCB design",
+        "Signal integrity",
+        "High-speed interfaces",
+        "EMI / EMC",
+        "Circuit simulation",
+        "Microcontrollers",
+        "Serial protocols"
+      ],
+      "match": 75,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "MS/EHS: Embedded Software Engineer [CCS]_2026",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164950539-ms-ehs-embedded-software-engineer-ccs-2026",
+      "skills": [
+        "Microcontrollers"
+      ],
+      "match": 67,
+      "area": "Embedded"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Hardware Design Engineer (BMS)",
+      "location": "bengaluru, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164479548-hardware-design-engineer-bms-",
+      "skills": [
+        "Schematic design",
+        "PCB design",
+        "Analog circuits",
+        "Power electronics",
+        "Circuit simulation",
+        "Microcontrollers",
+        "MATLAB"
+      ],
+      "match": 86,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Hardware Architect",
+      "location": "hosur road bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164278488-hardware-architect",
+      "skills": [
+        "Schematic design",
+        "PCB design",
+        "Signal integrity",
+        "High-speed interfaces",
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 73,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior Hardware Design Engineer – Braking Systems",
+      "location": "coimbatore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164228209-senior-hardware-design-engineer-braking-systems",
+      "skills": [
+        "Schematic design",
+        "Power electronics",
+        "EMI / EMC",
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 75,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Hardware Design Engineer (Power Electronics)",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163986190-hardware-design-engineer-power-electronics-",
+      "skills": [
+        "Power electronics"
+      ],
+      "match": 67,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Lead Hardware Design Engineer for Comfort Actuator Product",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163963348-lead-hardware-design-engineer-for-comfort-actuator-product",
+      "skills": [
+        "Schematic design",
+        "PCB design",
+        "Power electronics",
+        "EMI / EMC",
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 73,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Embedded SW Developer",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163963178-embedded-sw-developer",
+      "skills": [
+        "Schematic design",
+        "High-speed interfaces",
+        "Embedded C",
+        "Serial protocols"
+      ],
+      "match": 67,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Hardware Engineer",
+      "location": "bengaluru, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163699108-hardware-engineer",
+      "skills": [
+        "Schematic design",
+        "PCB design",
+        "Power electronics",
+        "EMI / EMC",
+        "Circuit simulation",
+        "Microcontrollers",
+        "Serial protocols"
+      ],
+      "match": 76,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Expert - Embedded Programming",
+      "location": "coimbatore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163407029-expert-embedded-programming",
+      "skills": [
+        "Embedded C",
+        "RTOS",
+        "C++"
+      ],
+      "match": 22,
+      "area": "Embedded"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Hardware Expert",
+      "location": "coimbatore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163406688-hardware-expert",
+      "skills": [
+        "Post-silicon validation"
+      ],
+      "match": 33,
+      "area": "Verification"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior ASIC Design Engineer",
+      "location": "bengaluru, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162552388-senior-asic-design-engineer",
+      "skills": [
+        "Verilog",
+        "VHDL",
+        "RTL design",
+        "Synthesis",
+        "Lint / CDC",
+        "Low power (UPF)",
+        "FPGA",
+        "Formal verification",
+        "Emulation",
+        "DFT (general)",
+        "High-speed interfaces",
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 26,
+      "area": "Digital design"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior HW Integrator for Industrial Electronics",
+      "location": "bengaluru, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162136126-senior-hw-integrator-for-industrial-electronics",
+      "skills": [
+        "Post-silicon validation",
+        "Schematic design",
+        "PCB design",
+        "Power electronics",
+        "Circuit simulation",
+        "Lab equipment"
+      ],
+      "match": 78,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "IN_ETAS_Regional Solution Field Manager – Embedded & Compute Middleware Solutions_IN",
+      "location": "Bengaluru, KA, India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161839999-in-etas-regional-solution-field-manager-embedded-compute-middleware-solutions-in",
+      "skills": [
+        "Microcontrollers"
+      ],
+      "match": 67,
+      "area": "Embedded"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior Embedded C++ AUTOSAR Adaptive Engineer",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161786424-senior-embedded-c-autosar-adaptive-engineer",
+      "skills": [
+        "Embedded C",
+        "Embedded Linux / drivers",
+        "Automotive (CAN / AUTOSAR)",
+        "C++"
+      ],
+      "match": 33,
+      "area": "Embedded"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior Hardware Design Specialist for Controllers for Off Road Machines",
+      "location": "bengaluru, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160796346-senior-hardware-design-specialist-for-controllers-for-off-road-machines",
+      "skills": [
+        "Post-silicon validation",
+        "Schematic design",
+        "PCB design",
+        "Power electronics",
+        "Circuit simulation",
+        "Lab equipment"
+      ],
+      "match": 78,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "BMS Hardware Engineer (Analog)",
+      "location": "Coimbatore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159555073-bms-hardware-engineer-analog-",
+      "skills": [
+        "PCB design",
+        "Power electronics",
+        "Circuit simulation",
+        "Lab equipment",
+        "MATLAB"
+      ],
+      "match": 87,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Embedded Linux BSP Development_EPS1",
+      "location": "hosur road bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159551134-embedded-linux-bsp-development-eps1",
+      "skills": [
+        "Post-silicon validation",
+        "JTAG",
+        "Schematic design",
+        "Lab equipment",
+        "Embedded C",
+        "Microcontrollers",
+        "RTOS",
+        "Embedded Linux / drivers",
+        "C++"
+      ],
+      "match": 44,
+      "area": "Embedded"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior Hardware Module Developer – Braking Systems",
+      "location": "coimbatore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159114818-senior-hardware-module-developer-braking-systems",
+      "skills": [
+        "Schematic design",
+        "Power electronics",
+        "EMI / EMC",
+        "Microcontrollers"
+      ],
+      "match": 75,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Semiconductor Application Engineer – Automotive Radar & Ultrasonic Sensing",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158675200-semiconductor-application-engineer-automotive-radar-ultrasonic-sensing",
+      "skills": [
+        "PCB design",
+        "Signal integrity",
+        "Lab equipment",
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 75,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Automotive Senior Hardware Engineer-Specialist",
+      "location": "coimbatore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158230220-automotive-senior-hardware-engineer-specialist-",
+      "skills": [
+        "Post-silicon validation",
+        "JTAG",
+        "DFT (general)",
+        "Schematic design",
+        "PCB design",
+        "High-speed interfaces",
+        "Analog circuits",
+        "EMI / EMC",
+        "Circuit simulation",
+        "Lab equipment",
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 70,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Hardware Architect",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157791788-hardware-architect",
+      "skills": [
+        "Schematic design",
+        "Lab equipment",
+        "Microcontrollers"
+      ],
+      "match": 89,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Electrical and Electronics Systems Integration Specialist",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156768769-electrical-and-electronics-systems-integration-specialist",
+      "skills": [
+        "Schematic design",
+        "Power electronics",
+        "EMI / EMC",
+        "Microcontrollers"
+      ],
+      "match": 75,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Lead Hardware Engineer",
+      "location": "coimbatore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155670148-lead-hardware-engineer",
+      "skills": [
+        "Schematic design",
+        "EMI / EMC",
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 78,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Embedded Software Architect - EPT2",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154937354-embedded-software-architect-ept2",
+      "skills": [
+        "Power electronics",
+        "Embedded C",
+        "Microcontrollers",
+        "RTOS",
+        "C++"
+      ],
+      "match": 40,
+      "area": "Embedded"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior ECU Hardware Development - VM",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154886214-senior-ecu-hardware-development-vm",
+      "skills": [
+        "Schematic design",
+        "High-speed interfaces",
+        "EMI / EMC",
+        "Automotive (CAN / AUTOSAR)",
+        "MATLAB"
+      ],
+      "match": 80,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior ECU Hardware Development - VM",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154886488-senior-ecu-hardware-development-vm",
+      "skills": [
+        "Schematic design",
+        "High-speed interfaces",
+        "EMI / EMC",
+        "Automotive (CAN / AUTOSAR)",
+        "MATLAB"
+      ],
+      "match": 80,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Hardware Lead responsible for end-to-end series hardware ownership",
+      "location": "coimbatore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154886378-hardware-lead-responsible-for-end-to-end-series-hardware-ownership",
+      "skills": [
+        "EMI / EMC",
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 67,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior Hardware Functional Safety Engineer – Braking Systems",
+      "location": "coimbatore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154886248-senior-hardware-functional-safety-engineer-braking-systems",
+      "skills": [
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 67,
+      "area": "Embedded"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior ECU Hardware Development - VM",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154885758-senior-ecu-hardware-development-vm",
+      "skills": [
+        "Schematic design",
+        "High-speed interfaces",
+        "EMI / EMC",
+        "Automotive (CAN / AUTOSAR)",
+        "MATLAB"
+      ],
+      "match": 80,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior Hardware Design Engineer – Braking Systems",
+      "location": "coimbatore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154885728-senior-hardware-design-engineer-braking-systems",
+      "skills": [
+        "Schematic design",
+        "Power electronics",
+        "EMI / EMC",
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 75,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior ECU Hardware Development - VM",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154885648-senior-ecu-hardware-development-vm",
+      "skills": [
+        "Schematic design",
+        "High-speed interfaces",
+        "EMI / EMC",
+        "Automotive (CAN / AUTOSAR)",
+        "MATLAB"
+      ],
+      "match": 80,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Sr. Embedded SW developer ORC2-EDC3",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154820678-sr-embedded-sw-developer-orc2-edc3",
+      "skills": [
+        "Post-silicon validation",
+        "JTAG",
+        "Schematic design",
+        "High-speed interfaces",
+        "Embedded C",
+        "Microcontrollers",
+        "RTOS",
+        "Serial protocols",
+        "Automotive (CAN / AUTOSAR)",
+        "C++"
+      ],
+      "match": 50,
+      "area": "Embedded"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Sr. Embedded SW developer ORC2-EDC3",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154820588-sr-embedded-sw-developer-orc2-edc3",
+      "skills": [
+        "Post-silicon validation",
+        "JTAG",
+        "Schematic design",
+        "High-speed interfaces",
+        "Embedded C",
+        "Microcontrollers",
+        "RTOS",
+        "Serial protocols",
+        "Automotive (CAN / AUTOSAR)",
+        "C++"
+      ],
+      "match": 50,
+      "area": "Embedded"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Sr. Embedded SW developer ORC2-EDC3",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154409109-sr-embedded-sw-developer-orc2-edc3",
+      "skills": [
+        "Post-silicon validation",
+        "JTAG",
+        "Schematic design",
+        "High-speed interfaces",
+        "Embedded C",
+        "Microcontrollers",
+        "RTOS",
+        "Serial protocols",
+        "Automotive (CAN / AUTOSAR)",
+        "C++"
+      ],
+      "match": 50,
+      "area": "Embedded"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Embedded Developer Functional Safety",
+      "location": "coimbatore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153372798-embedded-developer-functional-safety",
+      "skills": [
+        "Automotive (CAN / AUTOSAR)",
+        "MATLAB"
+      ],
+      "match": 83,
+      "area": "Embedded"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Hardware Functional Safety (FuSA) Expert for DC Products",
+      "location": "bengaluru, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152901308-hardware-functional-safety-fusa-expert-for-dc-products",
+      "skills": [
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 67,
+      "area": "Embedded"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Lead Hardware Engineer – Inverter and Motor Control Systems Hardware Design Engineer",
+      "location": "Bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152847518-lead-hardware-engineer-inverter-and-motor-control-systems-hardware-design-engineer",
+      "skills": [
+        "Schematic design",
+        "PCB design",
+        "Power electronics",
+        "EMI / EMC",
+        "Circuit simulation",
+        "Automotive (CAN / AUTOSAR)",
+        "MATLAB"
+      ],
+      "match": 81,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "2026 EGM Ethernet Validation Engineer for SDV project in Braking System",
+      "location": "coimbatore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000150077901-2026-egm-ethernet-validation-engineer-for-sdv-project-in-braking-system",
+      "skills": [
+        "High-speed interfaces",
+        "Python"
+      ],
+      "match": 50,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Embedded SW engineer - EPT2",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000148197019-embedded-sw-engineer-ept2",
+      "skills": [
+        "Analog circuits",
+        "Embedded C",
+        "Microcontrollers",
+        "RTOS",
+        "Embedded Linux / drivers",
+        "Serial protocols",
+        "C++",
+        "Python"
+      ],
+      "match": 42,
+      "area": "Embedded"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Lead Hardware Engineer",
+      "location": "coimbatore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000147209508-lead-hardware-engineer",
+      "skills": [
+        "Schematic design",
+        "EMI / EMC",
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 78,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "BMS System Test/Validation Engineer for BESS domain",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000141325969-bms-system-test-validation-engineer-for-bess-domain",
+      "skills": [
+        "High-speed interfaces",
+        "Power electronics",
+        "Serial protocols",
+        "Python",
+        "MATLAB"
+      ],
+      "match": 67,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Hardware Architect",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000140819908-hardware-architect",
+      "skills": [
+        "Schematic design",
+        "Lab equipment",
+        "Microcontrollers"
+      ],
+      "match": 89,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Hardware Architect",
+      "location": "hosur road bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000138992045-hardware-architect",
+      "skills": [
+        "Schematic design",
+        "PCB design",
+        "Signal integrity",
+        "High-speed interfaces",
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 73,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Hardware Project Manager – BMS (BESS Domain)",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000126569998-hardware-project-manager-bms-bess-domain-",
+      "skills": [
+        "PCB design",
+        "High-speed interfaces",
+        "Power electronics",
+        "Microcontrollers",
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 67,
+      "area": "Board hardware"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<!-- index.html - Step 6: the web page. It reads results.json and shows it. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Placement skill tracker</title>
+<style>
+  body  { font-family: system-ui, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; color: #222; line-height: 1.5; }
+  h1    { margin-bottom: 0; }
+  .note { color: #666; font-size: 14px; }
+  table { width: 100%; border-collapse: collapse; margin: 0.5rem 0 2rem; font-size: 14px; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #ddd; vertical-align: top; }
+  th    { background: #f4f4f4; }
+  .bar  { background: #e8e8e8; height: 10px; border-radius: 5px; width: 150px; display: inline-block; vertical-align: middle; margin-right: 6px; }
+  .fill { background: #2f6fb3; height: 10px; border-radius: 5px; }
+  .tag  { display: inline-block; background: #eef3f9; color: #1d4f85; border-radius: 4px; padding: 0 6px; margin: 2px; font-size: 12px; }
+  select { padding: 4px; font-size: 14px; }
+  a     { color: #1d4f85; }
+</style>
+</head>
+<body>
+<h1>Placement skill tracker</h1>
+<p class="note">India hardware/VLSI job posts compared with my skills. Last updated: <span id="updated">...</span></p>
+
+<h2>Match by area</h2>
+<table id="areas"></table>
+
+<h2>Learn next</h2>
+<p class="note">Skills many jobs ask for, where my level (0-3) is low.</p>
+<table id="learn"></table>
+
+<h2>Jobs</h2>
+<p>Area: <select id="area-filter"><option value="">All</option></select></p>
+<table id="jobs"></table>
+
+<script>
+// A small helper: makes a progress bar for a 0-100 number
+function bar(percent) {
+  return `<div class="bar"><div class="fill" style="width:${percent}%"></div></div>`;
+}
+
+// Text from job posts could contain < or >, so we escape it before showing it
+function safe(text) {
+  const div = document.createElement("div");
+  div.textContent = text;
+  return div.innerHTML;
+}
+
+// 1) Download results.json, 2) fill each table
+fetch("results.json")
+  .then(reply => reply.json())
+  .then(data => {
+    document.getElementById("updated").textContent = data.updated;
+
+    // Table 1: areas
+    let rows = "<tr><th>Area</th><th>Jobs</th><th>My average match</th></tr>";
+    for (const a of data.areas) {
+      rows += `<tr><td>${a.area}</td><td>${a.jobs}</td><td>${bar(a.avg_match)} ${a.avg_match}%</td></tr>`;
+    }
+    document.getElementById("areas").innerHTML = rows;
+
+    // Table 2: top 10 skills to learn
+    rows = "<tr><th>Skill</th><th>Area</th><th>Jobs asking</th><th>My level</th></tr>";
+    for (const s of data.learn_next.slice(0, 10)) {
+      rows += `<tr><td>${s.skill}</td><td>${s.area}</td><td>${s.jobs}</td><td>${s.my_level}</td></tr>`;
+    }
+    document.getElementById("learn").innerHTML = rows;
+
+    // Table 3: jobs, best match first, with an area filter
+    const jobs = data.jobs.sort((a, b) => b.match - a.match);
+    const filter = document.getElementById("area-filter");
+    for (const a of data.areas) {
+      filter.innerHTML += `<option>${a.area}</option>`;
+    }
+    function showJobs() {
+      let rows = "<tr><th>Match</th><th>Job</th><th>Skills asked</th></tr>";
+      for (const j of jobs) {
+        if (filter.value && j.area !== filter.value) continue;   // skip other areas
+        const tags = j.skills.map(s => `<span class="tag">${safe(s)}</span>`).join("");
+        rows += `<tr><td>${j.match}%</td>
+                 <td><a href="${safe(j.url)}" target="_blank">${safe(j.title)}</a><br>
+                     <span class="note">${safe(j.company)}, ${safe(j.location)}</span></td>
+                 <td>${tags}</td></tr>`;
+      }
+      document.getElementById("jobs").innerHTML = rows;
+    }
+    filter.addEventListener("change", showJobs);   // redraw when the filter changes
+    showJobs();
+  });
+</script>
+</body>
+</html>
