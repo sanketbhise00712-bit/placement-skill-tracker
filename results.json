@@ -1736,6 +1736,39 @@
   ],
   "courses": [
     {
+      "code": "EE712",
+      "name": "Embedded Systems Design",
+      "group": "Sem 2 core",
+      "score": 53.0,
+      "skills": [
+        "Embedded C",
+        "RTOS",
+        "Embedded Linux / drivers",
+        "AMBA / AXI",
+        "Microcontrollers",
+        "Serial protocols",
+        "FPGA"
+      ],
+      "label": "Suggested"
+    },
+    {
+      "code": "EE705",
+      "name": "VLSI Design Lab",
+      "group": "Sem 2 core",
+      "score": 52.0,
+      "skills": [
+        "RTL design",
+        "Computer architecture",
+        "Synthesis",
+        "Verilog",
+        "Serial protocols",
+        "FPGA",
+        "Testbench",
+        "VHDL"
+      ],
+      "label": "Suggested"
+    },
+    {
       "code": "EE721",
       "name": "Hardware Description Language",
       "group": "Sem 1 core",
@@ -1751,20 +1784,6 @@
       "label": "Suggested"
     },
     {
-      "code": "EE712",
-      "name": "Embedded Systems Design",
-      "group": "Sem 2 core",
-      "score": 42.0,
-      "skills": [
-        "Embedded C",
-        "RTOS",
-        "Embedded Linux / drivers",
-        "Microcontrollers",
-        "Serial protocols"
-      ],
-      "label": "Suggested"
-    },
-    {
       "code": "EE6104",
       "name": "Internet of Things",
       "group": "Sem 2 core",
@@ -1774,20 +1793,6 @@
         "Embedded C",
         "Microcontrollers",
         "Serial protocols"
-      ],
-      "label": "Suggested"
-    },
-    {
-      "code": "EE705",
-      "name": "VLSI Design Lab",
-      "group": "Sem 2 core",
-      "score": 33.0,
-      "skills": [
-        "RTL design",
-        "Synthesis",
-        "Verilog",
-        "FPGA",
-        "Testbench"
       ],
       "label": "Additional learning"
     },
@@ -1830,15 +1835,37 @@
       "label": "Additional learning"
     },
     {
+      "code": "EE748",
+      "name": "Advanced Topics in Computer Architecture",
+      "group": "Elective I/III",
+      "score": 25.3,
+      "skills": [
+        "C++",
+        "Computer architecture"
+      ],
+      "label": "Additional learning"
+    },
+    {
       "code": "EE789",
       "name": "Algorithmic Design of Digital Systems",
       "group": "Elective I/III",
-      "score": 24.0,
+      "score": 22.7,
       "skills": [
         "RTL design",
         "Synthesis",
-        "Testbench",
         "VHDL"
+      ],
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE800",
+      "name": "High Speed Interconnects: Signaling and Synchronization",
+      "group": "Elective I/III",
+      "score": 21.4,
+      "skills": [
+        "High-speed interfaces",
+        "Analog IC design",
+        "Signal integrity"
       ],
       "label": "Additional learning"
     },
@@ -1862,28 +1889,6 @@
       "skills": [
         "Python",
         "ML / AI accelerators"
-      ],
-      "label": "Additional learning"
-    },
-    {
-      "code": "EE748",
-      "name": "Advanced Topics in Computer Architecture",
-      "group": "Elective I/III",
-      "score": 18.0,
-      "skills": [
-        "Computer architecture",
-        "ML / AI accelerators"
-      ],
-      "label": "Additional learning"
-    },
-    {
-      "code": "EE800",
-      "name": "High Speed Interconnects: Signaling and Synchronization",
-      "group": "Elective I/III",
-      "score": 17.4,
-      "skills": [
-        "High-speed interfaces",
-        "Signal integrity"
       ],
       "label": "Additional learning"
     },
@@ -1969,7 +1974,6 @@
   ],
   "self_learn": [
     "Post-silicon validation",
-    "C++",
     "Automotive (CAN / AUTOSAR)"
   ]
 }
