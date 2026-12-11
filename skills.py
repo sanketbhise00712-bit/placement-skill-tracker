@@ -57,6 +57,12 @@ SKILLS = {
     "Shell scripting":    ("Programming", ["shell scripting", "bash"]),
     "MATLAB":             ("Programming", ["matlab", "simulink"]),
 
+    # --- Analog IC and signal processing ---
+    "Analog IC design":   ("Analog IC", ["analog ic", "mixed-signal", "mixed signal", "ams", "pll", "ldo",
+                                          "bandgap", "cmos analog", "transistor-level", "data converter"]),
+    "DSP":                ("Signal processing", ["dsp", "digital signal processing", "signal processing",
+                                                  "filter design"]),
+
     # --- Hardware for ML ---
     "ML / AI accelerators": ("ML hardware", ["machine learning", "deep learning", "neural network", "ai accelerator", "npu"]),
     "Computer architecture": ("ML hardware", ["computer architecture", "cpu", "gpu", "risc-v", "instruction set"]),

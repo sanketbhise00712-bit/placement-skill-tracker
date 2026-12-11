@@ -30,6 +30,11 @@
 <p class="note">Skills many jobs ask for, where my level (0-3) is low.</p>
 <table id="learn"></table>
 
+<h2>IITB courses (EE5) to consider</h2>
+<p class="note">Score = how many in-demand skills the course teaches that I am weak in. Max 3 courses per semester; the rest are additional learning. Course skills are guessed from course names.</p>
+<table id="courses"></table>
+<p class="note" id="self-learn"></p>
+
 <h2>Jobs</h2>
 <p>Area: <select id="area-filter"><option value="">All</option></select></p>
 <table id="jobs"></table>
@@ -67,7 +72,19 @@ fetch("results.json")
     }
     document.getElementById("learn").innerHTML = rows;
 
-    // Table 3: jobs, best match first, with an area filter
+    // Table 3: course suggestions (only if recommend.py has run)
+    if (data.courses) {
+      rows = "<tr><th>Course</th><th>Type</th><th>Score</th><th>Teaches</th><th></th></tr>";
+      for (const c of data.courses) {
+        const tags = c.skills.map(s => `<span class="tag">${s}</span>`).join("");
+        rows += `<tr><td><b>${c.code}</b> ${c.name}</td><td>${c.group}</td><td>${c.score}</td><td>${tags}</td><td>${c.label}</td></tr>`;
+      }
+      document.getElementById("courses").innerHTML = rows;
+      document.getElementById("self-learn").textContent =
+        "In-demand skills no course covers (self-study or project): " + data.self_learn.join(", ");
+    }
+
+    // Table 4: jobs, best match first, with an area filter
     const jobs = data.jobs.sort((a, b) => b.match - a.match);
     const filter = document.getElementById("area-filter");
     for (const a of data.areas) {

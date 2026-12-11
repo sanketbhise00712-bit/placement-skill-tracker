@@ -533,6 +533,7 @@
       "Embedded Linux / drivers",
       "Serial protocols",
       "Python",
+      "Analog IC design",
       "Computer architecture"
     ],
     "is_hardware": true
@@ -625,6 +626,7 @@
       "EMI / EMC",
       "Embedded Linux / drivers",
       "Serial protocols",
+      "Analog IC design",
       "Computer architecture"
     ],
     "is_hardware": true
@@ -688,6 +690,7 @@
       "Lab equipment",
       "Embedded Linux / drivers",
       "Serial protocols",
+      "Analog IC design",
       "Computer architecture"
     ],
     "is_hardware": true
@@ -732,7 +735,8 @@
       "Signal integrity",
       "High-speed interfaces",
       "EMI / EMC",
-      "Serial protocols"
+      "Serial protocols",
+      "Analog IC design"
     ],
     "is_hardware": true
   },
@@ -758,6 +762,7 @@
       "Post-silicon validation",
       "C++",
       "Python",
+      "DSP",
       "ML / AI accelerators",
       "Computer architecture"
     ],
@@ -793,6 +798,7 @@
       "Embedded C",
       "Automotive (CAN / AUTOSAR)",
       "C++",
+      "DSP",
       "ML / AI accelerators"
     ],
     "is_hardware": true
@@ -862,7 +868,8 @@
       "Circuit simulation",
       "Microcontrollers",
       "Serial protocols",
-      "Automotive (CAN / AUTOSAR)"
+      "Automotive (CAN / AUTOSAR)",
+      "Analog IC design"
     ],
     "is_hardware": true
   },
@@ -1060,7 +1067,8 @@
       "EMI / EMC",
       "Circuit simulation",
       "Microcontrollers",
-      "Serial protocols"
+      "Serial protocols",
+      "Analog IC design"
     ],
     "is_hardware": true
   },
@@ -1261,7 +1269,8 @@
       "PCB design",
       "Signal integrity",
       "Lab equipment",
-      "Automotive (CAN / AUTOSAR)"
+      "Automotive (CAN / AUTOSAR)",
+      "DSP"
     ],
     "is_hardware": true
   },

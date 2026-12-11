@@ -22,6 +22,10 @@ MY_SKILLS = {
     "Automotive (CAN / AUTOSAR)": 2,
     "Embedded C": 1,               # can read code, little writing
 
+    # Analog IC and DSP
+    "Analog IC design": 1,         # EE618 (TIA in 65 nm) - please re-rate
+    # DSP: 0 (no DSP course yet)
+
     # Digital design
     "STA (timing)": 3,
     "Verilog": 1,

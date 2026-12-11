@@ -225,11 +225,25 @@
       "priority": 4.0
     },
     {
+      "skill": "Analog IC design",
+      "area": "Analog IC",
+      "jobs": 6,
+      "my_level": 1,
+      "priority": 4.0
+    },
+    {
       "skill": "JTAG",
       "area": "DFT",
       "jobs": 5,
       "my_level": 1,
       "priority": 3.3
+    },
+    {
+      "skill": "DSP",
+      "area": "Signal processing",
+      "jobs": 3,
+      "my_level": 0,
+      "priority": 3.0
     },
     {
       "skill": "Signal integrity",
@@ -719,9 +733,10 @@
         "Embedded Linux / drivers",
         "Serial protocols",
         "Python",
+        "Analog IC design",
         "Computer architecture"
       ],
-      "match": 58,
+      "match": 56,
       "area": "Board hardware"
     },
     {
@@ -771,9 +786,10 @@
         "EMI / EMC",
         "Embedded Linux / drivers",
         "Serial protocols",
+        "Analog IC design",
         "Computer architecture"
       ],
-      "match": 55,
+      "match": 53,
       "area": "Board hardware"
     },
     {
@@ -821,9 +837,10 @@
         "Lab equipment",
         "Embedded Linux / drivers",
         "Serial protocols",
+        "Analog IC design",
         "Computer architecture"
       ],
-      "match": 60,
+      "match": 58,
       "area": "Board hardware"
     },
     {
@@ -865,9 +882,10 @@
         "Signal integrity",
         "High-speed interfaces",
         "EMI / EMC",
-        "Serial protocols"
+        "Serial protocols",
+        "Analog IC design"
       ],
-      "match": 62,
+      "match": 59,
       "area": "Board hardware"
     },
     {
@@ -882,10 +900,11 @@
         "Post-silicon validation",
         "C++",
         "Python",
+        "DSP",
         "ML / AI accelerators",
         "Computer architecture"
       ],
-      "match": 21,
+      "match": 19,
       "area": "Digital design"
     },
     {
@@ -917,9 +936,10 @@
         "Embedded C",
         "Automotive (CAN / AUTOSAR)",
         "C++",
+        "DSP",
         "ML / AI accelerators"
       ],
-      "match": 33,
+      "match": 27,
       "area": "Embedded"
     },
     {
@@ -986,9 +1006,10 @@
         "Circuit simulation",
         "Microcontrollers",
         "Serial protocols",
-        "Automotive (CAN / AUTOSAR)"
+        "Automotive (CAN / AUTOSAR)",
+        "Analog IC design"
       ],
-      "match": 70,
+      "match": 67,
       "area": "Board hardware"
     },
     {
@@ -1166,9 +1187,10 @@
         "EMI / EMC",
         "Circuit simulation",
         "Microcontrollers",
-        "Serial protocols"
+        "Serial protocols",
+        "Analog IC design"
       ],
-      "match": 76,
+      "match": 71,
       "area": "Board hardware"
     },
     {
@@ -1331,9 +1353,10 @@
         "PCB design",
         "Signal integrity",
         "Lab equipment",
-        "Automotive (CAN / AUTOSAR)"
+        "Automotive (CAN / AUTOSAR)",
+        "DSP"
       ],
-      "match": 75,
+      "match": 60,
       "area": "Board hardware"
     },
     {
@@ -1710,5 +1733,243 @@
       "match": 67,
       "area": "Board hardware"
     }
+  ],
+  "courses": [
+    {
+      "code": "EE721",
+      "name": "Hardware Description Language",
+      "group": "Sem 1 core",
+      "score": 43.0,
+      "skills": [
+        "SystemVerilog",
+        "RTL design",
+        "Synthesis",
+        "Verilog",
+        "Testbench",
+        "VHDL"
+      ],
+      "label": "Suggested"
+    },
+    {
+      "code": "EE712",
+      "name": "Embedded Systems Design",
+      "group": "Sem 2 core",
+      "score": 42.0,
+      "skills": [
+        "Embedded C",
+        "RTOS",
+        "Embedded Linux / drivers",
+        "Microcontrollers",
+        "Serial protocols"
+      ],
+      "label": "Suggested"
+    },
+    {
+      "code": "EE6104",
+      "name": "Internet of Things",
+      "group": "Sem 2 core",
+      "score": 36.7,
+      "skills": [
+        "Python",
+        "Embedded C",
+        "Microcontrollers",
+        "Serial protocols"
+      ],
+      "label": "Suggested"
+    },
+    {
+      "code": "EE705",
+      "name": "VLSI Design Lab",
+      "group": "Sem 2 core",
+      "score": 33.0,
+      "skills": [
+        "RTL design",
+        "Synthesis",
+        "Verilog",
+        "FPGA",
+        "Testbench"
+      ],
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE739",
+      "name": "Processor Design",
+      "group": "Elective I/III",
+      "score": 32.0,
+      "skills": [
+        "RTL design",
+        "Computer architecture",
+        "Verilog",
+        "Testbench"
+      ],
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE750",
+      "name": "DSP System Design and Implementation",
+      "group": "Sem 1 core",
+      "score": 25.7,
+      "skills": [
+        "RTL design",
+        "Verilog",
+        "FPGA",
+        "DSP"
+      ],
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE675",
+      "name": "Microprocessor Applications in Power Electronics",
+      "group": "Elective I/III",
+      "score": 25.7,
+      "skills": [
+        "Embedded C",
+        "Power electronics",
+        "Microcontrollers"
+      ],
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE789",
+      "name": "Algorithmic Design of Digital Systems",
+      "group": "Elective I/III",
+      "score": 24.0,
+      "skills": [
+        "RTL design",
+        "Synthesis",
+        "Testbench",
+        "VHDL"
+      ],
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE616",
+      "name": "Electronic System Design",
+      "group": "Sem 1 core",
+      "score": 18.7,
+      "skills": [
+        "EMI / EMC",
+        "PCB design",
+        "Signal integrity"
+      ],
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE769",
+      "name": "Introduction to Machine Learning",
+      "group": "Sem 2 core",
+      "score": 18.7,
+      "skills": [
+        "Python",
+        "ML / AI accelerators"
+      ],
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE748",
+      "name": "Advanced Topics in Computer Architecture",
+      "group": "Elective I/III",
+      "score": 18.0,
+      "skills": [
+        "Computer architecture",
+        "ML / AI accelerators"
+      ],
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE800",
+      "name": "High Speed Interconnects: Signaling and Synchronization",
+      "group": "Elective I/III",
+      "score": 17.4,
+      "skills": [
+        "High-speed interfaces",
+        "Signal integrity"
+      ],
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE610",
+      "name": "Image Processing",
+      "group": "Elective I/III",
+      "score": 15.7,
+      "skills": [
+        "Python",
+        "DSP"
+      ],
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE702",
+      "name": "Computer Vision",
+      "group": "Elective I/III",
+      "score": 12.7,
+      "skills": [
+        "Python"
+      ],
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE746",
+      "name": "Neuromorphic Engineering",
+      "group": "Elective I/III",
+      "score": 6.0,
+      "skills": [
+        "ML / AI accelerators"
+      ],
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE699",
+      "name": "Delta Sigma Data Converters",
+      "group": "Elective I/III",
+      "score": 4.0,
+      "skills": [
+        "Analog IC design"
+      ],
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE781",
+      "name": "IC Design for Sensor Systems",
+      "group": "Elective I/III",
+      "score": 4.0,
+      "skills": [
+        "Analog IC design"
+      ],
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE603",
+      "name": "Digital Signal Processing & Applications",
+      "group": "Sem 1 core",
+      "score": 3.0,
+      "skills": [
+        "DSP"
+      ],
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE779",
+      "name": "Advanced Topics in Signal Processing",
+      "group": "Sem 2 core",
+      "score": 3.0,
+      "skills": [
+        "DSP"
+      ],
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE617",
+      "name": "Sensors in Instrumentation",
+      "group": "Sem 1 core",
+      "score": 0.0,
+      "skills": [],
+      "label": "Low match now"
+    }
+  ],
+  "self_learn": [
+    "Post-silicon validation",
+    "C++",
+    "Automotive (CAN / AUTOSAR)"
   ]
 }

@@ -26,6 +26,7 @@ jobs:
           python collector.py
           python extractor.py
           python compare.py
+          python recommend.py
 
       - name: Save new results back to the repo
         run: |
