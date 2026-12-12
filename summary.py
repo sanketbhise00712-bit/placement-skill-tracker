@@ -1,96 +1,92 @@
-# summary.py - the "agent" part: an AI model reads this week's data and writes a short summary
-# Uses GitHub Models (free, small limits). On GitHub Actions the built-in GITHUB_TOKEN
-# is allowed to call it because weekly.yml asks for "models: read" permission.
+# summary.py - weekly summary, written by fixed rules (no AI needed, always free)
+# It reads this week's numbers and fills sentence templates with them.
+# (We first used GitHub Models for this, but GitHub shut that service down on 2026-07-30.)
 # Input:  results.json, trends.json     Output: summary.json
 
 import json
-import os
-import urllib.error
-import urllib.request
 from datetime import date
 
-MODEL = "openai/gpt-4o-mini"      # small, fast model; change here if GitHub changes the list
-URL = "https://models.github.ai/inference/chat/completions"
+# Project / seminar ideas for each news topic (topic names from trends.py).
+# Edit or add your own ideas here.
+TOPIC_IDEAS = {
+    "Chiplets / advanced packaging": "a die-to-die link (UCIe-style) in RTL with a small verification testbench",
+    "AI chips / accelerators": "a small CNN or matrix-multiply accelerator on FPGA, compared with a CPU",
+    "RISC-V": "a pipelined RISC-V core in Verilog, verified with simple assertions",
+    "SiC / GaN power devices": "a GaN or SiC based DC-DC converter design with efficiency measurements",
+    "EV / automotive electronics": "a battery management system (BMS) board with cell balancing and CAN output",
+    "RF / 5G / 6G": "an RF front-end or PLL study with simulation of phase noise",
+    "Photonics": "a survey seminar on silicon photonics for chip-to-chip links",
+    "Memory": "an SRAM or memory controller design with timing analysis",
+    "India fabs / ISM": "a seminar on India's semiconductor mission and which skills new fabs and OSATs need",
+    "Edge AI / IoT": "a low-power IoT sensor node with on-device ML (TinyML) on a microcontroller",
+    "Biomedical electronics": "a wearable ECG or PPG front-end with filtering and a microcontroller",
+    "Quantum": "a seminar on cryo-CMOS control electronics for quantum computers",
+    "EDA / design tools": "an open-source flow study (OpenLANE) on a small design, from RTL to GDS",
+}
 
 
-def build_facts():
-    """Collect the important numbers into a short text. The model only sees this,
-    so it can't make up jobs or courses that are not in our data."""
-    with open("results.json", encoding="utf-8") as f:
-        r = json.load(f)
-    with open("trends.json", encoding="utf-8") as f:
-        t = json.load(f)
+def load(name):
+    with open(name, encoding="utf-8") as f:
+        return json.load(f)
 
+
+def make_bullets(r, t):
+    bullets = []
+
+    # 1) Courses: score card progress and next semester's picks
+    cw = r.get("coursework")
+    take = [c for c in r.get("courses", []) if c["label"] == "Suggested"]
+    if cw and take:
+        core = cw["core"]
+        names = ", ".join(f"{c['code']} ({c['name']})" for c in take)
+        bullets.append(f"Core courses: {len(core['done'])} of {core['needed']} done. "
+                       f"Best picks for next semester: {names}.")
+
+    # 2) The top skill to start, and where to learn it
+    skill = r["learn_next"][0]
+    course = next((c for c in r.get("courses", []) if skill["skill"] in c["skills"]), None)
+    where = (f"{course['code']} teaches it" if course
+             else "no course teaches it, so learn it through self-study or a project")
+    bullets.append(f"Skill to start now: {skill['skill']}. It is asked in {skill['jobs']} jobs "
+                   f"and your level is {skill['my_level']} of 3; {where}.")
+
+    # 3) Where you fit best right now
+    areas = [a for a in r["areas"] if a["jobs"] >= 5]
+    best_area = max(areas, key=lambda a: a["avg_match"])
+    best_job = max(r["jobs"], key=lambda j: j["match"])
+    bullets.append(f"You fit best in {best_area['area']} now ({best_area['avg_match']}% match). "
+                   f"Top job match: {best_job['title']} at {best_job['company']} ({best_job['match']}%).")
+
+    # 4) Biggest gap where real jobs exist: many jobs but low readiness
+    profiles = [p for p in r.get("profiles", []) if p["jobs"] >= 5]
+    if profiles:
+        gap = min(profiles, key=lambda p: p["readiness"])
+        first = gap["courses"][0]["code"] if gap["courses"] else "self-study"
+        bullets.append(f"Biggest gap with real demand: {gap['profile']} ({gap['jobs']} jobs, "
+                       f"you are {gap['readiness']}% ready). Start with {first} and "
+                       f"{', '.join(gap['missing'][:2])}.")
+
+    # 5) News trend and a seminar / project idea from it
     weeks = sorted(t["weekly_topics"])
     now = t["weekly_topics"][weeks[-1]]
-    before = t["weekly_topics"][weeks[-2]] if len(weeks) > 1 else {}
+    if now:
+        top = max(now, key=now.get)
+        text = f"Hottest news topic this week: {top} ({now[top]} mentions"
+        if len(weeks) > 1:
+            change = now[top] - t["weekly_topics"][weeks[-2]].get(top, 0)
+            text += f", {change:+d} from last week"
+        text += ")."
+        if top in TOPIC_IDEAS:
+            text += f" Seminar or project idea: {TOPIC_IDEAS[top]}."
+        bullets.append(text)
 
-    lines = ["MATCH BY AREA (jobs found, my average match %):"]
-    lines += [f"- {a['area']}: {a['jobs']} jobs, {a['avg_match']}%" for a in r["areas"]]
-    lines.append("SKILLS TO LEARN (jobs asking, my level out of 3):")
-    lines += [f"- {s['skill']}: {s['jobs']} jobs, level {s['my_level']}" for s in r["learn_next"][:8]]
-    lines.append("TOP COURSES (code, name, label, main skills):")
-    lines += [f"- {c['code']} {c['name']} ({c['label']}): {', '.join(c['skills'][:4])}"
-              for c in r.get("courses", [])[:6]]
-    lines.append("BEST JOB MATCHES:")
-    jobs = sorted(r["jobs"], key=lambda j: j["match"], reverse=True)[:5]
-    lines += [f"- {j['title']} at {j['company']}: {j['match']}%" for j in jobs]
-    lines.append("NEWS TOPICS THIS WEEK (mentions, change from last week):")
-    lines += [f"- {tp}: {n} ({n - before.get(tp, 0):+d})" if before else f"- {tp}: {n}"
-              for tp, n in list(now.items())[:8]]
-    lines.append("PLACEMENT HEADLINES:")
-    lines += [f"- {a['title']}" for a in t.get("placement_news", [])[:5]]
-    return "\n".join(lines)
-
-
-def ask_model(facts, token):
-    """Send one chat request to GitHub Models and return the reply text."""
-    instructions = (
-        "You help an M.Tech Electrical Engineering student at IIT Bombay (Electronic Systems) "
-        "choose skills, courses and placement roles in hardware/VLSI. "
-        "Using ONLY the facts given, write 5 short bullet points in simple English, "
-        "speaking to the student as 'you': what to focus on this week, which course looks best, "
-        "which skill to start, what the news trend means, and one seminar or MTP topic idea "
-        "based on the news topics. Do not invent numbers, companies or courses. "
-        "Each bullet starts with '- ' and is one or two sentences."
-    )
-    body = {
-        "model": MODEL,
-        "messages": [{"role": "system", "content": instructions},
-                     {"role": "user", "content": facts}],
-        "temperature": 0.3,          # low = steadier, less creative answers
-        "max_tokens": 500,
-    }
-    req = urllib.request.Request(URL, data=json.dumps(body).encode(), headers={
-        "Authorization": f"Bearer {token}",
-        "Content-Type": "application/json",
-    })
-    with urllib.request.urlopen(req, timeout=60) as reply:
-        data = json.loads(reply.read())
-    return data["choices"][0]["message"]["content"].strip()
+    return bullets
 
 
 if __name__ == "__main__":
-    token = os.environ.get("GITHUB_TOKEN")
-    if not token:
-        # On your PC there is no token, so we just show what the model would get
-        print("No GITHUB_TOKEN (normal on your PC). Facts the model would get:\n")
-        print(build_facts())
-        raise SystemExit(0)
-
-    facts = build_facts()
-    try:
-        text = ask_model(facts, token)
-    except Exception as error:
-        # Save the reason so we can read it later with "git pull" (logs need a login to see)
-        reason = str(error)
-        if isinstance(error, urllib.error.HTTPError):      # the server's own message helps most
-            reason += " | " + error.read().decode(errors="ignore")[:500]
-        print("Model call failed:", reason)
-        with open("summary.json", "w", encoding="utf-8") as f:
-            json.dump({"date": date.today().isoformat(), "model": MODEL, "error": reason}, f, indent=2)
-        raise SystemExit(1)
+    bullets = make_bullets(load("results.json"), load("trends.json"))
+    text = "\n".join("- " + b for b in bullets)
     with open("summary.json", "w", encoding="utf-8") as f:
-        json.dump({"date": date.today().isoformat(), "model": MODEL, "text": text},
+        json.dump({"date": date.today().isoformat(), "model": "rule-based", "text": text},
                   f, indent=2, ensure_ascii=False)
     print(text)

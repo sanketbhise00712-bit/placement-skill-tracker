@@ -63,7 +63,7 @@
 
 <section id="glance">
   <div class="card" id="ai-card" style="display:none; margin-top:1rem; background:#f3f7f2; border-color:#d5e6d2">
-    <h3>This week's summary <span class="note">(written by an AI model from the data on this page; it can be wrong, check the tables)</span></h3>
+    <h3>This week's summary <span class="note">(made automatically from the data on this page by fixed rules)</span></h3>
     <ul id="ai-text"></ul>
     <div class="note" id="ai-date"></div>
   </div>
@@ -150,16 +150,16 @@ function fillTable(id, header, rows, show) {
   }
 }
 
-// ---------- AI summary (summary.json, made by summary.py) ----------
+// ---------- Weekly summary (summary.json, made by summary.py) ----------
 fetch("summary.json")
   .then(reply => reply.json())
   .then(s => {
-    if (!s.text) return;     // last AI run failed (summary.json has only "error"): keep card hidden
-    // Each line starting with "- " becomes one bullet; safe() because the text comes from the model
+    if (!s.text) return;     // no summary text (old error file): keep card hidden
+    // Each line starting with "- " becomes one bullet; safe() because it contains job titles from outside sites
     const bullets = s.text.split("\n").filter(l => l.trim().startsWith("-"))
                           .map(l => `<li>${safe(l.trim().slice(1).trim())}</li>`);
     document.getElementById("ai-text").innerHTML = bullets.join("");
-    document.getElementById("ai-date").textContent = `Written ${s.date} by ${s.model}`;
+    document.getElementById("ai-date").textContent = `Made ${s.date}`;
     document.getElementById("ai-card").style.display = "block";
   })
   .catch(() => {});        // no summary yet: keep the card hidden
