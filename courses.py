@@ -65,8 +65,21 @@ COURSES = {
               ["Python"]),                                                   # guess
 }
 
-# Courses already done (autumn 2026) - the recommender skips these
-TAKEN = ["EE618", "EE709", "EE671"]
+# ---- UPDATE THESE EACH SEMESTER ----
+# Courses already finished. They raise your skill levels (see COURSE_LEVEL) and are not suggested again.
+TAKEN = ["EE618", "EE709", "EE671"]          # autumn 2026
+# Courses you are doing right now (move them to TAKEN when the semester ends)
+CURRENT = []                                 # e.g. ["EE712", "EE705"] in spring 2027
+
+# A finished course gives you at least this level (0-3) in each skill it teaches;
+# a current course gives half of it. If my_skills.py says higher, that number wins.
+COURSE_LEVEL = 1.5
+
+# EE5 rule: out of the Sem 1 + Sem 2 core lists, any 6 must be taken
+CORES_NEEDED = 6
+
+# Which core list is offered next semester: "Sem 2 core" (spring) or "Sem 1 core" (autumn)
+NEXT_CORE_LIST = "Sem 2 core"
 
 # Max courses per semester; the rest are shown as "additional learning"
 MAX_PER_SEM = 3

@@ -7,13 +7,38 @@ from collections import Counter
 from datetime import date
 from skills import SKILLS
 from my_skills import MY_SKILLS
+from courses import COURSES, TAKEN, CURRENT, COURSE_LEVEL
 
 MAX_LEVEL = 3
 
 
+def course_skills(code):
+    """Skills a course teaches: hand-written list in courses.py
+    plus skills found in its real content (ee_courses.json), if we have it."""
+    skills = set(COURSES.get(code, ("", "", []))[2])
+    try:
+        with open("ee_courses.json", encoding="utf-8") as f:
+            for c in json.load(f):
+                if c["code"] == code:
+                    skills.update(c["skills"])
+    except FileNotFoundError:
+        pass
+    return skills
+
+
+# Levels you get from courses: finished = COURSE_LEVEL, current = half of it
+FROM_COURSES = {}
+for code in CURRENT:
+    for s in course_skills(code):
+        FROM_COURSES[s] = max(FROM_COURSES.get(s, 0), COURSE_LEVEL / 2)
+for code in TAKEN:
+    for s in course_skills(code):
+        FROM_COURSES[s] = max(FROM_COURSES.get(s, 0), COURSE_LEVEL)
+
+
 def my_level(skill):
-    """Your level in a skill (0 if not listed in my_skills.py)."""
-    return MY_SKILLS.get(skill, 0)
+    """Your level in a skill: the higher of my_skills.py and what your courses gave you."""
+    return max(MY_SKILLS.get(skill, 0), FROM_COURSES.get(skill, 0))
 
 
 def match_percent(job_skills):

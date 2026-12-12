@@ -69,6 +69,7 @@
   </div>
   <div class="cards">
     <div class="card"><h3>Courses to take next</h3><ol id="g-courses"></ol></div>
+    <div class="card"><h3>Core courses (EE5: any 6)</h3><div class="big" id="g-core"></div><div class="note" id="g-core-next"></div></div>
     <div class="card"><h3>Skills to learn next</h3><ol id="g-skills"></ol></div>
     <div class="card"><h3>Where I fit best now</h3><div class="big" id="g-area"></div><div class="note" id="g-job"></div></div>
     <div class="card"><h3>Hottest news topics</h3><ul id="g-topics"></ul></div>
@@ -147,6 +148,7 @@ function fillTable(id, header, rows, show) {
 fetch("summary.json")
   .then(reply => reply.json())
   .then(s => {
+    if (!s.text) return;     // last AI run failed (summary.json has only "error"): keep card hidden
     // Each line starting with "- " becomes one bullet; safe() because the text comes from the model
     const bullets = s.text.split("\n").filter(l => l.trim().startsWith("-"))
                           .map(l => `<li>${safe(l.trim().slice(1).trim())}</li>`);
@@ -200,6 +202,13 @@ fetch("results.json")
       fillTable("courses", "<tr><th></th><th>Course</th><th>Usefulness</th><th>Main skills it teaches</th></tr>", rows, 8);
       document.getElementById("self-learn").textContent =
         "Not taught by any course (self-study or project): " + data.self_learn.join(", ");
+      // Glance card: core course progress
+      if (data.core_plan) {
+        const cp = data.core_plan;
+        document.getElementById("g-core").textContent = `${cp.done.length} of ${cp.needed} done`;
+        document.getElementById("g-core-next").textContent =
+          `Done: ${cp.done.join(", ")}. Best ${cp.left} to finish: ${cp.best_cores.join(", ")}`;
+      }
       // Glance card: the "Take" courses
       document.getElementById("g-courses").innerHTML = courses.filter(c => c.label === "Suggested")
         .map(c => `<li>${c.code} ${safe(c.name)}</li>`).join("");

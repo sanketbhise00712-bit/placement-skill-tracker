@@ -4,7 +4,7 @@
 
 import json
 import os
-from courses import COURSES, TAKEN, MAX_PER_SEM
+from courses import COURSES, TAKEN, CURRENT, MAX_PER_SEM, CORES_NEEDED, NEXT_CORE_LIST
 
 # Real course content from the EE website (made by ee_courses.py), if it exists.
 # Skills = hand-written ones in courses.py + skills found in the real content.
@@ -28,8 +28,8 @@ priority = {item["skill"]: item["priority"] for item in results["learn_next"]}
 
 ranking = []
 for code, (name, group, skills) in all_courses.items():
-    if code in TAKEN:
-        continue                              # already done
+    if code in TAKEN or code in CURRENT:
+        continue                              # already done or doing it now
     # Course score = sum of the priorities of the skills it teaches
     score = sum(priority.get(s, 0) for s in skills)
     # Keep the useful skills, biggest first, to explain the score
@@ -37,20 +37,36 @@ for code, (name, group, skills) in all_courses.items():
                     key=lambda s: priority[s], reverse=True)
     # Link to the course page on the EE website (only for EE courses)
     url = f"https://www.ee.iitb.ac.in/academics/courses/{code}/" if code.startswith("EE") else ""
-    ranking.append({"code": code, "name": name, "group": group,
+    ranking.append({"code": code, "name": name, "group": group, "core": "core" in group,
                     "score": round(score, 1), "skills": useful, "url": url})
 
 ranking.sort(key=lambda c: c["score"], reverse=True)
 
-# You can take at most MAX_PER_SEM courses a semester: the top ones are "Suggested",
-# the other useful ones are "Additional learning" (audit, NPTEL, self-study)
-for i, c in enumerate(ranking):
-    if c["score"] == 0:
-        c["label"] = "Low match now"
-    elif i < MAX_PER_SEM:
+# EE5 rule: any CORES_NEEDED courses from the Sem 1 + Sem 2 core lists.
+core_codes = [code for code, (_, group, _) in COURSES.items() if "core" in group]
+cores_done = [c for c in TAKEN + CURRENT if c in core_codes]
+cores_left = max(0, CORES_NEEDED - len(cores_done))
+
+# Next semester: at most MAX_PER_SEM courses. Cores still needed come first,
+# then the best other courses fill any free places. The rest = "Additional learning".
+# (only cores from the list offered next semester)
+best_cores = [c for c in ranking if c["group"] == NEXT_CORE_LIST][:min(cores_left, MAX_PER_SEM)]
+best_other = [c for c in ranking if c not in best_cores and c["score"] > 0]
+take_next = best_cores + best_other[:MAX_PER_SEM - len(best_cores)]
+for c in ranking:
+    if c in take_next:
         c["label"] = "Suggested"
+    elif c["score"] == 0:
+        c["label"] = "Low match now"
     else:
         c["label"] = "Additional learning"
+# Keep the suggested ones at the top of the list
+ranking.sort(key=lambda c: (c["label"] != "Suggested", -c["score"]))
+
+core_plan = {"done": cores_done, "needed": CORES_NEEDED, "left": cores_left,
+             "best_cores": [c["code"] for c in ranking if c["core"]][:cores_left]}
+print(f"Core courses: {len(cores_done)} of {CORES_NEEDED} done ({', '.join(cores_done)}); "
+      f"{cores_left} left. Best cores to finish the rule: {', '.join(core_plan['best_cores'])}\n")
 
 print("Course suggestions (higher score = teaches more in-demand skills you lack)\n")
 for c in ranking:
@@ -64,5 +80,6 @@ print("\nIn-demand skills no course covers (self-study or project):", ", ".join(
 
 results["courses"] = ranking
 results["self_learn"] = self_learn
+results["core_plan"] = core_plan
 with open("results.json", "w", encoding="utf-8") as f:
     json.dump(results, f, indent=2, ensure_ascii=False)

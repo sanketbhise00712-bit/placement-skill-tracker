@@ -5,6 +5,7 @@
 
 import json
 import os
+import urllib.error
 import urllib.request
 from datetime import date
 
@@ -78,7 +79,17 @@ if __name__ == "__main__":
         raise SystemExit(0)
 
     facts = build_facts()
-    text = ask_model(facts, token)
+    try:
+        text = ask_model(facts, token)
+    except Exception as error:
+        # Save the reason so we can read it later with "git pull" (logs need a login to see)
+        reason = str(error)
+        if isinstance(error, urllib.error.HTTPError):      # the server's own message helps most
+            reason += " | " + error.read().decode(errors="ignore")[:500]
+        print("Model call failed:", reason)
+        with open("summary.json", "w", encoding="utf-8") as f:
+            json.dump({"date": date.today().isoformat(), "model": MODEL, "error": reason}, f, indent=2)
+        raise SystemExit(1)
     with open("summary.json", "w", encoding="utf-8") as f:
         json.dump({"date": date.today().isoformat(), "model": MODEL, "text": text},
                   f, indent=2, ensure_ascii=False)
