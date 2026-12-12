@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write              # allows the job to save (commit) new results
+  models: read                 # allows the job to use GitHub Models (free AI) for summary.py
 
 jobs:
   update:
@@ -29,10 +30,15 @@ jobs:
           python recommend.py
           python trends.py
 
+      - name: AI weekly summary (allowed to fail)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python summary.py || echo "Summary failed, keeping last week's"
+
       - name: Save new results back to the repo
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add jobs.json jobs_tagged.json results.json trends.json
+          git add *.json                # all data files (summary.json may be missing)
           git commit -m "Weekly update" || echo "Nothing changed"
           git push
