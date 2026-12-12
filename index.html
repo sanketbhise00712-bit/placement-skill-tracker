@@ -1,67 +1,144 @@
 <!DOCTYPE html>
-<!-- index.html - Step 6: the web page. It reads results.json and shows it. -->
+<!-- index.html - the web page. It reads results.json and trends.json and shows them. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Placement skill tracker</title>
 <style>
-  body  { font-family: system-ui, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; color: #222; line-height: 1.5; }
-  h1    { margin-bottom: 0; }
-  .note { color: #666; font-size: 14px; }
-  table { width: 100%; border-collapse: collapse; margin: 0.5rem 0 2rem; font-size: 14px; }
-  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #ddd; vertical-align: top; }
-  th    { background: #f4f4f4; }
-  .bar  { background: #e8e8e8; height: 10px; border-radius: 5px; width: 150px; display: inline-block; vertical-align: middle; margin-right: 6px; }
-  .fill { background: #2f6fb3; height: 10px; border-radius: 5px; }
-  .tag  { display: inline-block; background: #eef3f9; color: #1d4f85; border-radius: 4px; padding: 0 6px; margin: 2px; font-size: 12px; }
+  body   { font-family: system-ui, sans-serif; max-width: 960px; margin: 0 auto; padding: 0 1rem 3rem; color: #222; line-height: 1.5; }
+  header { padding: 1.5rem 0 0.5rem; }
+  h1     { margin: 0; font-size: 26px; }
+  h2     { margin-top: 2.5rem; padding-top: 0.5rem; border-top: 1px solid #e5e5e5; }
+  nav    { position: sticky; top: 0; background: #fff; padding: 8px 0; border-bottom: 1px solid #e5e5e5; z-index: 1; }
+  nav a  { margin-right: 14px; font-size: 14px; text-decoration: none; }
+  .note  { color: #666; font-size: 14px; }
+  a      { color: #1d4f85; }
+
+  /* "At a glance" cards */
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 1rem; }
+  .card  { background: #f6f8fb; border: 1px solid #e1e7ef; border-radius: 10px; padding: 12px 14px; }
+  .card h3 { margin: 0 0 6px; font-size: 13px; color: #555; font-weight: 600; text-transform: none; }
+  .card ol, .card ul { margin: 0; padding-left: 18px; font-size: 15px; }
+  .big   { font-size: 20px; font-weight: 600; }
+
+  /* Tables: scroll sideways on small screens instead of squeezing */
+  .scroll { overflow-x: auto; }
+  table  { width: 100%; border-collapse: collapse; margin: 0.5rem 0; font-size: 14px; }
+  th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid #eee; vertical-align: top; }
+  th     { background: #f4f4f4; font-weight: 600; }
+  tr.extra { display: none; }               /* rows hidden until "Show all" */
+  table.open tr.extra { display: table-row; }
+  button.more { margin: 4px 0 0; padding: 4px 10px; font-size: 13px; cursor: pointer; border: 1px solid #ccc; background: #fff; border-radius: 6px; }
+
+  .bar   { background: #e8e8e8; height: 10px; border-radius: 5px; width: 120px; display: inline-block; vertical-align: middle; margin-right: 6px; }
+  .fill  { background: #2f6fb3; height: 10px; border-radius: 5px; }
+  .tag   { display: inline-block; background: #eef3f9; color: #1d4f85; border-radius: 4px; padding: 0 6px; margin: 2px; font-size: 12px; }
+  .pill  { display: inline-block; border-radius: 10px; padding: 0 8px; font-size: 12px; font-weight: 600; }
+  .High  { background: #fde8e8; color: #9b1c1c; }
+  .Medium{ background: #fdf3dc; color: #8a5a00; }
+  .Low   { background: #eef1f4; color: #555; }
+  .good  { background: #e4f4e8; color: #1e6b34; }
   select { padding: 4px; font-size: 14px; }
-  a     { color: #1d4f85; }
+  ul.news li { margin-bottom: 6px; }
+
+  @media (max-width: 600px) {
+    h1 { font-size: 21px; }
+    table { font-size: 13px; }
+    .bar { width: 70px; }
+  }
 </style>
 </head>
 <body>
-<h1>Placement skill tracker</h1>
-<p class="note">India hardware/VLSI job posts compared with my skills. Last updated: <span id="updated">...</span></p>
+<header>
+  <h1>Placement skill tracker</h1>
+  <p class="note">India hardware/VLSI job posts compared with my skills, plus IITB courses and tech news.
+     Jobs updated: <span id="updated">...</span> &middot; News updated: <span id="trends-updated">...</span></p>
+</header>
 
-<h2>Match by area</h2>
-<table id="areas"></table>
+<nav>
+  <a href="#glance">At a glance</a><a href="#courses-sec">Courses</a><a href="#skills-sec">Skills</a>
+  <a href="#areas-sec">Areas</a><a href="#news-sec">News</a><a href="#jobs-sec">Jobs</a>
+</nav>
 
-<h2>Learn next</h2>
-<p class="note">Skills many jobs ask for, where my level (0-3) is low.</p>
-<table id="learn"></table>
+<section id="glance">
+  <div class="cards">
+    <div class="card"><h3>Courses to take next</h3><ol id="g-courses"></ol></div>
+    <div class="card"><h3>Skills to learn next</h3><ol id="g-skills"></ol></div>
+    <div class="card"><h3>Where I fit best now</h3><div class="big" id="g-area"></div><div class="note" id="g-job"></div></div>
+    <div class="card"><h3>Hottest news topics</h3><ul id="g-topics"></ul></div>
+  </div>
+</section>
 
-<h2>IITB courses (EE5) to consider</h2>
-<p class="note">Score = how many in-demand skills the course teaches that I am weak in. Max 3 courses per semester; the rest are additional learning. Course skills come from the course content on the EE department website, plus my own notes. Click a course code to open its page.</p>
-<table id="courses"></table>
+<h2 id="courses-sec">IITB courses to consider</h2>
+<p class="note">Courses that teach in-demand skills I am weak in. I can take max 3 per semester; the rest are additional learning (audit, NPTEL, self-study). Click a course code to open its page.</p>
+<div class="scroll"><table id="courses"></table></div>
 <p class="note" id="self-learn"></p>
 
-<h2>News trends</h2>
-<p class="note">Topics and skills mentioned in tech news this week (RSS feeds). Change = compared with last week. Last updated: <span id="trends-updated">...</span></p>
-<table id="topics"></table>
-<h3>Placement news</h3>
-<ul id="placement-news"></ul>
-<h3>Recent tech news</h3>
-<ul id="tech-news"></ul>
+<h2 id="skills-sec">Skills to learn</h2>
+<p class="note">Priority is High when many jobs ask for the skill and my level is low.</p>
+<div class="scroll"><table id="learn"></table></div>
 
-<h2>Jobs</h2>
+<h2 id="areas-sec">How well I match each area</h2>
+<p class="note">Average match = how much of each job's skill list I already have.</p>
+<div class="scroll"><table id="areas"></table></div>
+
+<h2 id="news-sec">News trends</h2>
+<p class="note">Technology topics mentioned in tech news this week. Change = compared with last week ("-" until there are 2 weeks of data).</p>
+<div class="scroll"><table id="topics"></table></div>
+<h3>Placement news</h3>
+<ul class="news" id="placement-news"></ul>
+<h3>Recent tech news</h3>
+<ul class="news" id="tech-news"></ul>
+
+<h2 id="jobs-sec">Jobs</h2>
 <p>Area: <select id="area-filter"><option value="">All</option></select></p>
-<table id="jobs"></table>
+<div class="scroll"><table id="jobs"></table></div>
 
 <script>
-// A small helper: makes a progress bar for a 0-100 number
-function bar(percent) {
-  return `<div class="bar"><div class="fill" style="width:${percent}%"></div></div>`;
-}
+// ---------- Small helpers ----------
 
-// Text from job posts could contain < or >, so we escape it before showing it
+// Text from outside sites could contain < or >, so we escape it before showing it
 function safe(text) {
   const div = document.createElement("div");
   div.textContent = text;
   return div.innerHTML;
 }
 
-// 1) Download results.json, 2) fill each table
-// News trends come from a second file, trends.json (made by trends.py)
+// A progress bar for a 0-100 number
+function bar(percent) {
+  return `<div class="bar"><div class="fill" style="width:${percent}%"></div></div>`;
+}
+
+// Turn a number into High / Medium / Low, compared with the biggest number in the list
+function level(value, max) {
+  if (value >= max * 2 / 3) return "High";
+  if (value >= max / 3) return "Medium";
+  return "Low";
+}
+const pill = word => `<span class="pill ${word}">${word}</span>`;
+const tags = list => list.map(s => `<span class="tag">${safe(s)}</span>`).join("");
+
+// Fill a table. Only the first `show` rows are visible; a button shows the rest.
+function fillTable(id, header, rows, show) {
+  const table = document.getElementById(id);
+  table.classList.remove("open");                    // start short again after a redraw
+  table.innerHTML = header + rows.map((r, i) => i < show ? r : r.replace("<tr", '<tr class="extra"')).join("");
+  const old = table.parentElement.querySelector("button.more");
+  if (old) old.remove();                              // remove last button when redrawing
+  if (rows.length > show) {
+    const btn = document.createElement("button");
+    btn.className = "more";
+    btn.textContent = `Show all ${rows.length}`;
+    btn.onclick = () => {
+      const open = table.classList.toggle("open");
+      btn.textContent = open ? "Show less" : `Show all ${rows.length}`;
+    };
+    table.parentElement.appendChild(btn);
+  }
+}
+
+// ---------- News trends (trends.json, made by trends.py) ----------
 fetch("trends.json")
   .then(reply => reply.json())
   .then(t => {
@@ -69,71 +146,78 @@ fetch("trends.json")
     const weeks = Object.keys(t.weekly_topics).sort();        // e.g. ["2026-W50", "2026-W51"]
     const now = t.weekly_topics[weeks[weeks.length - 1]];
     const before = weeks.length > 1 ? t.weekly_topics[weeks[weeks.length - 2]] : null;
-    let rows = "<tr><th>Topic</th><th>Mentions this week</th><th>Change</th></tr>";
-    for (const [topic, n] of Object.entries(now)) {
-      const change = before ? n - (before[topic] || 0) : "-";  // "-" until we have 2 weeks
-      rows += `<tr><td>${topic}</td><td>${n}</td><td>${change > 0 ? "+" + change : change}</td></tr>`;
-    }
-    document.getElementById("topics").innerHTML = rows;
-    // Headlines as links (text escaped with safe(), it comes from outside sites)
-    const link = a => `<li><a href="${safe(a.link)}" target="_blank">${safe(a.title)}</a> <span class="note">${safe(a.source)}, ${safe(a.date)}</span></li>`;
-    document.getElementById("placement-news").innerHTML = t.placement_news.slice(0, 8).map(link).join("");
-    document.getElementById("tech-news").innerHTML = t.articles.slice(0, 10).map(link).join("");
-  })
-  .catch(() => { document.getElementById("trends-updated").textContent = "no trends yet"; });
+    const rows = Object.entries(now).map(([topic, n]) => {
+      const change = before ? n - (before[topic] || 0) : "-";
+      return `<tr><td>${topic}</td><td>${n}</td><td>${change > 0 ? "+" + change : change}</td></tr>`;
+    });
+    fillTable("topics", "<tr><th>Topic</th><th>Mentions this week</th><th>Change</th></tr>", rows, 6);
 
+    // Glance card: top 3 topics
+    document.getElementById("g-topics").innerHTML =
+      Object.keys(now).slice(0, 3).map(tp => `<li>${tp}</li>`).join("");
+
+    // Headlines as links
+    const link = a => `<li><a href="${safe(a.link)}" target="_blank">${safe(a.title)}</a><br><span class="note">${safe(a.source)}, ${safe(a.date)}</span></li>`;
+    document.getElementById("placement-news").innerHTML = t.placement_news.slice(0, 6).map(link).join("");
+    document.getElementById("tech-news").innerHTML = t.articles.slice(0, 8).map(link).join("");
+  })
+  .catch(() => { document.getElementById("trends-updated").textContent = "no data yet"; });
+
+// ---------- Jobs, skills, courses (results.json, made by compare.py + recommend.py) ----------
 fetch("results.json")
   .then(reply => reply.json())
   .then(data => {
     document.getElementById("updated").textContent = data.updated;
 
-    // Table 1: areas
-    let rows = "<tr><th>Area</th><th>Jobs</th><th>My average match</th></tr>";
-    for (const a of data.areas) {
-      rows += `<tr><td>${a.area}</td><td>${a.jobs}</td><td>${bar(a.avg_match)} ${a.avg_match}%</td></tr>`;
-    }
-    document.getElementById("areas").innerHTML = rows;
-
-    // Table 2: top 10 skills to learn
-    rows = "<tr><th>Skill</th><th>Area</th><th>Jobs asking</th><th>My level</th></tr>";
-    for (const s of data.learn_next.slice(0, 10)) {
-      rows += `<tr><td>${s.skill}</td><td>${s.area}</td><td>${s.jobs}</td><td>${s.my_level}</td></tr>`;
-    }
-    document.getElementById("learn").innerHTML = rows;
-
-    // Table 3: course suggestions (only if recommend.py has run)
+    // Courses: only ones with a score above 0
     if (data.courses) {
-      rows = "<tr><th>Course</th><th>Type</th><th>Score</th><th>Teaches</th><th></th></tr>";
-      let hidden = 0;
-      for (const c of data.courses) {
-        if (c.score === 0) { hidden++; continue; }      // skip courses that teach none of the skills
-        const tags = c.skills.map(s => `<span class="tag">${safe(s)}</span>`).join("");
+      const courses = data.courses.filter(c => c.score > 0);
+      const maxScore = Math.max(...courses.map(c => c.score));
+      const rows = courses.map(c => {
         const code = c.url ? `<a href="${safe(c.url)}" target="_blank"><b>${c.code}</b></a>` : `<b>${c.code}</b>`;
-        rows += `<tr><td>${code} ${safe(c.name)}</td><td>${c.group}</td><td>${c.score}</td><td>${tags}</td><td>${c.label}</td></tr>`;
-      }
-      if (hidden) rows += `<tr><td colspan="5" class="note">${hidden} more courses teach none of these skills (not shown).</td></tr>`;
-      document.getElementById("courses").innerHTML = rows;
+        const label = c.label === "Suggested" ? `<span class="pill good">Take</span>` : `<span class="note">Extra</span>`;
+        return `<tr><td>${label}</td><td>${code} ${safe(c.name)}<br><span class="note">${safe(c.group)}</span></td>
+                <td>${pill(level(c.score, maxScore))}</td><td>${tags(c.skills.slice(0, 5))}</td></tr>`;
+      });
+      fillTable("courses", "<tr><th></th><th>Course</th><th>Usefulness</th><th>Main skills it teaches</th></tr>", rows, 8);
       document.getElementById("self-learn").textContent =
-        "In-demand skills no course covers (self-study or project): " + data.self_learn.join(", ");
+        "Not taught by any course (self-study or project): " + data.self_learn.join(", ");
+      // Glance card: the "Take" courses
+      document.getElementById("g-courses").innerHTML = courses.filter(c => c.label === "Suggested")
+        .map(c => `<li>${c.code} ${safe(c.name)}</li>`).join("");
     }
 
-    // Table 4: jobs, best match first, with an area filter
+    // Skills to learn
+    const maxP = data.learn_next[0].priority;
+    const skillRows = data.learn_next.filter(s => s.priority > 0).map(s =>
+      `<tr><td>${s.skill}</td><td>${pill(level(s.priority, maxP))}</td><td>${s.jobs} jobs</td>
+           <td>${s.my_level} / 3</td><td class="note">${s.area}</td></tr>`);
+    fillTable("learn", "<tr><th>Skill</th><th>Priority</th><th>Asked in</th><th>My level</th><th>Area</th></tr>", skillRows, 8);
+    document.getElementById("g-skills").innerHTML =
+      data.learn_next.slice(0, 3).map(s => `<li>${s.skill}</li>`).join("");
+
+    // Areas
+    const areaRows = data.areas.map(a =>
+      `<tr><td>${a.area}</td><td>${a.jobs} jobs</td><td>${bar(a.avg_match)} ${a.avg_match}%</td></tr>`);
+    fillTable("areas", "<tr><th>Area</th><th>Jobs found</th><th>My average match</th></tr>", areaRows, 10);
+    const best = [...data.areas].filter(a => a.jobs >= 5).sort((a, b) => b.avg_match - a.avg_match)[0];
+    document.getElementById("g-area").textContent = `${best.area} (${best.avg_match}%)`;
+
+    // Jobs, best match first, with an area filter
     const jobs = data.jobs.sort((a, b) => b.match - a.match);
+    document.getElementById("g-job").innerHTML =
+      `Best job match: ${safe(jobs[0].title)}, ${safe(jobs[0].company)} (${jobs[0].match}%)`;
     const filter = document.getElementById("area-filter");
-    for (const a of data.areas) {
-      filter.innerHTML += `<option>${a.area}</option>`;
-    }
+    for (const a of data.areas) filter.innerHTML += `<option>${a.area}</option>`;
     function showJobs() {
-      let rows = "<tr><th>Match</th><th>Job</th><th>Skills asked</th></tr>";
-      for (const j of jobs) {
-        if (filter.value && j.area !== filter.value) continue;   // skip other areas
-        const tags = j.skills.map(s => `<span class="tag">${safe(s)}</span>`).join("");
-        rows += `<tr><td>${j.match}%</td>
-                 <td><a href="${safe(j.url)}" target="_blank">${safe(j.title)}</a><br>
-                     <span class="note">${safe(j.company)}, ${safe(j.location)}</span></td>
-                 <td>${tags}</td></tr>`;
-      }
-      document.getElementById("jobs").innerHTML = rows;
+      const rows = jobs.filter(j => !filter.value || j.area === filter.value).map(j => {
+        const cls = j.match >= 70 ? "good" : j.match >= 40 ? "Medium" : "Low";
+        return `<tr><td><span class="pill ${cls}">${j.match}%</span></td>
+                <td><a href="${safe(j.url)}" target="_blank">${safe(j.title)}</a><br>
+                    <span class="note">${safe(j.company)}, ${safe(j.location)}</span></td>
+                <td>${tags(j.skills)}</td></tr>`;
+      });
+      fillTable("jobs", "<tr><th>Match</th><th>Job</th><th>Skills asked</th></tr>", rows, 10);
     }
     filter.addEventListener("change", showJobs);   // redraw when the filter changes
     showJobs();
