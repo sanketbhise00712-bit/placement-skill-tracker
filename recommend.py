@@ -4,7 +4,10 @@
 
 import json
 import os
-from courses import COURSES, TAKEN, CURRENT, MAX_PER_SEM, CORES_NEEDED, NEXT_CORE_LIST
+from courses import (COURSES, MY_COURSES, TAKEN, CURRENT, MAX_PER_SEM,
+                     CORES_NEEDED, ELECTIVES_NEEDED, NEXT_CORE_LIST)
+from skills import SKILLS
+from compare import my_level
 
 # Real course content from the EE website (made by ee_courses.py), if it exists.
 # Skills = hand-written ones in courses.py + skills found in the real content.
@@ -44,7 +47,7 @@ ranking.sort(key=lambda c: c["score"], reverse=True)
 
 # EE5 rule: any CORES_NEEDED courses from the Sem 1 + Sem 2 core lists.
 core_codes = [code for code, (_, group, _) in COURSES.items() if "core" in group]
-cores_done = [c for c in TAKEN + CURRENT if c in core_codes]
+cores_done = [c for c, (status, tag) in MY_COURSES.items() if tag == "core"]
 cores_left = max(0, CORES_NEEDED - len(cores_done))
 
 # Next semester: at most MAX_PER_SEM courses. Cores still needed come first,
@@ -81,5 +84,50 @@ print("\nIn-demand skills no course covers (self-study or project):", ", ".join(
 results["courses"] = ranking
 results["self_learn"] = self_learn
 results["core_plan"] = core_plan
+
+# ---------- Score card: 6 core + 4 electives (seminar and project are separate) ----------
+electives_done = [c for c, (status, tag) in MY_COURSES.items() if tag == "elective"]
+extra_done = [f"{c} ({tag})" for c, (status, tag) in MY_COURSES.items() if tag in ("additional", "audit")]
+electives_left = max(0, ELECTIVES_NEEDED - len(electives_done))
+best_electives = [c["code"] for c in ranking if not c["core"] and c["score"] > 0][:electives_left]
+results["coursework"] = {
+    "core": {"done": cores_done, "needed": CORES_NEEDED, "best_next": core_plan["best_cores"]},
+    "elective": {"done": electives_done, "needed": ELECTIVES_NEEDED, "best_next": best_electives},
+    "extra": extra_done,
+}
+print(f"Electives: {len(electives_done)} of {ELECTIVES_NEEDED} done; best next: {', '.join(best_electives)}")
+
+# ---------- Profile paths: one entry per profile (area), all treated equally ----------
+# For each profile: jobs found, my match, my average level in its skills,
+# the skills I miss most, and the courses that would build it most.
+area_info = {a["area"]: a for a in results["areas"]}
+profiles = []
+for area in sorted({a for a, _ in SKILLS.values()} - {"Programming"}):
+    area_skills = [s for s, (a, _) in SKILLS.items() if a == area]
+    avg_level = sum(my_level(s) for s in area_skills) / len(area_skills)
+    missing = sorted(area_skills, key=my_level)[:4]                  # lowest levels first
+    # course value for THIS profile = how much it would lift my weak skills here
+    course_value = []
+    for code, (name, group, skills) in all_courses.items():
+        if code in TAKEN or code in CURRENT:
+            continue
+        gain = sum(3 - my_level(s) for s in skills if s in area_skills)
+        if gain > 0:
+            course_value.append((gain, code, name, group))
+    course_value.sort(reverse=True)
+    profiles.append({
+        "profile": area,
+        "jobs": area_info.get(area, {}).get("jobs", 0),
+        "match": area_info.get(area, {}).get("avg_match"),
+        "readiness": round(100 * avg_level / 3),                     # my skills in this profile, 0-100
+        "missing": missing,
+        "courses": [{"code": c, "name": n, "group": g} for _, c, n, g in course_value[:3]],
+    })
+profiles.sort(key=lambda p: p["readiness"], reverse=True)
+results["profiles"] = profiles
+print("\nProfile paths (readiness = my average level in the profile's skills):")
+for p in profiles:
+    print(f"  {p['profile']:18s} ready {p['readiness']:3d}%  jobs {p['jobs']:3d}  "
+          f"courses: {', '.join(c['code'] for c in p['courses'])}")
 with open("results.json", "w", encoding="utf-8") as f:
     json.dump(results, f, indent=2, ensure_ascii=False)

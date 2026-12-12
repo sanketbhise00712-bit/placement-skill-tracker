@@ -65,18 +65,32 @@ COURSES = {
               ["Python"]),                                                   # guess
 }
 
-# ---- UPDATE THESE EACH SEMESTER ----
-# Courses already finished. They raise your skill levels (see COURSE_LEVEL) and are not suggested again.
-TAKEN = ["EE618", "EE709", "EE671"]          # autumn 2026
-# Courses you are doing right now (move them to TAKEN when the semester ends)
-CURRENT = []                                 # e.g. ["EE712", "EE705"] in spring 2027
+# ---- UPDATE THESE EACH SEMESTER (and change tags at year end if you like) ----
+# Your courses: "CODE": (status, tag)
+#   status: "done" = finished,  "now" = doing it this semester
+#   tag:    "core"       - one of your 6 core courses       (counts in the score card)
+#           "elective"   - one of your 4 electives          (counts in the score card)
+#           "additional" - extra course for learning        (not in the score card)
+#           "audit"      - audited course                   (not in the score card, gives half skill level)
+# (Seminar and project are separate and not listed here.)
+MY_COURSES = {
+    "EE671": ("done", "core"),        # autumn 2026
+    "EE709": ("done", "core"),        # autumn 2026
+    "EE618": ("done", "elective"),    # autumn 2026
+    # spring 2027 example:  "EE712": ("now", "core"),
+}
+
+# Short lists made from MY_COURSES (used by the other scripts - no need to edit)
+TAKEN = [c for c, (status, tag) in MY_COURSES.items() if status == "done"]
+CURRENT = [c for c, (status, tag) in MY_COURSES.items() if status == "now"]
 
 # A finished course gives you at least this level (0-3) in each skill it teaches;
-# a current course gives half of it. If my_skills.py says higher, that number wins.
+# a current or audited course gives half of it. If my_skills.py says higher, that number wins.
 COURSE_LEVEL = 1.5
 
 # EE5 rule: out of the Sem 1 + Sem 2 core lists, any 6 must be taken
 CORES_NEEDED = 6
+ELECTIVES_NEEDED = 4
 
 # Which core list is offered next semester: "Sem 2 core" (spring) or "Sem 1 core" (autumn)
 NEXT_CORE_LIST = "Sem 2 core"

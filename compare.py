@@ -7,7 +7,7 @@ from collections import Counter
 from datetime import date
 from skills import SKILLS
 from my_skills import MY_SKILLS
-from courses import COURSES, TAKEN, CURRENT, COURSE_LEVEL
+from courses import COURSES, MY_COURSES, COURSE_LEVEL
 
 MAX_LEVEL = 3
 
@@ -26,14 +26,15 @@ def course_skills(code):
     return skills
 
 
-# Levels you get from courses: finished = COURSE_LEVEL, current = half of it
+# Levels you get from your courses: finished = COURSE_LEVEL;
+# a course you are doing now, or only auditing, gives half of it
 FROM_COURSES = {}
-for code in CURRENT:
+for code, (status, tag) in MY_COURSES.items():
+    level = COURSE_LEVEL
+    if status == "now" or tag == "audit":
+        level = COURSE_LEVEL / 2
     for s in course_skills(code):
-        FROM_COURSES[s] = max(FROM_COURSES.get(s, 0), COURSE_LEVEL / 2)
-for code in TAKEN:
-    for s in course_skills(code):
-        FROM_COURSES[s] = max(FROM_COURSES.get(s, 0), COURSE_LEVEL)
+        FROM_COURSES[s] = max(FROM_COURSES.get(s, 0), level)
 
 
 def my_level(skill):

@@ -3368,8 +3368,8 @@
   ],
   "core_plan": {
     "done": [
-      "EE709",
-      "EE671"
+      "EE671",
+      "EE709"
     ],
     "needed": 6,
     "left": 4,
@@ -3379,5 +3379,248 @@
       "EE6104",
       "EE721"
     ]
-  }
+  },
+  "coursework": {
+    "core": {
+      "done": [
+        "EE671",
+        "EE709"
+      ],
+      "needed": 6,
+      "best_next": [
+        "EE712",
+        "EE705",
+        "EE6104",
+        "EE721"
+      ]
+    },
+    "elective": {
+      "done": [
+        "EE618"
+      ],
+      "needed": 4,
+      "best_next": [
+        "EE675",
+        "EE668",
+        "EE739"
+      ]
+    },
+    "extra": []
+  },
+  "profiles": [
+    {
+      "profile": "Board hardware",
+      "jobs": 45,
+      "match": 72,
+      "readiness": 81,
+      "missing": [
+        "PCB design",
+        "Signal integrity",
+        "High-speed interfaces",
+        "Power electronics"
+      ],
+      "courses": [
+        {
+          "code": "EE785",
+          "name": "Electromagnetic Interference and Compatibility",
+          "group": "Other EE (PG)"
+        },
+        {
+          "code": "EE7004",
+          "name": "Power Electronic Converter Hardware Design",
+          "group": "Other EE (PG)"
+        },
+        {
+          "code": "EE616",
+          "name": "Electronic System Design",
+          "group": "Sem 1 core"
+        }
+      ]
+    },
+    {
+      "profile": "Analog IC",
+      "jobs": 0,
+      "match": null,
+      "readiness": 50,
+      "missing": [
+        "Analog IC design"
+      ],
+      "courses": [
+        {
+          "code": "EE800",
+          "name": "High Speed Interconnects: Signaling and Synchronization",
+          "group": "Elective I/III"
+        },
+        {
+          "code": "EE794",
+          "name": "Microsystems: Analysis and Design",
+          "group": "Other EE (PG)"
+        },
+        {
+          "code": "EE791",
+          "name": "Power Electronic Converters for Renewable Energy",
+          "group": "Other EE (PG)"
+        }
+      ]
+    },
+    {
+      "profile": "DFT",
+      "jobs": 1,
+      "match": 58,
+      "readiness": 46,
+      "missing": [
+        "JTAG",
+        "Scan / ATPG",
+        "MBIST",
+        "DFT (general)"
+      ],
+      "courses": [
+        {
+          "code": "EE668",
+          "name": "Systems Design",
+          "group": "Other EE (PG)"
+        }
+      ]
+    },
+    {
+      "profile": "Embedded",
+      "jobs": 19,
+      "match": 47,
+      "readiness": 39,
+      "missing": [
+        "RTOS",
+        "Embedded Linux / drivers",
+        "Embedded C",
+        "Microcontrollers"
+      ],
+      "courses": [
+        {
+          "code": "EE712",
+          "name": "Embedded Systems Design",
+          "group": "Sem 2 core"
+        },
+        {
+          "code": "EE6104",
+          "name": "Internet of Things",
+          "group": "Sem 2 core"
+        },
+        {
+          "code": "EE675",
+          "name": "Microprocessor Applications in Power Electronics",
+          "group": "Elective I/III"
+        }
+      ]
+    },
+    {
+      "profile": "Verification",
+      "jobs": 6,
+      "match": 32,
+      "readiness": 33,
+      "missing": [
+        "UVM",
+        "Coverage",
+        "Testbench",
+        "Post-silicon validation"
+      ],
+      "courses": [
+        {
+          "code": "EE739",
+          "name": "Processor Design",
+          "group": "Elective I/III"
+        },
+        {
+          "code": "EE721",
+          "name": "Hardware Description Language",
+          "group": "Sem 1 core"
+        },
+        {
+          "code": "EE705",
+          "name": "VLSI Design Lab",
+          "group": "Sem 2 core"
+        }
+      ]
+    },
+    {
+      "profile": "Digital design",
+      "jobs": 16,
+      "match": 30,
+      "readiness": 18,
+      "missing": [
+        "SystemVerilog",
+        "VHDL",
+        "Synthesis",
+        "Lint / CDC"
+      ],
+      "courses": [
+        {
+          "code": "EE721",
+          "name": "Hardware Description Language",
+          "group": "Sem 1 core"
+        },
+        {
+          "code": "EE705",
+          "name": "VLSI Design Lab",
+          "group": "Sem 2 core"
+        },
+        {
+          "code": "EE789",
+          "name": "Algorithmic Design of Digital Systems",
+          "group": "Elective I/III"
+        }
+      ]
+    },
+    {
+      "profile": "ML hardware",
+      "jobs": 0,
+      "match": null,
+      "readiness": 17,
+      "missing": [
+        "ML / AI accelerators",
+        "Computer architecture"
+      ],
+      "courses": [
+        {
+          "code": "EE782",
+          "name": "Advanced Topics in Machine Learning",
+          "group": "Other EE (PG)"
+        },
+        {
+          "code": "EE779",
+          "name": "Advanced Topics in Signal Processing",
+          "group": "Sem 2 core"
+        },
+        {
+          "code": "EE771",
+          "name": "Recent Topics in Analytical Signal Processing",
+          "group": "Other EE (PG)"
+        }
+      ]
+    },
+    {
+      "profile": "Signal processing",
+      "jobs": 0,
+      "match": null,
+      "readiness": 0,
+      "missing": [
+        "DSP"
+      ],
+      "courses": [
+        {
+          "code": "EE799",
+          "name": "Advanced Antennas",
+          "group": "Other EE (PG)"
+        },
+        {
+          "code": "EE779",
+          "name": "Advanced Topics in Signal Processing",
+          "group": "Sem 2 core"
+        },
+        {
+          "code": "EE771",
+          "name": "Recent Topics in Analytical Signal Processing",
+          "group": "Other EE (PG)"
+        }
+      ]
+    }
+  ]
 }

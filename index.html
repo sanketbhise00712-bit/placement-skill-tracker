@@ -57,7 +57,7 @@
 </header>
 
 <nav>
-  <a href="#glance">At a glance</a><a href="#courses-sec">Courses</a><a href="#skills-sec">Skills</a>
+  <a href="#glance">At a glance</a><a href="#profiles-sec">Profiles</a><a href="#courses-sec">Courses</a><a href="#skills-sec">Skills</a>
   <a href="#areas-sec">Areas</a><a href="#news-sec">News</a><a href="#jobs-sec">Jobs</a>
 </nav>
 
@@ -69,12 +69,18 @@
   </div>
   <div class="cards">
     <div class="card"><h3>Courses to take next</h3><ol id="g-courses"></ol></div>
-    <div class="card"><h3>Core courses (EE5: any 6)</h3><div class="big" id="g-core"></div><div class="note" id="g-core-next"></div></div>
+    <div class="card"><h3>Score card courses</h3><div id="g-core"></div><div class="note" id="g-extra"></div></div>
     <div class="card"><h3>Skills to learn next</h3><ol id="g-skills"></ol></div>
     <div class="card"><h3>Where I fit best now</h3><div class="big" id="g-area"></div><div class="note" id="g-job"></div></div>
     <div class="card"><h3>Hottest news topics</h3><ul id="g-topics"></ul></div>
   </div>
 </section>
+
+<h2 id="profiles-sec">Profile paths</h2>
+<p class="note">Every profile side by side, so I can keep options open. Ready = my average level in that profile's skills.
+Jobs = hardware jobs found for it this week ("no data yet" means our job sources have few of these roles, not that there are none).
+Courses = not-yet-taken courses that would build it most.</p>
+<div class="cards" id="profiles"></div>
 
 <h2 id="courses-sec">IITB courses to consider</h2>
 <p class="note">Courses that teach in-demand skills I am weak in. I can take max 3 per semester; the rest are additional learning (audit, NPTEL, self-study). Click a course code to open its page.</p>
@@ -202,12 +208,26 @@ fetch("results.json")
       fillTable("courses", "<tr><th></th><th>Course</th><th>Usefulness</th><th>Main skills it teaches</th></tr>", rows, 8);
       document.getElementById("self-learn").textContent =
         "Not taught by any course (self-study or project): " + data.self_learn.join(", ");
-      // Glance card: core course progress
-      if (data.core_plan) {
-        const cp = data.core_plan;
-        document.getElementById("g-core").textContent = `${cp.done.length} of ${cp.needed} done`;
-        document.getElementById("g-core-next").textContent =
-          `Done: ${cp.done.join(", ")}. Best ${cp.left} to finish: ${cp.best_cores.join(", ")}`;
+      // Glance card: score card progress (6 core + 4 electives)
+      if (data.coursework) {
+        const cw = data.coursework;
+        const line = (label, part) => `<div><b>${label}: ${part.done.length} of ${part.needed}</b>
+            <span class="note">done ${part.done.join(", ") || "-"}; next ${part.best_next.slice(0, 4).join(", ")}</span></div>`;
+        document.getElementById("g-core").innerHTML = line("Core", cw.core) + line("Electives", cw.elective);
+        document.getElementById("g-extra").textContent = cw.extra.length ? "Extra: " + cw.extra.join(", ") : "";
+      }
+      // Profile paths
+      if (data.profiles) {
+        document.getElementById("profiles").innerHTML = data.profiles.map(p => `
+          <div class="card">
+            <h3>${p.profile}</h3>
+            <div style="white-space:nowrap"><b>Ready ${p.readiness}%</b> ${bar(p.readiness)}</div>
+            <div class="note">${p.jobs ? `${p.jobs} jobs found, my match ${p.match}%` : "Jobs: no data yet"}</div>
+            <div class="note" style="margin-top:4px">Weakest skills:</div>${tags(p.missing)}
+            <div class="note" style="margin-top:4px">Courses that build it:</div>
+            <ul style="margin:0;padding-left:18px;font-size:14px">${p.courses.map(c =>
+              `<li>${c.code} ${safe(c.name)}</li>`).join("") || "<li>none found</li>"}</ul>
+          </div>`).join("");
       }
       // Glance card: the "Take" courses
       document.getElementById("g-courses").innerHTML = courses.filter(c => c.label === "Suggested")
