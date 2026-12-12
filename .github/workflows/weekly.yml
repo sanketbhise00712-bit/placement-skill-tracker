@@ -27,11 +27,12 @@ jobs:
           python extractor.py
           python compare.py
           python recommend.py
+          python trends.py
 
       - name: Save new results back to the repo
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add jobs.json jobs_tagged.json results.json
+          git add jobs.json jobs_tagged.json results.json trends.json
           git commit -m "Weekly update" || echo "Nothing changed"
           git push

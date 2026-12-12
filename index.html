@@ -35,6 +35,14 @@
 <table id="courses"></table>
 <p class="note" id="self-learn"></p>
 
+<h2>News trends</h2>
+<p class="note">Topics and skills mentioned in tech news this week (RSS feeds). Change = compared with last week. Last updated: <span id="trends-updated">...</span></p>
+<table id="topics"></table>
+<h3>Placement news</h3>
+<ul id="placement-news"></ul>
+<h3>Recent tech news</h3>
+<ul id="tech-news"></ul>
+
 <h2>Jobs</h2>
 <p>Area: <select id="area-filter"><option value="">All</option></select></p>
 <table id="jobs"></table>
@@ -53,6 +61,27 @@ function safe(text) {
 }
 
 // 1) Download results.json, 2) fill each table
+// News trends come from a second file, trends.json (made by trends.py)
+fetch("trends.json")
+  .then(reply => reply.json())
+  .then(t => {
+    document.getElementById("trends-updated").textContent = t.updated;
+    const weeks = Object.keys(t.weekly_topics).sort();        // e.g. ["2026-W50", "2026-W51"]
+    const now = t.weekly_topics[weeks[weeks.length - 1]];
+    const before = weeks.length > 1 ? t.weekly_topics[weeks[weeks.length - 2]] : null;
+    let rows = "<tr><th>Topic</th><th>Mentions this week</th><th>Change</th></tr>";
+    for (const [topic, n] of Object.entries(now)) {
+      const change = before ? n - (before[topic] || 0) : "-";  // "-" until we have 2 weeks
+      rows += `<tr><td>${topic}</td><td>${n}</td><td>${change > 0 ? "+" + change : change}</td></tr>`;
+    }
+    document.getElementById("topics").innerHTML = rows;
+    // Headlines as links (text escaped with safe(), it comes from outside sites)
+    const link = a => `<li><a href="${safe(a.link)}" target="_blank">${safe(a.title)}</a> <span class="note">${safe(a.source)}, ${safe(a.date)}</span></li>`;
+    document.getElementById("placement-news").innerHTML = t.placement_news.slice(0, 8).map(link).join("");
+    document.getElementById("tech-news").innerHTML = t.articles.slice(0, 10).map(link).join("");
+  })
+  .catch(() => { document.getElementById("trends-updated").textContent = "no trends yet"; });
+
 fetch("results.json")
   .then(reply => reply.json())
   .then(data => {
