@@ -29,6 +29,9 @@ jobs:
           python recommend.py
           python trends.py
 
+      - name: Project ideas
+        run: python projects.py
+
       - name: Weekly summary (allowed to fail)
         run: python summary.py || echo "Summary failed, keeping last week's"
 

@@ -1,0 +1,482 @@
+{
+  "updated": "2026-12-12",
+  "ideas": [
+    {
+      "title": "Die-to-die link (UCIe-style) in RTL with a verification testbench",
+      "topic": "Chiplets / advanced packaging",
+      "kind": "MTP",
+      "skills": [
+        "RTL design",
+        "SystemVerilog",
+        "Testbench",
+        "High-speed interfaces"
+      ],
+      "unconventional": false,
+      "news_count": 7,
+      "skill_value": 38.5,
+      "gap_skills": [
+        "RTL design",
+        "SystemVerilog",
+        "Testbench",
+        "High-speed interfaces"
+      ],
+      "news": [
+        {
+          "title": "Semicon 2.0 to deepen India’s semiconductor ecosystem with focus on design, equipment, fabs, advanced packaging, R&D and talent - Press Information Bureau",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJaHZvSWsxMFlOVUt1NWRiTVBQQ0RCMG9laDVrSWY5cnhHY1hsd3NvbkdmTHlkTG1IZ0d2ZHBCNS1uSWlwMk5UWWlaWVNTWWduaWxvMkl0Vnd1TDdrQnhzd3RjQzJtWGh0NXI3dS05UVRncExoRTY0S25hQQ?oc=5"
+        },
+        {
+          "title": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race",
+          "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377061-semiconductor-packaging-is-becoming-a-bigger-part-of-the-chip-innovation-race/"
+        }
+      ],
+      "score": 100
+    },
+    {
+      "title": "Chiplets and advanced packaging: what changes for test and DFT",
+      "topic": "Chiplets / advanced packaging",
+      "kind": "Seminar",
+      "skills": [
+        "DFT (general)",
+        "JTAG",
+        "Post-silicon validation"
+      ],
+      "unconventional": false,
+      "news_count": 7,
+      "skill_value": 26.0,
+      "gap_skills": [
+        "DFT (general)",
+        "JTAG",
+        "Post-silicon validation"
+      ],
+      "news": [
+        {
+          "title": "Semicon 2.0 to deepen India’s semiconductor ecosystem with focus on design, equipment, fabs, advanced packaging, R&D and talent - Press Information Bureau",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJaHZvSWsxMFlOVUt1NWRiTVBQQ0RCMG9laDVrSWY5cnhHY1hsd3NvbkdmTHlkTG1IZ0d2ZHBCNS1uSWlwMk5UWWlaWVNTWWduaWxvMkl0Vnd1TDdrQnhzd3RjQzJtWGh0NXI3dS05UVRncExoRTY0S25hQQ?oc=5"
+        },
+        {
+          "title": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race",
+          "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377061-semiconductor-packaging-is-becoming-a-bigger-part-of-the-chip-innovation-race/"
+        }
+      ],
+      "score": 84
+    },
+    {
+      "title": "Small CNN / matrix-multiply accelerator on FPGA, compared with a CPU",
+      "topic": "AI chips / accelerators",
+      "kind": "MTP",
+      "skills": [
+        "ML / AI accelerators",
+        "FPGA",
+        "Verilog",
+        "Computer architecture"
+      ],
+      "unconventional": false,
+      "news_count": 6,
+      "skill_value": 28.0,
+      "gap_skills": [
+        "ML / AI accelerators",
+        "FPGA",
+        "Verilog",
+        "Computer architecture"
+      ],
+      "news": [
+        {
+          "title": "India’s data-centre boom creates semiconductor opportunities beyond AI chips - BusinessLine",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZjI5cGNRYl9lM3UzQzVId2FEdTRIc0tscklnUU5XdC1qdDJXRV84RURQQkZoMTBCQm5wVVNCSjBGMGM3WDd5U0JCLTdnNWplQmJ4dHZRaWpObzJPb1E1cEs4RlNxMk1zWU5kUElZcDh5Tkd0b09sWmZ6OUZrZzd2aUZnMnBkQUg1NC1Ha041ZHhIem9HMkZnNXNkRlFFSmZrQ1NyN1daQ1FfYnptNTgwMHRQMlJiLS11aWVTQXBrLTdYVFVMa3BEWkd5clBvd3hzcGVhY29JRVBUMi1w0gHjAUFVX3lxTE5XcE9qclFyWThZbktvRkpETGVTNnBXcTZKN3Ata21qM2RqNlY0V1hDcHJYQkNDclJpdmF1RGdaRlNYLUVMR1lGR1RIT2lYZWxnbUJJUVBVb1AtS2xpYkViOVJPcTRoVlBFc01rdzdnUjRocGxLWjAwMFhPbjBRRFlEOXpxRDQzRXJ1RkJhQmRMRXIzSEZ4ajRqQjVtcXRweDJpLU8wQmpnOEwzdkRJWlZfVjItdFRPZUc5NEdaaHdtWXVDdjJpd08xaThBQTRBUElycmNwZXBTR2FEWjZrampVM3hn?oc=5"
+        },
+        {
+          "title": "How India's Semiconductor Push is Creating Opportunities for AI Chip Startups - Siliconindia",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcFZOZmJXVzc5dl9DWTIxOE5HTTRlUG1hNWw3N3NNRFFJa3pvdGkyNFgtSkpGZ2I2bmxIdTRPYTlrRFloMzhFQXlCWWdtMnc1c1ZPRGVFV1A4Wk8xR05Wb1BUbUxodzI2TGkzSllxdFlxYUpTTjVjaVc5YWUtS09ya3N1dm1IaWhDTER4TnhmVzdIUnZmNEduZ1dDWnFid2ZiQndwdGRkTHRjbzBQT1Ryc1pfQ3o3YzlZLUZBZjZXSnlUS05VQl9ZeDJSYmJ2UFVrLW5j?oc=5"
+        }
+      ],
+      "score": 79
+    },
+    {
+      "title": "How AI accelerators are built: systolic arrays, memory, dataflow",
+      "topic": "AI chips / accelerators",
+      "kind": "Seminar",
+      "skills": [
+        "ML / AI accelerators",
+        "Computer architecture"
+      ],
+      "unconventional": false,
+      "news_count": 6,
+      "skill_value": 18.0,
+      "gap_skills": [
+        "ML / AI accelerators",
+        "Computer architecture"
+      ],
+      "news": [
+        {
+          "title": "India’s data-centre boom creates semiconductor opportunities beyond AI chips - BusinessLine",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZjI5cGNRYl9lM3UzQzVId2FEdTRIc0tscklnUU5XdC1qdDJXRV84RURQQkZoMTBCQm5wVVNCSjBGMGM3WDd5U0JCLTdnNWplQmJ4dHZRaWpObzJPb1E1cEs4RlNxMk1zWU5kUElZcDh5Tkd0b09sWmZ6OUZrZzd2aUZnMnBkQUg1NC1Ha041ZHhIem9HMkZnNXNkRlFFSmZrQ1NyN1daQ1FfYnptNTgwMHRQMlJiLS11aWVTQXBrLTdYVFVMa3BEWkd5clBvd3hzcGVhY29JRVBUMi1w0gHjAUFVX3lxTE5XcE9qclFyWThZbktvRkpETGVTNnBXcTZKN3Ata21qM2RqNlY0V1hDcHJYQkNDclJpdmF1RGdaRlNYLUVMR1lGR1RIT2lYZWxnbUJJUVBVb1AtS2xpYkViOVJPcTRoVlBFc01rdzdnUjRocGxLWjAwMFhPbjBRRFlEOXpxRDQzRXJ1RkJhQmRMRXIzSEZ4ajRqQjVtcXRweDJpLU8wQmpnOEwzdkRJWlZfVjItdFRPZUc5NEdaaHdtWXVDdjJpd08xaThBQTRBUElycmNwZXBTR2FEWjZrampVM3hn?oc=5"
+        },
+        {
+          "title": "How India's Semiconductor Push is Creating Opportunities for AI Chip Startups - Siliconindia",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcFZOZmJXVzc5dl9DWTIxOE5HTTRlUG1hNWw3N3NNRFFJa3pvdGkyNFgtSkpGZ2I2bmxIdTRPYTlrRFloMzhFQXlCWWdtMnc1c1ZPRGVFV1A4Wk8xR05Wb1BUbUxodzI2TGkzSllxdFlxYUpTTjVjaVc5YWUtS09ya3N1dm1IaWhDTER4TnhmVzdIUnZmNEduZ1dDWnFid2ZiQndwdGRkTHRjbzBQT1Ryc1pfQ3o3YzlZLUZBZjZXSnlUS05VQl9ZeDJSYmJ2UFVrLW5j?oc=5"
+        }
+      ],
+      "score": 66
+    },
+    {
+      "title": "Motor controller on a microcontroller with an RTOS",
+      "topic": "EV / automotive electronics",
+      "kind": "Side project",
+      "skills": [
+        "RTOS",
+        "Embedded C",
+        "Power electronics"
+      ],
+      "unconventional": false,
+      "news_count": 3,
+      "skill_value": 28.7,
+      "gap_skills": [
+        "RTOS",
+        "Embedded C",
+        "Power electronics"
+      ],
+      "news": [
+        {
+          "title": "Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare",
+          "link": "https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare/"
+        },
+        {
+          "title": "High-Voltage LXI Switches Simplify Automated Testing",
+          "link": "https://www.electronicsforu.com/news/high-voltage-lxi-switches-simplify-automated-testing"
+        }
+      ],
+      "score": 59
+    },
+    {
+      "title": "India's semiconductor mission: which skills new fabs and OSATs need",
+      "topic": "India fabs / ISM",
+      "kind": "Seminar",
+      "skills": [
+        "Post-silicon validation",
+        "DFT (general)"
+      ],
+      "unconventional": false,
+      "news_count": 4,
+      "skill_value": 22.7,
+      "gap_skills": [
+        "Post-silicon validation",
+        "DFT (general)"
+      ],
+      "news": [
+        {
+          "title": "India's semiconductor ecosystem: From fabs to ecosystem leadership - EY",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdjdsSGVwb3dpNEdLWnJSZlV5eGRwcnY3Q05ZZmpsbjAzaVdPM1J5VnJLU052SjBtNWVBZkUyMHQwVDhENmxwNGl1MWMzdkJSbnNQNHFtRElraVNBUWxmUktvcDNENzktdG0tYXFzUXZOMFhwTU1qcHY2MUxQUXQ1aU0ySEtFVkJ0c2VsZ1FmZ2o1YXRzaklRVURWbUlCYmV2R3JNTUZVdWl2aS1LR01WdXFqVDNMck0?oc=5"
+        },
+        {
+          "title": "Semicon 2.0 to deepen India’s semiconductor ecosystem with focus on design, equipment, fabs, advanced packaging, R&D and talent - Press Information Bureau",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJaHZvSWsxMFlOVUt1NWRiTVBQQ0RCMG9laDVrSWY5cnhHY1hsd3NvbkdmTHlkTG1IZ0d2ZHBCNS1uSWlwMk5UWWlaWVNTWWduaWxvMkl0Vnd1TDdrQnhzd3RjQzJtWGh0NXI3dS05UVRncExoRTY0S25hQQ?oc=5"
+        }
+      ],
+      "score": 58
+    },
+    {
+      "title": "Battery management system board with cell balancing and CAN output",
+      "topic": "EV / automotive electronics",
+      "kind": "MTP",
+      "skills": [
+        "Embedded C",
+        "Microcontrollers",
+        "Automotive (CAN / AUTOSAR)",
+        "Analog circuits"
+      ],
+      "unconventional": false,
+      "news_count": 3,
+      "skill_value": 27.7,
+      "gap_skills": [
+        "Embedded C",
+        "Microcontrollers",
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "news": [
+        {
+          "title": "Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare",
+          "link": "https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare/"
+        },
+        {
+          "title": "High-Voltage LXI Switches Simplify Automated Testing",
+          "link": "https://www.electronicsforu.com/news/high-voltage-lxi-switches-simplify-automated-testing"
+        }
+      ],
+      "score": 57
+    },
+    {
+      "title": "Low-power IoT sensor node with on-device ML (TinyML)",
+      "topic": "Edge AI / IoT",
+      "kind": "Side project",
+      "skills": [
+        "Microcontrollers",
+        "Embedded C",
+        "ML / AI accelerators",
+        "Python"
+      ],
+      "unconventional": false,
+      "news_count": 1,
+      "skill_value": 36.7,
+      "gap_skills": [
+        "Microcontrollers",
+        "Embedded C",
+        "ML / AI accelerators",
+        "Python"
+      ],
+      "news": [
+        {
+          "title": "Comprehensive Overview Of Microchip Technology’s Offering",
+          "link": "https://www.electronicsforu.com/special/comprehensive-overview-of-microchip-technologys-offering"
+        }
+      ],
+      "score": 55
+    },
+    {
+      "title": "Pipelined RISC-V core in Verilog, checked with assertions",
+      "topic": "RISC-V",
+      "kind": "Side project",
+      "skills": [
+        "Verilog",
+        "RTL design",
+        "Computer architecture",
+        "Formal verification"
+      ],
+      "unconventional": false,
+      "news_count": 2,
+      "skill_value": 28.7,
+      "gap_skills": [
+        "Verilog",
+        "RTL design",
+        "Computer architecture",
+        "Formal verification"
+      ],
+      "news": [
+        {
+          "title": "Democratizing Chip Design: Empowering the Next Generation of Engineers with RISC-V Expertise - Design And Reuse",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM21KMEd5LVZnNnE4amk4aFNyOVN5bTRGT3YyelZwSTRNMnRSRUM4N1Z1amY2SlpBbHBjQ2dQUm82OTY4VlYwaHEyNEhRSWVvYU4zdFdSZ1B5d0RoU0dOZnQxRFRIODZIRjhPMjF0TjhvbVNjSlZhNFVrSEhLVGQ2aFZ0NHJOV1luM3drQUtfUVdfMUxHTndCeDdFYmE1X0hSY2s1cTJmVGFLNTgxQlAxNmJuNWdLcWl4UHZOT2lfbkdOb2JNQkMtWEp0TVQ?oc=5"
+        }
+      ],
+      "score": 52
+    },
+    {
+      "title": "UVM testbench for a RISC-V core or a UART/SPI block",
+      "topic": "RISC-V",
+      "kind": "Side project",
+      "skills": [
+        "UVM",
+        "SystemVerilog",
+        "Coverage",
+        "Testbench"
+      ],
+      "unconventional": false,
+      "news_count": 2,
+      "skill_value": 28.3,
+      "gap_skills": [
+        "UVM",
+        "SystemVerilog",
+        "Coverage",
+        "Testbench"
+      ],
+      "news": [
+        {
+          "title": "Democratizing Chip Design: Empowering the Next Generation of Engineers with RISC-V Expertise - Design And Reuse",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM21KMEd5LVZnNnE4amk4aFNyOVN5bTRGT3YyelZwSTRNMnRSRUM4N1Z1amY2SlpBbHBjQ2dQUm82OTY4VlYwaHEyNEhRSWVvYU4zdFdSZ1B5d0RoU0dOZnQxRFRIODZIRjhPMjF0TjhvbVNjSlZhNFVrSEhLVGQ2aFZ0NHJOV1luM3drQUtfUVdfMUxHTndCeDdFYmE1X0hSY2s1cTJmVGFLNTgxQlAxNmJuNWdLcWl4UHZOT2lfbkdOb2JNQkMtWEp0TVQ?oc=5"
+        }
+      ],
+      "score": 51
+    },
+    {
+      "title": "GaN / SiC DC-DC converter with efficiency and EMI measurements",
+      "topic": "SiC / GaN power devices",
+      "kind": "MTP",
+      "skills": [
+        "Power electronics",
+        "PCB design",
+        "EMI / EMC",
+        "Lab equipment"
+      ],
+      "unconventional": false,
+      "news_count": 2,
+      "skill_value": 23.7,
+      "gap_skills": [
+        "Power electronics",
+        "PCB design",
+        "EMI / EMC"
+      ],
+      "news": [
+        {
+          "title": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip",
+          "link": "https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip/"
+        },
+        {
+          "title": "Chip Industry Week In Review",
+          "link": "https://semiengineering.com/chip-industry-week-in-review-167/"
+        }
+      ],
+      "score": 45
+    },
+    {
+      "title": "Silicon photonics for chip-to-chip links (survey)",
+      "topic": "Photonics",
+      "kind": "Seminar",
+      "skills": [
+        "High-speed interfaces",
+        "Signal integrity"
+      ],
+      "unconventional": false,
+      "news_count": 3,
+      "skill_value": 17.4,
+      "gap_skills": [
+        "High-speed interfaces",
+        "Signal integrity"
+      ],
+      "news": [
+        {
+          "title": "Chip Industry Week In Review",
+          "link": "https://semiengineering.com/chip-industry-week-in-review-167/"
+        },
+        {
+          "title": "From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow",
+          "link": "https://semiengineering.com/from-polygons-back-to-geometry-completing-the-silicon-photonics-verification-flow/"
+        }
+      ],
+      "score": 44
+    },
+    {
+      "title": "Open-source RTL-to-GDS flow (OpenLANE) on a small design",
+      "topic": "EDA / design tools",
+      "kind": "Side project",
+      "skills": [
+        "Synthesis",
+        "STA (timing)",
+        "TCL",
+        "Low power (UPF)"
+      ],
+      "unconventional": false,
+      "news_count": 2,
+      "skill_value": 15.0,
+      "gap_skills": [
+        "Synthesis",
+        "TCL",
+        "Low power (UPF)"
+      ],
+      "news": [
+        {
+          "title": "Scaling Physical Verification to Billions of Polygons: Ramtera LVR Demonstrates 96% Cloud Scaling Efficiency",
+          "link": "https://anysilicon.com/scaling-physical-verification-to-billions-of-polygons-ramtera-lvr-demonstrates-96-cloud-scaling-efficiency/"
+        },
+        {
+          "title": "Ramtera Challenges the Cost of Chip Design with LVR and PRE: Calibre-Correlated Physical Verification and an Integrated Place-and-Route Solution",
+          "link": "https://anysilicon.com/ramtera-challenges-the-cost-of-chip-design-with-calibre-correlated-physical-verification-and-an-integrated-place-and-route-solution/"
+        }
+      ],
+      "score": 34
+    },
+    {
+      "title": "SRAM / memory controller design with timing analysis",
+      "topic": "Memory",
+      "kind": "Side project",
+      "skills": [
+        "RTL design",
+        "STA (timing)",
+        "MBIST"
+      ],
+      "unconventional": false,
+      "news_count": 2,
+      "skill_value": 9.5,
+      "gap_skills": [
+        "RTL design"
+      ],
+      "news": [
+        {
+          "title": "The Future Of Memory: Where HBM Goes Next",
+          "link": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/"
+        }
+      ],
+      "score": 27
+    },
+    {
+      "title": "Cryo-CMOS control electronics for quantum computers (survey)",
+      "topic": "Quantum",
+      "kind": "Seminar",
+      "unconventional": true,
+      "skills": [
+        "Analog IC design",
+        "High-speed interfaces"
+      ],
+      "news_count": 0,
+      "skill_value": 17.7,
+      "gap_skills": [
+        "Analog IC design",
+        "High-speed interfaces"
+      ],
+      "news": [],
+      "score": 23
+    },
+    {
+      "title": "Wearable ECG / PPG front-end with filtering on a microcontroller",
+      "topic": "Biomedical electronics",
+      "kind": "MTP",
+      "unconventional": true,
+      "skills": [
+        "Analog circuits",
+        "DSP",
+        "Microcontrollers",
+        "PCB design"
+      ],
+      "news_count": 0,
+      "skill_value": 16.3,
+      "gap_skills": [
+        "DSP",
+        "Microcontrollers",
+        "PCB design"
+      ],
+      "news": [],
+      "score": 21
+    },
+    {
+      "title": "RF front-end or PLL study with phase-noise simulation",
+      "topic": "RF / 5G / 6G",
+      "kind": "Seminar",
+      "skills": [
+        "Analog IC design",
+        "Circuit simulation",
+        "DSP"
+      ],
+      "unconventional": false,
+      "news_count": 1,
+      "skill_value": 6.0,
+      "gap_skills": [
+        "Analog IC design",
+        "DSP"
+      ],
+      "news": [
+        {
+          "title": "A Linux-Based SDR Handheld Radio",
+          "link": "https://www.electronicsforu.com/news/a-linux-based-sdr-handheld-radio"
+        }
+      ],
+      "score": 15
+    },
+    {
+      "title": "Low-power analog front-ends for biomedical sensing (survey)",
+      "topic": "Biomedical electronics",
+      "kind": "Seminar",
+      "unconventional": true,
+      "skills": [
+        "Analog IC design",
+        "Analog circuits",
+        "DSP"
+      ],
+      "news_count": 0,
+      "skill_value": 6.0,
+      "gap_skills": [
+        "Analog IC design",
+        "DSP"
+      ],
+      "news": [],
+      "score": 8
+    }
+  ]
+}

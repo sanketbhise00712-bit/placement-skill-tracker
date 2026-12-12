@@ -6,23 +6,8 @@
 import json
 from datetime import date
 
-# Project / seminar ideas for each news topic (topic names from trends.py).
-# Edit or add your own ideas here.
-TOPIC_IDEAS = {
-    "Chiplets / advanced packaging": "a die-to-die link (UCIe-style) in RTL with a small verification testbench",
-    "AI chips / accelerators": "a small CNN or matrix-multiply accelerator on FPGA, compared with a CPU",
-    "RISC-V": "a pipelined RISC-V core in Verilog, verified with simple assertions",
-    "SiC / GaN power devices": "a GaN or SiC based DC-DC converter design with efficiency measurements",
-    "EV / automotive electronics": "a battery management system (BMS) board with cell balancing and CAN output",
-    "RF / 5G / 6G": "an RF front-end or PLL study with simulation of phase noise",
-    "Photonics": "a survey seminar on silicon photonics for chip-to-chip links",
-    "Memory": "an SRAM or memory controller design with timing analysis",
-    "India fabs / ISM": "a seminar on India's semiconductor mission and which skills new fabs and OSATs need",
-    "Edge AI / IoT": "a low-power IoT sensor node with on-device ML (TinyML) on a microcontroller",
-    "Biomedical electronics": "a wearable ECG or PPG front-end with filtering and a microcontroller",
-    "Quantum": "a seminar on cryo-CMOS control electronics for quantum computers",
-    "EDA / design tools": "an open-source flow study (OpenLANE) on a small design, from RTL to GDS",
-}
+# Seminar / project ideas live in projects.py (one list for both)
+from projects import PROJECT_IDEAS
 
 
 def load(name):
@@ -76,8 +61,9 @@ def make_bullets(r, t):
             change = now[top] - t["weekly_topics"][weeks[-2]].get(top, 0)
             text += f", {change:+d} from last week"
         text += ")."
-        if top in TOPIC_IDEAS:
-            text += f" Seminar or project idea: {TOPIC_IDEAS[top]}."
+        idea = next((i for i in PROJECT_IDEAS if i["topic"] == top), None)
+        if idea:
+            text += f" {idea['kind']} idea: {idea['title']} (more on the Project ideas page)."
         bullets.append(text)
 
     return bullets

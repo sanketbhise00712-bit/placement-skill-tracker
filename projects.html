@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<!-- projects.html - project topic ideas. It reads projects.json (made by projects.py). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project topics - Placement skill tracker</title>
+<style>
+  body  { font-family: system-ui, sans-serif; max-width: 1000px; margin: 0 auto; padding: 1rem; color: #222; }
+  h1    { margin-bottom: 0; }
+  .note { color: #666; font-size: 13px; }
+  .bar  { display: flex; gap: 8px; flex-wrap: wrap; margin: 1rem 0; }
+  .bar button { border: 1px solid #c9d3df; background: #fff; border-radius: 16px; padding: 4px 12px; cursor: pointer; }
+  .bar button.on { background: #1d4f85; color: #fff; border-color: #1d4f85; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+  .card  { background: #f6f8fb; border: 1px solid #e1e7ef; border-radius: 10px; padding: 12px 14px; }
+  .card h3 { margin: 4px 0 6px; font-size: 16px; }
+  .tag   { display: inline-block; background: #eef3f9; color: #1d4f85; border-radius: 4px; padding: 0 6px; margin: 2px; font-size: 12px; }
+  .kind  { display: inline-block; border-radius: 10px; padding: 0 8px; font-size: 12px; font-weight: 600; background: #e3f1e6; color: #245c2f; }
+  .odd   { background: #fbeee2; color: #8a4b12; }
+  .score { float: right; font-weight: 700; color: #1d4f85; }
+  .card ul { margin: 4px 0 0; padding-left: 18px; font-size: 13px; }
+  a { color: #1d4f85; }
+</style>
+</head>
+<body>
+<p><a href="index.html">&larr; Back to the tracker</a></p>
+<h1>Project topic ideas</h1>
+<p class="note">For MTP, seminar and side projects. Score (0-100) = half from how often the topic is in the tech news
+(last 4 weeks), half from how much its skills help the gaps in my job profile. Unconventional ideas stay on the list even
+without news. Ideas are listed in <code>projects.py</code>; add your own there. Updated <span id="date"></span>.</p>
+
+<div class="bar" id="filters"></div>
+<div class="cards" id="ideas"></div>
+
+<script>
+// Text from news sites may contain < > &, so escape it before putting it in the page
+const safe = t => String(t).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+let ideas = [];
+let filter = "All";
+
+function draw() {
+  const shown = ideas.filter(i => filter === "All" || i.kind === filter ||
+                                  (filter === "Unconventional" && i.unconventional));
+  document.getElementById("ideas").innerHTML = shown.map(i => `
+    <div class="card">
+      <span class="score">${i.score}</span>
+      <span class="kind">${i.kind}</span>${i.unconventional ? ' <span class="kind odd">Unconventional</span>' : ""}
+      <h3>${safe(i.title)}</h3>
+      <div class="note">Topic: ${safe(i.topic)} (${i.news_count} news mentions)</div>
+      <div class="note" style="margin-top:4px">Builds skills:</div>
+      ${i.skills.map(s => `<span class="tag" ${i.gap_skills.includes(s) ? 'style="font-weight:700"' : ""}>${safe(s)}</span>`).join("")}
+      ${i.news.length ? `<div class="note" style="margin-top:4px">In the news:</div><ul>${
+        i.news.map(n => `<li><a href="${safe(n.link)}" target="_blank" rel="noopener">${safe(n.title)}</a></li>`).join("")}</ul>` : ""}
+    </div>`).join("");
+  document.querySelectorAll("#filters button").forEach(b => b.classList.toggle("on", b.textContent === filter));
+}
+
+fetch("projects.json").then(r => r.json()).then(d => {
+  ideas = d.ideas;
+  document.getElementById("date").textContent = d.updated || "";
+  document.getElementById("filters").innerHTML =
+    ["All", "MTP", "Seminar", "Side project", "Unconventional"].map(k => `<button>${k}</button>`).join("");
+  document.querySelectorAll("#filters button").forEach(b => b.onclick = () => { filter = b.textContent; draw(); });
+  draw();
+});
+</script>
+</body>
+</html>
