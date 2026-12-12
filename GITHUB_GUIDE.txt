@@ -1,0 +1,65 @@
+GITHUB QUICK GUIDE - placement-skill-tracker
+=============================================
+Run commands in PowerShell inside the project folder:
+    cd C:\Users\Admin\Claude\project_0
+
+---------------------------------------------
+1. DAILY ROUTINE (most used)
+---------------------------------------------
+Before you change anything:
+    git pull                     download new commits (the Monday bot adds one every week)
+
+After you change files:
+    git status                   see which files changed
+    git add -A                   mark all changes to be saved
+    git commit -m "short note"   save a snapshot with a message
+    git push                     upload to GitHub (page updates in 1-2 min)
+
+If push is refused ("rejected", "fetch first"): run git pull, then git push again.
+
+---------------------------------------------
+2. LOOKING AROUND
+---------------------------------------------
+    git log --oneline            list of past commits (newest first)
+    git diff                     exact lines changed but not yet added
+    git diff --staged            lines added but not yet committed
+
+---------------------------------------------
+3. UNDO
+---------------------------------------------
+    git restore file.py          throw away unsaved changes in one file (careful: lost for good)
+    git restore --staged file.py un-add a file (keeps your changes)
+    git revert <commit-id>       make a new commit that undoes an old one (safe, id from git log)
+
+---------------------------------------------
+4. RUN THE TOOL ON YOUR PC
+---------------------------------------------
+    python collector.py          download jobs        -> jobs.json
+    python extractor.py          find skills          -> jobs_tagged.json
+    python compare.py            compare with you     -> results.json
+    python recommend.py          course suggestions   -> results.json
+    python -m http.server 8000   then open http://localhost:8000 (Ctrl+C to stop)
+
+After editing my_skills.py or courses.py: run compare.py and recommend.py, then add/commit/push.
+
+---------------------------------------------
+5. GITHUB WEBSITE (github.com/sanketbhise00712-bit/placement-skill-tracker)
+---------------------------------------------
+Code tab          browse files; click a file > pencil icon to edit online (then git pull on PC)
+Actions tab       > Weekly update > Run workflow > green Run workflow   = run it now
+                  green tick = worked, red cross = failed (click it to read the error)
+Settings > Pages  turn the web page on/off (branch: main, folder: / root)
+Commits           Code tab > "N commits" link = history of every change
+
+Live page: https://sanketbhise00712-bit.github.io/placement-skill-tracker/
+Weekly run: every Monday 08:30 IST (automatic)
+
+---------------------------------------------
+6. WORDS
+---------------------------------------------
+repo      the project folder (on PC and on GitHub)
+commit    a saved snapshot with a message
+push      upload commits to GitHub
+pull      download commits from GitHub
+remote / origin   the GitHub copy of the repo
+workflow  the automatic job GitHub runs (.github/workflows/weekly.yml)

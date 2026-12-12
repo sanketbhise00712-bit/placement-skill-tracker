@@ -31,7 +31,7 @@
 <table id="learn"></table>
 
 <h2>IITB courses (EE5) to consider</h2>
-<p class="note">Score = how many in-demand skills the course teaches that I am weak in. Max 3 courses per semester; the rest are additional learning. Course skills are guessed from course names.</p>
+<p class="note">Score = how many in-demand skills the course teaches that I am weak in. Max 3 courses per semester; the rest are additional learning. Course skills come from the course content on the EE department website, plus my own notes. Click a course code to open its page.</p>
 <table id="courses"></table>
 <p class="note" id="self-learn"></p>
 
@@ -75,10 +75,14 @@ fetch("results.json")
     // Table 3: course suggestions (only if recommend.py has run)
     if (data.courses) {
       rows = "<tr><th>Course</th><th>Type</th><th>Score</th><th>Teaches</th><th></th></tr>";
+      let hidden = 0;
       for (const c of data.courses) {
-        const tags = c.skills.map(s => `<span class="tag">${s}</span>`).join("");
-        rows += `<tr><td><b>${c.code}</b> ${c.name}</td><td>${c.group}</td><td>${c.score}</td><td>${tags}</td><td>${c.label}</td></tr>`;
+        if (c.score === 0) { hidden++; continue; }      // skip courses that teach none of the skills
+        const tags = c.skills.map(s => `<span class="tag">${safe(s)}</span>`).join("");
+        const code = c.url ? `<a href="${safe(c.url)}" target="_blank"><b>${c.code}</b></a>` : `<b>${c.code}</b>`;
+        rows += `<tr><td>${code} ${safe(c.name)}</td><td>${c.group}</td><td>${c.score}</td><td>${tags}</td><td>${c.label}</td></tr>`;
       }
+      if (hidden) rows += `<tr><td colspan="5" class="note">${hidden} more courses teach none of these skills (not shown).</td></tr>`;
       document.getElementById("courses").innerHTML = rows;
       document.getElementById("self-learn").textContent =
         "In-demand skills no course covers (self-study or project): " + data.self_learn.join(", ");

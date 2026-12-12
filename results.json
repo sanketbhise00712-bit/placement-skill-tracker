@@ -1736,6 +1736,25 @@
   ],
   "courses": [
     {
+      "code": "EE705",
+      "name": "VLSI Design Lab",
+      "group": "Sem 2 core",
+      "score": 54.7,
+      "skills": [
+        "RTL design",
+        "Computer architecture",
+        "Synthesis",
+        "Verilog",
+        "Serial protocols",
+        "FPGA",
+        "Signal integrity",
+        "Testbench",
+        "VHDL"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE705/",
+      "label": "Suggested"
+    },
+    {
       "code": "EE712",
       "name": "Embedded Systems Design",
       "group": "Sem 2 core",
@@ -1749,24 +1768,40 @@
         "Serial protocols",
         "FPGA"
       ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE712/",
       "label": "Suggested"
     },
     {
-      "code": "EE705",
-      "name": "VLSI Design Lab",
-      "group": "Sem 2 core",
-      "score": 52.0,
+      "code": "EE668",
+      "name": "Systems Design",
+      "group": "Other EE (PG)",
+      "score": 45.1,
       "skills": [
         "RTL design",
         "Computer architecture",
-        "Synthesis",
-        "Verilog",
-        "Serial protocols",
-        "FPGA",
-        "Testbench",
-        "VHDL"
+        "Power electronics",
+        "Lint / CDC",
+        "DSP",
+        "Signal integrity"
       ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE668/",
       "label": "Suggested"
+    },
+    {
+      "code": "EE675",
+      "name": "Microprocessor Applications in Power Electronics",
+      "group": "Elective I/III",
+      "score": 44.7,
+      "skills": [
+        "Embedded C",
+        "Computer architecture",
+        "Power electronics",
+        "Microcontrollers",
+        "Analog IC design",
+        "DSP"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE675/",
+      "label": "Additional learning"
     },
     {
       "code": "EE721",
@@ -1781,57 +1816,53 @@
         "Testbench",
         "VHDL"
       ],
-      "label": "Suggested"
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE721/",
+      "label": "Additional learning"
     },
     {
       "code": "EE6104",
       "name": "Internet of Things",
       "group": "Sem 2 core",
-      "score": 36.7,
+      "score": 39.7,
       "skills": [
         "Python",
         "Embedded C",
         "Microcontrollers",
-        "Serial protocols"
+        "Serial protocols",
+        "DSP"
       ],
-      "label": "Additional learning"
-    },
-    {
-      "code": "EE739",
-      "name": "Processor Design",
-      "group": "Elective I/III",
-      "score": 32.0,
-      "skills": [
-        "RTL design",
-        "Computer architecture",
-        "Verilog",
-        "Testbench"
-      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE6104/",
       "label": "Additional learning"
     },
     {
       "code": "EE750",
       "name": "DSP System Design and Implementation",
       "group": "Sem 1 core",
-      "score": 25.7,
+      "score": 39.4,
       "skills": [
         "RTL design",
+        "Power electronics",
         "Verilog",
+        "Microcontrollers",
         "FPGA",
         "DSP"
       ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE750/",
       "label": "Additional learning"
     },
     {
-      "code": "EE675",
-      "name": "Microprocessor Applications in Power Electronics",
+      "code": "EE739",
+      "name": "Processor Design",
       "group": "Elective I/III",
-      "score": 25.7,
+      "score": 38.0,
       "skills": [
-        "Embedded C",
-        "Power electronics",
-        "Microcontrollers"
+        "RTL design",
+        "Computer architecture",
+        "Verilog",
+        "Microcontrollers",
+        "Testbench"
       ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE739/",
       "label": "Additional learning"
     },
     {
@@ -1843,6 +1874,7 @@
         "C++",
         "Computer architecture"
       ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE748/",
       "label": "Additional learning"
     },
     {
@@ -1855,6 +1887,21 @@
         "Synthesis",
         "VHDL"
       ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE789/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE616",
+      "name": "Electronic System Design",
+      "group": "Sem 1 core",
+      "score": 21.7,
+      "skills": [
+        "EMI / EMC",
+        "PCB design",
+        "DSP",
+        "Signal integrity"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE616/",
       "label": "Additional learning"
     },
     {
@@ -1867,18 +1914,7 @@
         "Analog IC design",
         "Signal integrity"
       ],
-      "label": "Additional learning"
-    },
-    {
-      "code": "EE616",
-      "name": "Electronic System Design",
-      "group": "Sem 1 core",
-      "score": 18.7,
-      "skills": [
-        "EMI / EMC",
-        "PCB design",
-        "Signal integrity"
-      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE800/",
       "label": "Additional learning"
     },
     {
@@ -1890,6 +1926,45 @@
         "Python",
         "ML / AI accelerators"
       ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE769/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE785",
+      "name": "Electromagnetic Interference and Compatibility",
+      "group": "Other EE (PG)",
+      "score": 18.7,
+      "skills": [
+        "EMI / EMC",
+        "PCB design",
+        "Signal integrity"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE785/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE637",
+      "name": "Microprocessors and Microcomputers",
+      "group": "Other EE (PG)",
+      "score": 18.0,
+      "skills": [
+        "Computer architecture",
+        "Microcontrollers"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE637/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE7004",
+      "name": "Power Electronic Converter Hardware Design",
+      "group": "Other EE (PG)",
+      "score": 17.7,
+      "skills": [
+        "Power electronics",
+        "PCB design",
+        "Signal integrity"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE7004/",
       "label": "Additional learning"
     },
     {
@@ -1901,6 +1976,18 @@
         "Python",
         "DSP"
       ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE610/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE706",
+      "name": "Communication Networks",
+      "group": "Other EE (PG)",
+      "score": 14.7,
+      "skills": [
+        "High-speed interfaces"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE706/",
       "label": "Additional learning"
     },
     {
@@ -1911,16 +1998,260 @@
       "skills": [
         "Python"
       ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE702/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE774",
+      "name": "Computational Techniques in Electrical Engineering",
+      "group": "Other EE (PG)",
+      "score": 12.7,
+      "skills": [
+        "Python"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE774/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE657",
+      "name": "Electric Drives",
+      "group": "Other EE (PG)",
+      "score": 11.7,
+      "skills": [
+        "Power electronics",
+        "Analog IC design"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE657/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE791",
+      "name": "Power Electronic Converters for Renewable Energy",
+      "group": "Other EE (PG)",
+      "score": 11.7,
+      "skills": [
+        "Power electronics",
+        "Analog IC design"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE791/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE654",
+      "name": "Power Electronics - II",
+      "group": "Other EE (PG)",
+      "score": 10.7,
+      "skills": [
+        "Power electronics",
+        "DSP"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE654/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE660",
+      "name": "Application of Power Electronics to Power Systems",
+      "group": "Other EE (PG)",
+      "score": 10.4,
+      "skills": [
+        "Power electronics",
+        "Signal integrity"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE660/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE747",
+      "name": "Simulation of Power System Transients",
+      "group": "Other EE (PG)",
+      "score": 10.4,
+      "skills": [
+        "Power electronics",
+        "Signal integrity"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE747/",
       "label": "Additional learning"
     },
     {
       "code": "EE746",
       "name": "Neuromorphic Engineering",
       "group": "Elective I/III",
+      "score": 10.0,
+      "skills": [
+        "ML / AI accelerators",
+        "Analog IC design"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE746/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE6107",
+      "name": "Advanced Integrated Circuits for Wireless Transceivers",
+      "group": "Other EE (PG)",
+      "score": 9.7,
+      "skills": [
+        "Analog IC design",
+        "DSP",
+        "Signal integrity"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE6107/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE779",
+      "name": "Advanced Topics in Signal Processing",
+      "group": "Sem 2 core",
+      "score": 9.0,
+      "skills": [
+        "ML / AI accelerators",
+        "DSP"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE779/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE771",
+      "name": "Recent Topics in Analytical Signal Processing",
+      "group": "Other EE (PG)",
+      "score": 9.0,
+      "skills": [
+        "ML / AI accelerators",
+        "DSP"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE771/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE6108",
+      "name": "Advanced Electrical Machine Design",
+      "group": "Other EE (PG)",
+      "score": 7.7,
+      "skills": [
+        "Power electronics"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE6108/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE6109",
+      "name": "EV Powertrains (EVP)",
+      "group": "Other EE (PG)",
+      "score": 7.7,
+      "skills": [
+        "Power electronics"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE6109/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE653",
+      "name": "Power Electronics -I",
+      "group": "Other EE (PG)",
+      "score": 7.7,
+      "skills": [
+        "Power electronics"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE653/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE673",
+      "name": "Power Systems & Power Electronics Laboratory",
+      "group": "Other EE (PG)",
+      "score": 7.7,
+      "skills": [
+        "Power electronics"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE673/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE713",
+      "name": "Circuit Simulation in Power Electronics",
+      "group": "Other EE (PG)",
+      "score": 7.7,
+      "skills": [
+        "Power electronics"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE713/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE753",
+      "name": "High Power Converters and their Utility Applications",
+      "group": "Other EE (PG)",
+      "score": 7.7,
+      "skills": [
+        "Power electronics"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE753/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE631",
+      "name": "Modern Filter Design",
+      "group": "Other EE (PG)",
+      "score": 7.0,
+      "skills": [
+        "Analog IC design",
+        "DSP"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE631/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE617",
+      "name": "Sensors in Instrumentation",
+      "group": "Sem 1 core",
+      "score": 6.0,
+      "skills": [
+        "Microcontrollers"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE617/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE639",
+      "name": "Microprocessor Lab",
+      "group": "Other EE (PG)",
+      "score": 6.0,
+      "skills": [
+        "Microcontrollers"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE639/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE704",
+      "name": "Artificial Neural Network",
+      "group": "Other EE (PG)",
       "score": 6.0,
       "skills": [
         "ML / AI accelerators"
       ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE704/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE763",
+      "name": "Science of Information, Statistics, and Learning",
+      "group": "Other EE (PG)",
+      "score": 6.0,
+      "skills": [
+        "ML / AI accelerators"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE763/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE782",
+      "name": "Advanced Topics in Machine Learning",
+      "group": "Other EE (PG)",
+      "score": 6.0,
+      "skills": [
+        "ML / AI accelerators"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE782/",
       "label": "Additional learning"
     },
     {
@@ -1931,6 +2262,7 @@
       "skills": [
         "Analog IC design"
       ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE699/",
       "label": "Additional learning"
     },
     {
@@ -1941,6 +2273,51 @@
       "skills": [
         "Analog IC design"
       ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE781/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE7002",
+      "name": "RF Communication Engineering",
+      "group": "Other EE (PG)",
+      "score": 4.0,
+      "skills": [
+        "Analog IC design"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE7002/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE719",
+      "name": "Mixed-Signal VLSI Design",
+      "group": "Other EE (PG)",
+      "score": 4.0,
+      "skills": [
+        "Analog IC design"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE719/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE735",
+      "name": "Microelectronics Simulations Lab",
+      "group": "Other EE (PG)",
+      "score": 4.0,
+      "skills": [
+        "Analog IC design"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE735/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE794",
+      "name": "Microsystems: Analysis and Design",
+      "group": "Other EE (PG)",
+      "score": 4.0,
+      "skills": [
+        "Analog IC design"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE794/",
       "label": "Additional learning"
     },
     {
@@ -1951,24 +2328,892 @@
       "skills": [
         "DSP"
       ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE603/",
       "label": "Additional learning"
     },
     {
-      "code": "EE779",
-      "name": "Advanced Topics in Signal Processing",
-      "group": "Sem 2 core",
+      "code": "EE608",
+      "name": "Adaptive Signal Processing",
+      "group": "Other EE (PG)",
       "score": 3.0,
       "skills": [
         "DSP"
       ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE608/",
       "label": "Additional learning"
     },
     {
-      "code": "EE617",
-      "name": "Sensors in Instrumentation",
-      "group": "Sem 1 core",
+      "code": "EE651",
+      "name": "Digital Protection of Power Systems",
+      "group": "Other EE (PG)",
+      "score": 3.0,
+      "skills": [
+        "DSP"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE651/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE678",
+      "name": "Wavelets",
+      "group": "Other EE (PG)",
+      "score": 3.0,
+      "skills": [
+        "DSP"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE678/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE799",
+      "name": "Advanced Antennas",
+      "group": "Other EE (PG)",
+      "score": 3.0,
+      "skills": [
+        "DSP"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE799/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE6105",
+      "name": "Power System Modeling and Control",
+      "group": "Other EE (PG)",
+      "score": 2.7,
+      "skills": [
+        "Signal integrity"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE6105/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE658",
+      "name": "Power System Dynamics and Control",
+      "group": "Other EE (PG)",
+      "score": 2.7,
+      "skills": [
+        "Signal integrity"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE658/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE600",
+      "name": "Mini Project",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE600/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE601",
+      "name": "Statistical Signal Analysis",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE601/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE602",
+      "name": "Radar Systems",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE602/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE605",
+      "name": "Error Correcting Codes",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE605/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE606",
+      "name": "Fibre Optic Communications",
+      "group": "Other EE (PG)",
       "score": 0.0,
       "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE606/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE609",
+      "name": "Radiating Systems",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE609/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE6106",
+      "name": "Online Learning and Optimisation",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE6106/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE611",
+      "name": "Microwave Integrated Circuits",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE611/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE6110",
+      "name": "Advanced Engineering Electromagnetics",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE6110/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE612",
+      "name": "Telematics",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE612/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE613",
+      "name": "Nonlinear Dynamical Systems",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE613/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE614",
+      "name": "Solid State Microwave Devices and their Applications",
+      "group": "Other EE (PG)",
+      "score": 0.0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE614/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE615",
+      "name": "Control and Computational Laboratory",
+      "group": "Other EE (PG)",
+      "score": 0.0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE615/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE619",
+      "name": "Radio Frequency Microelectronics Chip Design",
+      "group": "Other EE (PG)",
+      "score": 0.0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE619/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE620",
+      "name": "Physics of Transistors",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE620/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE621",
+      "name": "Markov Chains and Queuing Systems",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE621/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE622",
+      "name": "Optimal Control Systems",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE622/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE625",
+      "name": "Bio Sensors & BioMEMS",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE625/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE629",
+      "name": "Biomedical Instrumentation",
+      "group": "Other EE (PG)",
+      "score": 0.0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE629/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE634",
+      "name": "Simulation of Devices and Circuits",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE634/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE635",
+      "name": "Applied Linear Algebra",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE635/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE6351",
+      "name": "Theory of Electron Devices",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE6351/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE636",
+      "name": "Matrix Computations",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE636/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE638",
+      "name": "Estimation and Identification",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE638/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE640",
+      "name": "Multivariable Control Systems",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE640/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE649",
+      "name": "Finite Fields and their Applications",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE649/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE655",
+      "name": "Computer Aided Power System Analysis",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE655/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE656",
+      "name": "Electrical Machine Analysis and Control",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE656/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE659",
+      "name": "A First Course in Optimization",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE659/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE665",
+      "name": "IC Technology",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE665/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE669",
+      "name": "VLSI Technology",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE669/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE672",
+      "name": "Microelectronics Lab",
+      "group": "Other EE (PG)",
+      "score": 0.0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE672/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE677",
+      "name": "Foundation of VLSI CAD",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE677/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE679",
+      "name": "Speech Processing",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE679/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE686",
+      "name": "H V D C Transmission",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE686/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE687",
+      "name": "Switchgear Principles",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE687/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE691",
+      "name": "R & D Project",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE691/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE692",
+      "name": "R & D Project",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE692/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE694",
+      "name": "Seminar",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE694/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE695",
+      "name": "Research Seminar in Electrical Engg",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE695/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE697",
+      "name": "II Stage Project",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE697/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE7001",
+      "name": "Quantum Communications and Networking",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE7001/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE7003",
+      "name": "Principles of Digital Communication",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE7003/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE7005",
+      "name": "Advanced Driver Assistance Systems",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE7005/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE701",
+      "name": "Introduction to MEMS",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE701/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE703",
+      "name": "Digital Message Transmission",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE703/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE708",
+      "name": "Information Theory & Coding",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE708/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE710",
+      "name": "Large Sparse Matrix Computations",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE710/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE714",
+      "name": "Behavioral Theory of Systems",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE714/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE716",
+      "name": "Advances in Communications Systems",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE716/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE720",
+      "name": "An Introduction to Number Theory and Cryptography",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE720/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE722",
+      "name": "Restructured Power Systems",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE722/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE723",
+      "name": "Physics of Nanoelectronic Devices - I",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE723/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE724",
+      "name": "Nanoelectronics",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE724/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE725",
+      "name": "Computational Electromagnetics",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE725/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE727",
+      "name": "Physics of Nanoscale Devices - II",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE727/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE728",
+      "name": "Growth and Characterization of Nano-electronic Materials",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE728/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE731",
+      "name": "Design and Analysis of Experiments Using Taguchi Method",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE731/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE732",
+      "name": "Combinatorial Optimization I",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE732/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE733",
+      "name": "Solid State Devices",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE733/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE734",
+      "name": "Advanced Probability and Random Processes for Engineers",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE734/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE736",
+      "name": "Introduction to Stochastic Optimization",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE736/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE740",
+      "name": "Advanced Data Network",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE740/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE749",
+      "name": "Decentralized Control of Complex Systems",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE749/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE751",
+      "name": "Nanomagetism and Spintronics",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE751/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE755",
+      "name": "Quantum Transport in Nanoscale Devices",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE755/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE757",
+      "name": "Crystalline Silicon Solar Cells: Theory and Practice",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE757/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE758",
+      "name": "Internet Economics",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE758/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE759",
+      "name": "Applied Mathematical Analysis in Engineering",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE759/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE760",
+      "name": "Advanced Network Analysis",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE760/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE761",
+      "name": "Advanced Concentration Inequalities",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE761/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE764",
+      "name": "Wireless & Mobile Communication",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE764/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE765",
+      "name": "Reliability and Failure Analysis of Electronic Devices",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE765/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE766",
+      "name": "Random Graphs : Theory and Applications",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE766/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE767",
+      "name": "Photonics System Engineering",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE767/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE770",
+      "name": "Design and Evaluation of Photovoltaic Power Plants",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE770/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE777",
+      "name": "Network Security",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE777/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE780",
+      "name": "Terahertz : Technology & Applications",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE780/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE783",
+      "name": "Advanced Semiconductor Devices Lab",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE783/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE784",
+      "name": "2D Materials and Devices",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE784/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE786",
+      "name": "Developments, Trends and Economic Frontiers in EE",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE786/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE787",
+      "name": "Topological Electronics",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE787/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE788",
+      "name": "Advanced CMOS Logic and Flash Memory Devices",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE788/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE790",
+      "name": "Solar Photovoltaics: Photons to Farms",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE790/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE792",
+      "name": "Communication Skills -II",
+      "group": "Other EE (PG)",
+      "score": 0.0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE792/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE793",
+      "name": "Topics in Cryptology",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE793/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE795",
+      "name": "I Stage Project",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE795/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE797",
+      "name": "I Stage Project",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE797/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE798",
+      "name": "II Stage Project",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE798/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE802",
+      "name": "Integrated Photonics",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE802/",
+      "label": "Low match now"
+    },
+    {
+      "code": "EE899",
+      "name": "Communication Skills",
+      "group": "Other EE (PG)",
+      "score": 0,
+      "skills": [],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE899/",
       "label": "Low match now"
     }
   ],

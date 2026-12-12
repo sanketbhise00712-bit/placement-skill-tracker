@@ -67,3 +67,37 @@ SKILLS = {
     "ML / AI accelerators": ("ML hardware", ["machine learning", "deep learning", "neural network", "ai accelerator", "npu"]),
     "Computer architecture": ("ML hardware", ["computer architecture", "cpu", "gpu", "risc-v", "instruction set"]),
 }
+
+
+# ---------- Extra words for course syllabi (used only by ee_courses.py) ----------
+# Course pages use textbook words, not job-post words, so we add these for courses.
+COURSE_WORDS = {
+    "RTL design":            ["datapath", "finite state machine", "finite state machines", "fsm",
+                              "digital system design", "hardware description"],
+    "Synthesis":             ["logic synthesis", "high level synthesis", "high-level synthesis"],
+    "STA (timing)":          ["critical path", "timing analysis", "timing simulation", "retiming"],
+    "Lint / CDC":            ["multiple clock domains", "meta-stability", "metastability"],
+    "FPGA":                  ["fpgas", "zynq"],
+    "Scan / ATPG":           ["boundary scan", "border scan", "test generation", "fault simulation"],
+    "MBIST":                 ["built in self test", "built-in self test"],
+    "DFT (general)":         ["design for testability", "testability"],
+    "Computer architecture": ["processor design", "computer organization", "superscalar", "pipelined",
+                              "cache", "multicore", "risc", "cisc", "instruction level parallelism"],
+    "Microcontrollers":      ["micro controllers", "microprocessor", "microprocessors", "tiva", "8051", "8085a"],
+    "High-speed interfaces": ["serial links", "serializers", "deserializers", "clock and data recovery",
+                              "eye diagrams", "jitter"],
+    "Signal integrity":      ["transmission line", "transmission lines", "cross talk", "crosstalk",
+                              "ground bounce", "s-parameters", "power supply decoupling"],
+    "Analog circuits":       ["op-amps", "opamps", "amplifiers", "analog filters", "signal conditioning",
+                              "data converters", "a/d", "d/a"],
+    "Analog IC design":      ["ota", "cmrr", "switched-capacitor", "switched capacitor", "chopper",
+                              "phase-locked loops", "delta sigma", "sub-threshold circuits"],
+    "Circuit simulation":    ["circuit simulation"],
+    "Power electronics":     ["power converters", "power electronic converters", "inverters", "electric drives"],
+    "ML / AI accelerators":  ["neural networks", "neuromorphic"],
+    "DSP":                   ["digital signal processors", "adaptive filtering", "fft", "wavelets"],
+}
+
+# Job-post words that mean something else in a syllabus, so skip them for courses:
+# "dft" = discrete Fourier transform, "synthesis" = antenna/speech/material synthesis
+COURSE_IGNORE_WORDS = ["dft", "synthesis"]

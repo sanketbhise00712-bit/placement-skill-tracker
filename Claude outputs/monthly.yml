@@ -1,0 +1,36 @@
+# monthly.yml - once a month, download the EE course pages again
+# (new courses or changed course content) and redo the course suggestions
+name: Monthly course update
+
+on:
+  schedule:
+    - cron: "0 4 1 * *"       # 1st of every month, 04:00 UTC (09:30 India time)
+  workflow_dispatch:           # also adds a "Run workflow" button for manual runs
+
+permissions:
+  contents: write              # allows the job to save (commit) new results
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download EE courses and redo suggestions
+        run: |
+          python ee_courses.py
+          python recommend.py
+
+      - name: Save new results back to the repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add ee_courses.json results.json
+          git commit -m "Monthly course update" || echo "Nothing changed"
+          git push

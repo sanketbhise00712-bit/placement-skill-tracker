@@ -3,7 +3,21 @@
 # Output: printed ranking + adds "courses" to results.json (for the web page)
 
 import json
+import os
 from courses import COURSES, TAKEN, MAX_PER_SEM
+
+# Real course content from the EE website (made by ee_courses.py), if it exists.
+# Skills = hand-written ones in courses.py + skills found in the real content.
+# EE courses not in courses.py are added too, as "Other EE (PG)".
+all_courses = {code: (name, group, list(skills)) for code, (name, group, skills) in COURSES.items()}
+if os.path.exists("ee_courses.json"):
+    with open("ee_courses.json", encoding="utf-8") as f:
+        for c in json.load(f):
+            if c["code"] in all_courses:
+                name, group, skills = all_courses[c["code"]]
+                skills += [s for s in c["skills"] if s not in skills]
+            else:
+                all_courses[c["code"]] = (c["name"], "Other EE (PG)", c["skills"])
 
 with open("results.json", encoding="utf-8") as f:
     results = json.load(f)
@@ -13,7 +27,7 @@ with open("results.json", encoding="utf-8") as f:
 priority = {item["skill"]: item["priority"] for item in results["learn_next"]}
 
 ranking = []
-for code, (name, group, skills) in COURSES.items():
+for code, (name, group, skills) in all_courses.items():
     if code in TAKEN:
         continue                              # already done
     # Course score = sum of the priorities of the skills it teaches
@@ -21,8 +35,10 @@ for code, (name, group, skills) in COURSES.items():
     # Keep the useful skills, biggest first, to explain the score
     useful = sorted((s for s in skills if priority.get(s, 0) > 0),
                     key=lambda s: priority[s], reverse=True)
+    # Link to the course page on the EE website (only for EE courses)
+    url = f"https://www.ee.iitb.ac.in/academics/courses/{code}/" if code.startswith("EE") else ""
     ranking.append({"code": code, "name": name, "group": group,
-                    "score": round(score, 1), "skills": useful})
+                    "score": round(score, 1), "skills": useful, "url": url})
 
 ranking.sort(key=lambda c: c["score"], reverse=True)
 
@@ -42,7 +58,7 @@ for c in ranking:
     print(f"         teaches: {', '.join(c['skills'][:4]) or '-'}")
 
 # Skills with high priority that NO course teaches -> learn them yourself
-taught = {s for _, _, skills in COURSES.values() for s in skills}
+taught = {s for _, _, skills in all_courses.values() for s in skills}
 self_learn = [i["skill"] for i in results["learn_next"][:10] if i["skill"] not in taught]
 print("\nIn-demand skills no course covers (self-study or project):", ", ".join(self_learn))
 
