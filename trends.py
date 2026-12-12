@@ -54,9 +54,22 @@ FEEDS = {
     "EE Times":                         ("https://www.eetimes.com/feed/", "tech"),
     "Electronics For You":              ("https://www.electronicsforu.com/feed", "tech"),
     "AnySilicon":                       ("https://anysilicon.com/feed/", "tech"),
-    "Google News: IIT placements":      (google_news("IIT placements 2026 companies"), "placement"),
+    "SemiEngineering":                  ("https://semiengineering.com/feed/", "tech"),
+    "VLSI System Design":               ("https://www.vlsisystemdesign.com/feed/", "tech"),
+    # Student media of IITs (they post placement and internship reports).
+    # Listed before Google News so their items are not cut off by the 15-item limit.
     "Insight IITB":                     ("https://insightiitb.org/feed/", "placement"),
+    "The Fifth Estate, IIT Madras":     ("https://t5eiitm.org/feed/", "placement"),
+    "Vox Populi, IIT Kanpur":           ("https://voxiitk.com/feed/", "placement"),
+    "Scholars' Avenue, IIT Kharagpur":  ("https://www.scholarsavenue.org/feed/", "placement"),
+    "Google News: IIT placements":      (google_news("IIT placements 2026 companies"), "placement"),
 }
+
+# A placement-feed item is kept only if its title has one of these words
+# (student media also post about hostels, fests, etc.)
+PLACEMENT_WORDS = ["placement", "placements", "intern", "internship", "recruit", "recruitment",
+                   "job", "jobs", "offers", "ppo", "package"]
+PLACEMENT_PATTERNS = [make_pattern(w) for w in PLACEMENT_WORDS]   # whole words only
 
 
 def read_feed(url):
@@ -101,7 +114,7 @@ if __name__ == "__main__":
             seen.add(it["link"])
             it["source"] = name
             if kind == "placement":
-                if "placement" in it["title"].lower():          # skip cutoff/admission news
+                if any(p.search(it["title"].lower()) for p in PLACEMENT_PATTERNS):
                     placement_news.append(it)
                 continue
             text = it["title"] + " " + it["text"]
