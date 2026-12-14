@@ -13,6 +13,20 @@
       "RTL design": 1,
       "Synthesis": 1,
       "STA (timing)": 1
+    },
+    "2026-W51": {
+      "Computer architecture": 4,
+      "ML / AI accelerators": 3,
+      "Microcontrollers": 3,
+      "FPGA": 2,
+      "RTL design": 2,
+      "PCB design": 1,
+      "Power electronics": 1,
+      "Python": 1,
+      "DFT (general)": 1,
+      "Analog IC design": 1,
+      "Synthesis": 1,
+      "STA (timing)": 1
     }
   },
   "weekly_topics": {
@@ -28,9 +42,23 @@
       "Memory": 2,
       "RF / 5G / 6G": 1,
       "Edge AI / IoT": 1
+    },
+    "2026-W51": {
+      "Chiplets / advanced packaging": 9,
+      "AI chips / accelerators": 9,
+      "India fabs / ISM": 3,
+      "EV / automotive electronics": 3,
+      "Memory": 3,
+      "Photonics": 3,
+      "RISC-V": 2,
+      "SiC / GaN power devices": 2,
+      "EDA / design tools": 2,
+      "Quantum": 1,
+      "RF / 5G / 6G": 1,
+      "Edge AI / IoT": 1
     }
   },
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "articles": [
     {
       "title": "India's semiconductor ecosystem: From fabs to ecosystem leadership - EY",
@@ -84,13 +112,13 @@
       ]
     },
     {
-      "title": "Govt notifies SEZ for Tata Semiconductor’s ₹91,000-crore chip fab at Dholera; to generate 21,000 jobs - Fortune India",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNjhOZ2l6YjZNa0xaWGt0RE9VZmFNTmVKZTBKdTNISU5MYllQZGJtWnVQV0hReHNpYXNtU1gzbWJaYXdyZG1ER1pxLVIyTDROVHFobXR1eW9SUzN1LW5VU0NEenFoSDNhb19NLUotUjRLbi16Mno0MXhONkVQYndHejNIQ2xaU3ZhN2NDa2tBOHdvMzFZNlFnaFVHQnhYT0tLTGRlNmxON0w5WVA5MFdmSVhaYkxsbGhSYVZfV2NfQ0VKd0RuZHVzem1nWHdkUmNJdXZUQ2hvMm1CYm5rX2dj0gHsAUFVX3lxTE9XZEZmUEo4a1ZFWVI2eXpxaWpfWk5feDAwWENIc0lTOTRmdmw3ZXVWSTl2bnhhMTlxZDdSNnZyM0s5bXdMcDVRSl9kNERRREkyUHRneF91Y2ppbi00M1I3bXUxV0gydE9ocFBDUFVRV3dvcXJlelYtNTFhRkJhYTdyRkdZMktLN0Q1RXZjRWxFM0dGek15dV9nRWJEUnAxRzkxRHhDdUJjV0NULWMydTExOVJ2bnJQOGNQdlZmS09MNnFPdnROb3JDS2JkbXdHVUlhanFNcFdtOUNTMVB0c3B6LUpqUmtrb0NxcW5D?oc=5",
-      "date": "Wed, 15 Apr 2026",
+      "title": "AI chip race opens new opportunities for Indian semiconductor startups - CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFh6S3d5bXBsOFEyWTRkRzhSRDl3LWphaVdnNW1PQ0tTSDBJYklIUU1UT0dpSlZXVnBQWGxSWE1XVE1TSG5kNjJrQTlSbWlMVXJqa3A2b01WNzlKcVhoT0puLTNQUTk4VXkwMk1WQjc0ekVKZEttN2dVUUlPRm5wc09qX0Z5U3dsUTZlam1TMG1QUGtjMGJEQzBaZktZNXA0TkFWbWJHcXpKSDVEcWIybVRVOUJQY19POWZn0gHAAUFVX3lxTE4wek92VVJNdWFLYzBvYlNhN29xQmZJQWZhbjVDdGhiTGR3MWFzemVjT05uUV9nLXk0ZTB3U2FmQVFQVUF3YVZ6cU0wX29KeHpfUHU5Nm5IUlRfdzBVRHR3ckJTZ19GcnVPVnRhNXlzNVU3djdCTHM4MlhoZFlnUjJBMlJZSTV1ZUVQVi1OTUN2QXR3elFiOG5Iano3WXhZSzFPSGliandjRlRwcG1SY2VCSjZoWTFhVUhDeHQwU3dZSw?oc=5",
+      "date": "Wed, 01 Jul 2026",
       "source": "Google News: semiconductor India",
       "skills": [],
       "topics": [
-        "India fabs / ISM"
+        "AI chips / accelerators"
       ]
     },
     {
@@ -116,6 +144,48 @@
       ]
     },
     {
+      "title": "Prime Minister Narendra Modi on Friday inaugurated the Semiconductor Assembly, Test and Packaging (ATMP) facility of American company Micron in Gujarat’s Sanand. “After the world’s largest and most successful AI Summit [this month], we are witnessing - Instagram",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NZkdsRENReENodUY2Uk4zUVJiTkluQXYxekxxNVNXS0J3dEs0dUVRSGJEMlYtaTh2TTN1YU5KRWExQi16UmxJMzVYT0h0UHNmemxlbFJR?oc=5",
+      "date": "Sat, 28 Feb 2026",
+      "source": "Google News: VLSI jobs India",
+      "skills": [],
+      "topics": [
+        "Chiplets / advanced packaging"
+      ]
+    },
+    {
+      "title": "CEO Interview with Margot Blouin of Cadstrom",
+      "link": "https://semiwiki.com/ceo-interviews/377305-ceo-interview-with-margot-blouin-of-cadstrom/",
+      "date": "Sun, 13 Dec 2026",
+      "source": "SemiWiki",
+      "skills": [
+        "PCB design"
+      ],
+      "topics": [
+        "Quantum"
+      ]
+    },
+    {
+      "title": "TSMC Pioneers New Green Air Freight Solutions, Achieving Carbon Reduction Equal to More Than 10,000 Trees",
+      "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/376995-tsmc-pioneers-new-green-air-freight-solutions-achieving-carbon-reduction-equal-to-more-than-10000-trees/",
+      "date": "Sun, 13 Dec 2026",
+      "source": "SemiWiki",
+      "skills": [],
+      "topics": [
+        "Chiplets / advanced packaging"
+      ]
+    },
+    {
+      "title": "CEO Interview with Patrik Millsjö of InfiniNode Technologies",
+      "link": "https://semiwiki.com/ceo-interviews/377300-ceo-interview-with-patrik-millsjo-of-infininode-technologies/",
+      "date": "Sun, 13 Dec 2026",
+      "source": "SemiWiki",
+      "skills": [
+        "FPGA"
+      ],
+      "topics": []
+    },
+    {
       "title": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race",
       "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377061-semiconductor-packaging-is-becoming-a-bigger-part-of-the-chip-innovation-race/",
       "date": "Fri, 11 Dec 2026",
@@ -125,26 +195,6 @@
       ],
       "topics": [
         "AI chips / accelerators",
-        "Chiplets / advanced packaging"
-      ]
-    },
-    {
-      "title": "CTO Interview with Sarah Osentoski of Vinci",
-      "link": "https://semiwiki.com/eda/vinci/377271-cto-interview-with-sarah-osentoski-of-vinci/",
-      "date": "Thu, 10 Dec 2026",
-      "source": "SemiWiki",
-      "skills": [
-        "ML / AI accelerators"
-      ],
-      "topics": []
-    },
-    {
-      "title": "The AI Spending Boom, Seen from Inside Semiconductors",
-      "link": "https://semiwiki.com/artificial-intelligence/377005-the-ai-spending-boom-seen-from-inside-semiconductors/",
-      "date": "Thu, 10 Dec 2026",
-      "source": "SemiWiki",
-      "skills": [],
-      "topics": [
         "Chiplets / advanced packaging"
       ]
     },
@@ -308,70 +358,50 @@
       ]
     },
     {
-      "title": "Chip Industry Week In Review",
-      "link": "https://semiengineering.com/chip-industry-week-in-review-167/",
-      "date": "Fri, 11 Dec 2026",
+      "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly",
+      "link": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/",
+      "date": "Mon, 14 Dec 2026",
       "source": "SemiEngineering",
       "skills": [],
       "topics": [
-        "SiC / GaN power devices",
-        "Photonics"
+        "Chiplets / advanced packaging"
       ]
     },
     {
-      "title": "From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow",
-      "link": "https://semiengineering.com/from-polygons-back-to-geometry-completing-the-silicon-photonics-verification-flow/",
-      "date": "Fri, 11 Dec 2026",
+      "title": "Sandboxed AI Agents Discover GPU Side Channels For Communication",
+      "link": "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication/",
+      "date": "Mon, 14 Dec 2026",
       "source": "SemiEngineering",
-      "skills": [],
+      "skills": [
+        "Computer architecture"
+      ],
       "topics": [
-        "Photonics"
-      ]
-    },
-    {
-      "title": "The Future Of Memory: Where HBM Goes Next",
-      "link": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/",
-      "date": "Thu, 10 Dec 2026",
-      "source": "SemiEngineering",
-      "skills": [],
-      "topics": [
-        "Chiplets / advanced packaging",
-        "Memory"
-      ]
-    },
-    {
-      "title": "Closing The Silicon Photonics Verification Gap",
-      "link": "https://semiengineering.com/closing-the-silicon-photonics-verification-gap/",
-      "date": "Thu, 10 Dec 2026",
-      "source": "SemiEngineering",
-      "skills": [],
-      "topics": [
-        "Photonics"
+        "AI chips / accelerators"
       ]
     }
   ],
   "placement_news": [
     {
+      "title": "Accenture withdraws 80 IIT campus placement selections: What went wrong? - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdmt0S2VNSVpMMmYtSFI1MFlGczhWN1VkOXJWVEZESnNNQW5PMV9HeVV0ZFdEV3dPUUFGS1Y4ZFk2Q01WTElaNmo3TWlMYmJNa24wTkViMUJEcXNsaTdBeTlGbXVzcmREZ0Z6TDZQa0c1QzVUS1BYZlVYZm13LU9oX0RHVFY0bnMzMnEyd3paMHVhcndnWE9ka1ZZSGFNUFRjUUtkZEhCY2x2M2d2UGptVUlfbTlGOVdzel9LRDZFYzhxQm52VVRkY3lEa0dpVWJ4cGRYcjdR0gHbAUFVX3lxTE5NYWx2N3hJcmxURnJFSmxfQm1fSVdWMlZ0TTNkSVc1TVg5ejJZOXBtd0FlNEhyYWxOb3ZOX3NKM1RzaGJWMHUxMjZybG9vOUZodDJ6bHVhQlRfVjU3NmFJbGRqS3NLa2RFU0xnaGVTRl9lSWM3aVBnMnpfUnF4S2ZKbXZzeGVobTdHd3N1V0VENG1aWUhyQUJVR2d5VGZlLU5Ta1F5cHVYUkN1YUdWaGVnWHVzMTFSR0NxZkwybXZBZk9LVjI1cDlxaVRmMWhYYmNVUDZqZWVvRVM2Yw?oc=5",
+      "date": "Mon, 14 Dec 2026",
+      "source": "Google News: IIT placements"
+    },
+    {
       "title": "Which IIT Has the Highest Package? Check IIT-Wise Placement Records - Careers360",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVzlybmxUdGNKUTh6NURmT3RpVEJteHdTTVA1NDhHREMtTExuM19JaGRYdW50Vi1Zd3FyT0h6Vi1xeVotRUVja1BITnpFSTFSSXhxblVMbzF3VkYtRTZOYmhLdHVQTHYtaWVjaExsTTlXdWFzN1JQeTZ2dDN5Y21DbnZQQVlJZndlY2lXZ0hwcE1KWTBWdDdvVG9EaUtPcDQ?oc=5",
-      "date": "Sat, 12 Dec 2026",
+      "date": "Fri, 11 Dec 2026",
+      "source": "Google News: IIT placements"
+    },
+    {
+      "title": "IIT Guwahati Placements 2026-27: Phase 1 ends with 982 offers from 135 companies, and 74 percent of participating BTech students placed - Education Times",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPdHN0d1liNHVmcVI1WFZLcVB2TDdvRUp6YmVTLXB5ODZWQjY2bVBROERfUnVwcDFpTXVUS0kyNkpTRnp1MWVkaUFQX2lpakhneEZOTE5tdkJjNHJUY3RRMko2SEFKODc1OURyTTZ0a3gyVHRMNU1CODd4M0ZaUnM5end0WENRMURTWFFVZGcwRjJkdkpaUGw1RkZKanVDREZyRmJjeE9NdTlWTWtHWjNtSVp6Q1hJT0dIcjlqeE56NnQyWjRZd2FXQmV4RVZnV2x3NUZadEZocmVpT1B3UlNvd0puZ0xMZ2E1MWhUYXN0Y3EtakxVQUN3YWM0WUJVTTYxb1I2dW55SVdfNW43OXdpakFWcFNBaDhqOTVybFJzNTA?oc=5",
+      "date": "Fri, 11 Dec 2026",
       "source": "Google News: IIT placements"
     },
     {
       "title": "IIT placements 2026-27: AI, robotics and chip roles gain ground as hiring shifts - The Indian Express",
       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNmRHdjBKTzczUnJwYmNHOUhHaXVDaFBVQktnNU5NekZQOEEtVzVCblBiM0lqMXdJa3hxQ1lUbkR3T2c2TVhZVnZrb3B0SkZaeDhQb0QxLVA2Y0o0eEE5Y1FxYU9hTEJGdVFiYW9xeU1jT016TkZmdFJRQWZVV1F6N3hxOVprQUpVTjBRQ2dXNmdjenZZYVItbHNmc1F3eXFYUGxlSzdrSks3ajdrZk10YWJkbHdIZ1BXTnQ4RW1iSDFwaHJkR2dYR2lnbXNoTHh3M2lKZnpGMTJ5Y2NxMzdYWEZ6aTN4Yi1CU29KeDBVR0ZCWHhfX1FLSWozcHlkVG15ek1WR0tn0gGMAkFVX3lxTE5RZ1NuZi1GQXRTeTZxT1czUlRLSVZGcFRxSngtZGd1ekVWWklOcHBqMUtLQ19YUWZyUUN0eFdxSDMwQVVSb2h0ZmM1SFZwcDFtSnVlM1p0SWY2Qld1T19Xa3puNDA2QjdIVnZudVo3VWY0WmVOeHZTSzlSZDNlUl9oejM0eVhvdmZFNjlRaG9ET285LWVrNVRSd0lGck9OQ3JDOHdEYktvZEJjRVJ3QUhPYVpBaUNjYjB6NkptbEpzdFJ5UnEzZFo2S2VwMTBidjhXdlJZNzZKcWhIUzhIMEtKa1VTZXNZeVExeC15dFBGWXl4Q1VDQ2V4Qml1Y2J2cXNkeEJNOHhpQ3lpLXY?oc=5",
-      "date": "Tue, 08 Dec 2026",
-      "source": "Google News: IIT placements"
-    },
-    {
-      "title": "IIT Guwahati Placements 2026-27: Phase 1 ends with 982 offers from 135 companies, and 74% of participating BTech students placed - Education Times",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPODltVXJ1X0RHeEhhU0ZMZTBYMkhTejVJcm5nV2VnTE82eFFiMFBObTB5Sjk1ZU0xdXY2dUNaVDQ1LVpLUElZc2k5S1JPZEpCX2pxWEhNczdUWDMzS09neG10WUF0VkhITFpFRFhYcFJqT29NMjVxNTl5NDYwRXZ3Q2FZblZoMnhKWldIdHFjaDBuSFh4VmJDaC1tY3JzTHI3bUVkbVhuNGdkdmc1cmFXbjZxaDYzSGU0M003ZTVSMVYtRE1LVHFVNlFRMXQxRjFrZUVVeGdMLUxZZU5XZGszMnYtaVE1eF9saEg2QTJMVXpNYVVNZzloYWlQVEdETFlIdzBIdDFFSWJKSGlkUHNlVHZQR3dTUQ?oc=5",
-      "date": "Fri, 11 Dec 2026",
-      "source": "Google News: IIT placements"
-    },
-    {
-      "title": "IIT Placements 2026-27: Which IIT offers the highest salary package? Check Rs 9 crore offer, top... - Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOYkZnN0NkeExnanJJWDBiT252OUhXbXdVZ1lsTkw4c3ZJNGU2NVZJeHZ0cFhIT1htQTl3dkYxSnFTVFlTcUVEdG1Zd2Y1RGJ4cW1IYWFRRTR1UlowbkpLWF9mWDVaS2FxVURlU1JGeC1FTlJNVF9Kb0VNb3o3N2FfdEZKZjcxWUtOdUdWODhHV3dxSll4UzNCRmozOVBRd1pSS3BqNkNrRnNsMWRiRnRrOF9EZzNrR0lteWx6cld6SVhCRVdBTGNRdWdYUlU1dWcybnI0dUhzNWUtNHRJRXhycUo4eUlxdURNNkNKc1I3eHJzV3JCcXNROVRzZjdGd2Y0Uk1hN0ZyZ3dlSWNOT1dMQVU1VmtBaWIxZVBIamZNa9IBpAJBVV95cUxQUmNXTExjNGpLYWFjOGl4NzVaTE5lT1JZS1ZtYkxUbHRaZWZYTWlLbk1nNTBvSWZFLWVxZ1VzdEVhRlJlYWFSdnBWTExCNjZfazF2dTU1ckVrZzBucUZrVjl3ektvdlNNMmhqcHI0dVJXUlc0c0I4a3o0ZHJRcUxxTl91V2MwdU1ic2NHajRqQU5kZFZfOF90THJmd1dtb1lGb1g0WlRZZWhkZW5JRlRZUHJDOG5PWUEwMTI4dVhsU1FIbUlfT2RxQXFQVDJmUmExZzI1Y0NjVkVEaWtLTWM4VGZMNVZtVE9seHRYRnpiMjF0b3ZHX3dpdWVoSE5WU0stazlmc3NYa29iaXRFM2ZRN2RZUlBYSEYzdzdsTEp4eGJGNGlH?oc=5",
       "date": "Tue, 08 Dec 2026",
       "source": "Google News: IIT placements"
     },
@@ -382,15 +412,21 @@
       "source": "Google News: IIT placements"
     },
     {
+      "title": "IIT Placements 2026-27: Which IIT offers the highest salary package? Check Rs 9 crore offer, top... - Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOYkZnN0NkeExnanJJWDBiT252OUhXbXdVZ1lsTkw4c3ZJNGU2NVZJeHZ0cFhIT1htQTl3dkYxSnFTVFlTcUVEdG1Zd2Y1RGJ4cW1IYWFRRTR1UlowbkpLWF9mWDVaS2FxVURlU1JGeC1FTlJNVF9Kb0VNb3o3N2FfdEZKZjcxWUtOdUdWODhHV3dxSll4UzNCRmozOVBRd1pSS3BqNkNrRnNsMWRiRnRrOF9EZzNrR0lteWx6cld6SVhCRVdBTGNRdWdYUlU1dWcybnI0dUhzNWUtNHRJRXhycUo4eUlxdURNNkNKc1I3eHJzV3JCcXNROVRzZjdGd2Y0Uk1hN0ZyZ3dlSWNOT1dMQVU1VmtBaWIxZVBIamZNa9IBpAJBVV95cUxQUmNXTExjNGpLYWFjOGl4NzVaTE5lT1JZS1ZtYkxUbHRaZWZYTWlLbk1nNTBvSWZFLWVxZ1VzdEVhRlJlYWFSdnBWTExCNjZfazF2dTU1ckVrZzBucUZrVjl3ektvdlNNMmhqcHI0dVJXUlc0c0I4a3o0ZHJRcUxxTl91V2MwdU1ic2NHajRqQU5kZFZfOF90THJmd1dtb1lGb1g0WlRZZWhkZW5JRlRZUHJDOG5PWUEwMTI4dVhsU1FIbUlfT2RxQXFQVDJmUmExZzI1Y0NjVkVEaWtLTWM4VGZMNVZtVE9seHRYRnpiMjF0b3ZHX3dpdWVoSE5WU0stazlmc3NYa29iaXRFM2ZRN2RZUlBYSEYzdzdsTEp4eGJGNGlH?oc=5",
+      "date": "Tue, 08 Dec 2026",
+      "source": "Google News: IIT placements"
+    },
+    {
       "title": "IIT placements 2026: Fewer software companies land up, but more openings in AI and high-frequency trading - The Times of India",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRmt4Wm51TUozbU84SDRRYzl4MHBwTkR6M1hEX05TSEJqbHd1SUVhT09IamVvT0JteUk4aW15Y2dHeVJSazdCZlZteHIwVkV5MHNUa2FYclFDa0F6Z0x5ZklTcnU1aFRGTTI1N1FPVTRpWWk0S3RGMl9qaVUwYUhld1lPN2YzbFRMdWpaOHh0b0xtdXVxQXNMOHRVWi14RFN3S0pPUHMwb1psSVhFQmJMLW85c2dmbDJNTTRZd1ZzcTdXLTJPOXoyMEJMei15LUdYSkIyeDJGczFWNTlpeURiSGxNR2IzZUpNMDlIUXJBNUFUQkZCTFJnNFZBcGg4VExadUZjcmpmNU_SAY4CQVVfeXFMTVVuRElyRXNYX3Z1UjV5MHA0WE1XS21PbFVXZVdIT01MSTdnalB4c3BmcV95OXJNbmtxMjR5WEhoeTZGTFkya0Zac3ZIYzhjTDc1Vld2M25yVFlFRkFacWhweENhMTQzZ0tYVHI1ZWdPblAyR05aUHFyMXVRSWNGSUFWM2ptS2NuSW82WXdOMDBCNXdyczA5bjJoSl9YVzlKX1MtU3h5TEV1MWwxZzF1dzkzSkl1blhkVTVQcFJ2VkpsTzFFbHQyajFqRFZ0am5iNmVpYmN0VUJ3dnRBVU5pVS1xU0pjb05KWDBhRC1vRmx3ZURTU0FCYUJLVkxiYUhiV0IwT0IyRmhVU1NzNWZ3?oc=5",
       "date": "Tue, 01 Dec 2026",
       "source": "Google News: IIT placements"
     },
     {
-      "title": "IITs See Shift From Traditional Software Jobs - Rediff.com",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLXh3c2dSRl80MkM4VnFoVVh4eklMU3lhMUdLUG9laThCaHl4VHdDZnhwYlRaSkxVdXdDSVJWVGhwczV5cW9SaDNNaWUzcEt1dWlsMV9MVlhtcDBlZF9idWd0d1BwVjRKUmNiMmtuNl9XNnpya04wS0ZKMTVKLXRYdUs3amVjdVZtb3ZpYzlzYV9BemxhazlueVJKSklha2tF0gGgAUFVX3lxTFAteHdzZ1JGXzQyQzhWcWhVWHh6SUxTeWExR0tQb2VpOEJoeXhUd0NmeHBiVFpKTFV1d0NJUlZUaHBzNXlxb1JoM01pZTNwS3V1aWwxX0xWWG1wMGVkX2J1Z3R3UHBWNEpSY2Iya242X1c2enJrTjBLRkoxNUotdFh1SzdqZWN1Vm1vdmljOXNhX0F6bGFrOW55UkpKSWFra0U?oc=5",
-      "date": "Fri, 11 Dec 2026",
+      "title": "IIT Delhi placements 2026-27: Over 1,270 offers, including overseas opportunities; check median salary for such jobs - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNeEFUVmllTFhYaUx3RThKNDFzVFh3X3d4UVZ2RnQzdE9qeFdnR21GTllIeXJ0RHM5c3BuYjJBakFHdUxWLWlTUXZNVEdYNGhOeHZJb0hJUVh3djRXdDFhREkyb0ctN25QSFh6V3V6bktROXZnU2pYVlJ3UWtzYUZvU1pCS0NrWTZJWXpsVGRMenRaaTg2SE4zRFNZTGl0ZUJjZUhyR3NFU0tOeG1qWldqQm9iOFlVOUJaNTc0YzlmMm4zWUxOWGJzSERJSzAydHFJeHV3T2R5NTBpd0xCbTBMVUNrYjZLdEQ1Z0NwR3lNRUtSM01GRzRZ0gH8AUFVX3lxTE5nVVcwX2RnRmpkQTYtWkt5LU1PYXRFZEFMdDJKeC13eXpYNjZ6N1dlOGNpVFR3bUxUN3NGMFZTTm1HcmVCSVdtN3hGNkV1SzJOTHBoZ0NlVjNkYjV4OUkyM3h1S2htTFY0TDhXU3c1bVhwcHY1Wm9WZGRELWNDT2gwLWM1TXRoVGdiWGlKdlNaajlhc1dMNlNPbS1hQ21rTzlSbXlaU3hCYnZqamVMZ2xob3ptZFYyOEFJQV9PU05wa0hCMmpUSHRLWmJJNWJiV2wydTE4MUllamRSSGowVkdRTy1EZkNBMUpZNGR2cFUtTFRWVl9zY2xmUk14dQ?oc=5",
+      "date": "Thu, 10 Dec 2026",
       "source": "Google News: IIT placements"
     },
     {
@@ -406,9 +442,9 @@
       "source": "Google News: IIT placements"
     },
     {
-      "title": "IIT Delhi placements kick off with over 1,270 job offers in first week - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN2JMTFVSUUgxVHhwRkphdXF5TWJkUDA5c3dPSFAxUGM0amFHS1Ita1FXZ1FyVV9kOFVLWmh2QUUxc2R1MTNvZEVXUG9VY2NfbDloZGEtbHlyalU4TXlIQkZidk82ZDBzVDlzWmlFWHpkQUJzbFlTaXA5bEplMDhBYU9PcWZaN3J0bTVJemQ0cUxFallrb0thMk9saFZGRXdQRFBSbzE1aEtNbDV5cks5TjNZZTdhRFlxaGQxb0V5SDJxVkhFRFJGMnFkUjE3UFdUSEQzOEw3SW01UdIB3wFBVV95cUxNVnM2WDN6WGNJX3h5WDluS1k4SFBOMFJPd1BJWENXOEJwQmgxcERab0ZYb19HQ04tclpMbDd1eHZlZktSUThKMHU0VURMSXJ1bEhLdUl4UklzclVmXzFyY3dTYlNmQlVOYWJpcVU0WnNGc3BJbWJiN3piWXNyeTUxczlsNWprUnJTUXp6aHFLOEROUDZmR0Z4SVgxN1BDR0ZjTUtFUWZYakRDUl9sRUd5TVZpXzNTOWZ0VDFrTm95QkpHYjM1eTdVQlJObWpFTUlMTDg0VkdNUGFiNXJRUUJn?oc=5",
-      "date": "Wed, 09 Dec 2026",
+      "title": "IITs See Shift From Traditional Software Jobs - Rediff.com",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLXh3c2dSRl80MkM4VnFoVVh4eklMU3lhMUdLUG9laThCaHl4VHdDZnhwYlRaSkxVdXdDSVJWVGhwczV5cW9SaDNNaWUzcEt1dWlsMV9MVlhtcDBlZF9idWd0d1BwVjRKUmNiMmtuNl9XNnpya04wS0ZKMTVKLXRYdUs3amVjdVZtb3ZpYzlzYV9BemxhazlueVJKSklha2tF0gGgAUFVX3lxTFAteHdzZ1JGXzQyQzhWcWhVWHh6SUxTeWExR0tQb2VpOEJoeXhUd0NmeHBiVFpKTFV1d0NJUlZUaHBzNXlxb1JoM01pZTNwS3V1aWwxX0xWWG1wMGVkX2J1Z3R3UHBWNEpSY2Iya242X1c2enJrTjBLRkoxNUotdFh1SzdqZWN1Vm1vdmljOXNhX0F6bGFrOW55UkpKSWFra0U?oc=5",
+      "date": "Fri, 11 Dec 2026",
       "source": "Google News: IIT placements"
     },
     {
@@ -430,15 +466,9 @@
       "source": "Google News: IIT placements"
     },
     {
-      "title": "Rs 9 crore at IIT placement? Why global trading firms are chasing maths geniuses - India Today",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMXdSM2VHRWwtenFpTVh3TGRfeGh4UHNMWXFzTXptdG8tN04wNGt2SzNJQkFzakpVekNiMDl5WTY4ZXdNMmozeUxZdVpqbkZScXZoaEFzZDd6UzZrRXotQkNTMFY1b0w4aC1OUDVfWHpnSHZSV3FNRTFYQnJJdDZRZERzV2dLWkVYNXplUlF0a0gwLXFza1pHbWZMeGhrOWtnTWYzV3Ffd2RZSGJybkY1RElaVFNucTNJMjJHYkdSd0ZPLV9WVVdQS2l0dzJUOWZPcGs2VlJsekNFb1FpU2dFRFoxd1ZNLW5pdzR6RUxNWQ?oc=5",
-      "date": "Mon, 07 Dec 2026",
-      "source": "Google News: IIT placements"
-    },
-    {
-      "title": "IIT Placement 2026 Highlights: What's Attracting International Trading Firms to IITs - Shiksha.com",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSDRpRjBwTnk5ZGVrcHhzRGd4Sld0RzFKZ1ZwazZUc2hZcC0wZThuZnU4WFVtUV9BaXpvZXpVWTlWMGFDSUtEUmNfbWt1dzlqbEg4Z21YQVdRc3RRRThnUGJPNE5EcFREcTU0emJBTE1jaG5pd3pCTjZPclA3SmRaZkhrWjFCZ2F6UXBrMHdqVHVXQVdIc1FGLVY0bVlwN3dMbG5WMTl4cUdfZFc2OHFTdkt0OWZXT002ZUJTOUZBRmx4U2kweE96N0xxMmkwbFFHQ0RLUw?oc=5",
-      "date": "Mon, 07 Dec 2026",
+      "title": "IIT Delhi placements kick off with over 1,270 job offers in first week - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQN2JMTFVSUUgxVHhwRkphdXF5TWJkUDA5c3dPSFAxUGM0amFHS1Ita1FXZ1FyVV9kOFVLWmh2QUUxc2R1MTNvZEVXUG9VY2NfbDloZGEtbHlyalU4TXlIQkZidk82ZDBzVDlzWmlFWHpkQUJzbFlTaXA5bEplMDhBYU9PcWZaN3J0bTVJemQ0cUxFallrb0thMk9saFZGRXdQRFBSbzE1aEtNbDV5cks5TjNZZTdhRFlxaGQxb0V5SDJxVkhFRFJGMnFkUjE3UFdUSEQzOEw3SW01UdIB3wFBVV95cUxNVnM2WDN6WGNJX3h5WDluS1k4SFBOMFJPd1BJWENXOEJwQmgxcERab0ZYb19HQ04tclpMbDd1eHZlZktSUThKMHU0VURMSXJ1bEhLdUl4UklzclVmXzFyY3dTYlNmQlVOYWJpcVU0WnNGc3BJbWJiN3piWXNyeTUxczlsNWprUnJTUXp6aHFLOEROUDZmR0Z4SVgxN1BDR0ZjTUtFUWZYakRDUl9sRUd5TVZpXzNTOWZ0VDFrTm95QkpHYjM1eTdVQlJObWpFTUlMTDg0VkdNUGFiNXJRUUJn?oc=5",
+      "date": "Wed, 09 Dec 2026",
       "source": "Google News: IIT placements"
     }
   ]

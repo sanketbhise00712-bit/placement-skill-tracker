@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "ideas": [
     {
       "title": "Die-to-die link (UCIe-style) in RTL with a verification testbench",
@@ -12,7 +12,7 @@
         "High-speed interfaces"
       ],
       "unconventional": false,
-      "news_count": 7,
+      "news_count": 16,
       "skill_value": 38.5,
       "gap_skills": [
         "RTL design",
@@ -26,11 +26,11 @@
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJaHZvSWsxMFlOVUt1NWRiTVBQQ0RCMG9laDVrSWY5cnhHY1hsd3NvbkdmTHlkTG1IZ0d2ZHBCNS1uSWlwMk5UWWlaWVNTWWduaWxvMkl0Vnd1TDdrQnhzd3RjQzJtWGh0NXI3dS05UVRncExoRTY0S25hQQ?oc=5"
         },
         {
-          "title": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race",
-          "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377061-semiconductor-packaging-is-becoming-a-bigger-part-of-the-chip-innovation-race/"
+          "title": "Prime Minister Narendra Modi on Friday inaugurated the Semiconductor Assembly, Test and Packaging (ATMP) facility of American company Micron in Gujarat’s Sanand. “After the world’s largest and most successful AI Summit [this month], we are witnessing - Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NZkdsRENReENodUY2Uk4zUVJiTkluQXYxekxxNVNXS0J3dEs0dUVRSGJEMlYtaTh2TTN1YU5KRWExQi16UmxJMzVYT0h0UHNmemxlbFJR?oc=5"
         }
       ],
-      "score": 100
+      "score": 94
     },
     {
       "title": "Chiplets and advanced packaging: what changes for test and DFT",
@@ -42,8 +42,8 @@
         "Post-silicon validation"
       ],
       "unconventional": false,
-      "news_count": 7,
-      "skill_value": 26.0,
+      "news_count": 16,
+      "skill_value": 30.0,
       "gap_skills": [
         "DFT (general)",
         "JTAG",
@@ -55,8 +55,8 @@
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJaHZvSWsxMFlOVUt1NWRiTVBQQ0RCMG9laDVrSWY5cnhHY1hsd3NvbkdmTHlkTG1IZ0d2ZHBCNS1uSWlwMk5UWWlaWVNTWWduaWxvMkl0Vnd1TDdrQnhzd3RjQzJtWGh0NXI3dS05UVRncExoRTY0S25hQQ?oc=5"
         },
         {
-          "title": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race",
-          "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377061-semiconductor-packaging-is-becoming-a-bigger-part-of-the-chip-innovation-race/"
+          "title": "Prime Minister Narendra Modi on Friday inaugurated the Semiconductor Assembly, Test and Packaging (ATMP) facility of American company Micron in Gujarat’s Sanand. “After the world’s largest and most successful AI Summit [this month], we are witnessing - Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NZkdsRENReENodUY2Uk4zUVJiTkluQXYxekxxNVNXS0J3dEs0dUVRSGJEMlYtaTh2TTN1YU5KRWExQi16UmxJMzVYT0h0UHNmemxlbFJR?oc=5"
         }
       ],
       "score": 84
@@ -72,7 +72,7 @@
         "Computer architecture"
       ],
       "unconventional": false,
-      "news_count": 6,
+      "news_count": 15,
       "skill_value": 28.0,
       "gap_skills": [
         "ML / AI accelerators",
@@ -101,7 +101,7 @@
         "Computer architecture"
       ],
       "unconventional": false,
-      "news_count": 6,
+      "news_count": 15,
       "skill_value": 18.0,
       "gap_skills": [
         "ML / AI accelerators",
@@ -117,24 +117,25 @@
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcFZOZmJXVzc5dl9DWTIxOE5HTTRlUG1hNWw3N3NNRFFJa3pvdGkyNFgtSkpGZ2I2bmxIdTRPYTlrRFloMzhFQXlCWWdtMnc1c1ZPRGVFV1A4Wk8xR05Wb1BUbUxodzI2TGkzSllxdFlxYUpTTjVjaVc5YWUtS09ya3N1dm1IaWhDTER4TnhmVzdIUnZmNEduZ1dDWnFid2ZiQndwdGRkTHRjbzBQT1Ryc1pfQ3o3YzlZLUZBZjZXSnlUS05VQl9ZeDJSYmJ2UFVrLW5j?oc=5"
         }
       ],
-      "score": 66
+      "score": 68
     },
     {
-      "title": "Motor controller on a microcontroller with an RTOS",
+      "title": "Battery management system board with cell balancing and CAN output",
       "topic": "EV / automotive electronics",
-      "kind": "Side project",
+      "kind": "MTP",
       "skills": [
-        "RTOS",
         "Embedded C",
-        "Power electronics"
+        "Microcontrollers",
+        "Automotive (CAN / AUTOSAR)",
+        "Analog circuits"
       ],
       "unconventional": false,
-      "news_count": 3,
-      "skill_value": 28.7,
+      "news_count": 6,
+      "skill_value": 34.9,
       "gap_skills": [
-        "RTOS",
         "Embedded C",
-        "Power electronics"
+        "Microcontrollers",
+        "Automotive (CAN / AUTOSAR)"
       ],
       "news": [
         {
@@ -149,49 +150,21 @@
       "score": 59
     },
     {
-      "title": "India's semiconductor mission: which skills new fabs and OSATs need",
-      "topic": "India fabs / ISM",
-      "kind": "Seminar",
-      "skills": [
-        "Post-silicon validation",
-        "DFT (general)"
-      ],
-      "unconventional": false,
-      "news_count": 4,
-      "skill_value": 22.7,
-      "gap_skills": [
-        "Post-silicon validation",
-        "DFT (general)"
-      ],
-      "news": [
-        {
-          "title": "India's semiconductor ecosystem: From fabs to ecosystem leadership - EY",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdjdsSGVwb3dpNEdLWnJSZlV5eGRwcnY3Q05ZZmpsbjAzaVdPM1J5VnJLU052SjBtNWVBZkUyMHQwVDhENmxwNGl1MWMzdkJSbnNQNHFtRElraVNBUWxmUktvcDNENzktdG0tYXFzUXZOMFhwTU1qcHY2MUxQUXQ1aU0ySEtFVkJ0c2VsZ1FmZ2o1YXRzaklRVURWbUlCYmV2R3JNTUZVdWl2aS1LR01WdXFqVDNMck0?oc=5"
-        },
-        {
-          "title": "Semicon 2.0 to deepen India’s semiconductor ecosystem with focus on design, equipment, fabs, advanced packaging, R&D and talent - Press Information Bureau",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJaHZvSWsxMFlOVUt1NWRiTVBQQ0RCMG9laDVrSWY5cnhHY1hsd3NvbkdmTHlkTG1IZ0d2ZHBCNS1uSWlwMk5UWWlaWVNTWWduaWxvMkl0Vnd1TDdrQnhzd3RjQzJtWGh0NXI3dS05UVRncExoRTY0S25hQQ?oc=5"
-        }
-      ],
-      "score": 58
-    },
-    {
-      "title": "Battery management system board with cell balancing and CAN output",
+      "title": "Motor controller on a microcontroller with an RTOS",
       "topic": "EV / automotive electronics",
-      "kind": "MTP",
+      "kind": "Side project",
       "skills": [
+        "RTOS",
         "Embedded C",
-        "Microcontrollers",
-        "Automotive (CAN / AUTOSAR)",
-        "Analog circuits"
+        "Power electronics"
       ],
       "unconventional": false,
-      "news_count": 3,
-      "skill_value": 27.7,
+      "news_count": 6,
+      "skill_value": 33.3,
       "gap_skills": [
+        "RTOS",
         "Embedded C",
-        "Microcontrollers",
-        "Automotive (CAN / AUTOSAR)"
+        "Power electronics"
       ],
       "news": [
         {
@@ -216,8 +189,8 @@
         "Python"
       ],
       "unconventional": false,
-      "news_count": 1,
-      "skill_value": 36.7,
+      "news_count": 2,
+      "skill_value": 43.6,
       "gap_skills": [
         "Microcontrollers",
         "Embedded C",
@@ -230,7 +203,34 @@
           "link": "https://www.electronicsforu.com/special/comprehensive-overview-of-microchip-technologys-offering"
         }
       ],
-      "score": 55
+      "score": 56
+    },
+    {
+      "title": "India's semiconductor mission: which skills new fabs and OSATs need",
+      "topic": "India fabs / ISM",
+      "kind": "Seminar",
+      "skills": [
+        "Post-silicon validation",
+        "DFT (general)"
+      ],
+      "unconventional": false,
+      "news_count": 7,
+      "skill_value": 25.3,
+      "gap_skills": [
+        "Post-silicon validation",
+        "DFT (general)"
+      ],
+      "news": [
+        {
+          "title": "India's semiconductor ecosystem: From fabs to ecosystem leadership - EY",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdjdsSGVwb3dpNEdLWnJSZlV5eGRwcnY3Q05ZZmpsbjAzaVdPM1J5VnJLU052SjBtNWVBZkUyMHQwVDhENmxwNGl1MWMzdkJSbnNQNHFtRElraVNBUWxmUktvcDNENzktdG0tYXFzUXZOMFhwTU1qcHY2MUxQUXQ1aU0ySEtFVkJ0c2VsZ1FmZ2o1YXRzaklRVURWbUlCYmV2R3JNTUZVdWl2aS1LR01WdXFqVDNMck0?oc=5"
+        },
+        {
+          "title": "Semicon 2.0 to deepen India’s semiconductor ecosystem with focus on design, equipment, fabs, advanced packaging, R&D and talent - Press Information Bureau",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJaHZvSWsxMFlOVUt1NWRiTVBQQ0RCMG9laDVrSWY5cnhHY1hsd3NvbkdmTHlkTG1IZ0d2ZHBCNS1uSWlwMk5UWWlaWVNTWWduaWxvMkl0Vnd1TDdrQnhzd3RjQzJtWGh0NXI3dS05UVRncExoRTY0S25hQQ?oc=5"
+        }
+      ],
+      "score": 51
     },
     {
       "title": "Pipelined RISC-V core in Verilog, checked with assertions",
@@ -243,7 +243,7 @@
         "Formal verification"
       ],
       "unconventional": false,
-      "news_count": 2,
+      "news_count": 4,
       "skill_value": 28.7,
       "gap_skills": [
         "Verilog",
@@ -257,7 +257,7 @@
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM21KMEd5LVZnNnE4amk4aFNyOVN5bTRGT3YyelZwSTRNMnRSRUM4N1Z1amY2SlpBbHBjQ2dQUm82OTY4VlYwaHEyNEhRSWVvYU4zdFdSZ1B5d0RoU0dOZnQxRFRIODZIRjhPMjF0TjhvbVNjSlZhNFVrSEhLVGQ2aFZ0NHJOV1luM3drQUtfUVdfMUxHTndCeDdFYmE1X0hSY2s1cTJmVGFLNTgxQlAxNmJuNWdLcWl4UHZOT2lfbkdOb2JNQkMtWEp0TVQ?oc=5"
         }
       ],
-      "score": 52
+      "score": 45
     },
     {
       "title": "UVM testbench for a RISC-V core or a UART/SPI block",
@@ -270,7 +270,7 @@
         "Testbench"
       ],
       "unconventional": false,
-      "news_count": 2,
+      "news_count": 4,
       "skill_value": 28.3,
       "gap_skills": [
         "UVM",
@@ -284,7 +284,7 @@
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM21KMEd5LVZnNnE4amk4aFNyOVN5bTRGT3YyelZwSTRNMnRSRUM4N1Z1amY2SlpBbHBjQ2dQUm82OTY4VlYwaHEyNEhRSWVvYU4zdFdSZ1B5d0RoU0dOZnQxRFRIODZIRjhPMjF0TjhvbVNjSlZhNFVrSEhLVGQ2aFZ0NHJOV1luM3drQUtfUVdfMUxHTndCeDdFYmE1X0hSY2s1cTJmVGFLNTgxQlAxNmJuNWdLcWl4UHZOT2lfbkdOb2JNQkMtWEp0TVQ?oc=5"
         }
       ],
-      "score": 51
+      "score": 45
     },
     {
       "title": "GaN / SiC DC-DC converter with efficiency and EMI measurements",
@@ -297,8 +297,8 @@
         "Lab equipment"
       ],
       "unconventional": false,
-      "news_count": 2,
-      "skill_value": 23.7,
+      "news_count": 4,
+      "skill_value": 25.7,
       "gap_skills": [
         "Power electronics",
         "PCB design",
@@ -308,13 +308,9 @@
         {
           "title": "Wolfspeed CEO Robert Feurle on the Power of Vertical Integration, From Crystal to Chip",
           "link": "https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip/"
-        },
-        {
-          "title": "Chip Industry Week In Review",
-          "link": "https://semiengineering.com/chip-industry-week-in-review-167/"
         }
       ],
-      "score": 45
+      "score": 42
     },
     {
       "title": "Silicon photonics for chip-to-chip links (survey)",
@@ -325,23 +321,14 @@
         "Signal integrity"
       ],
       "unconventional": false,
-      "news_count": 3,
+      "news_count": 6,
       "skill_value": 17.4,
       "gap_skills": [
         "High-speed interfaces",
         "Signal integrity"
       ],
-      "news": [
-        {
-          "title": "Chip Industry Week In Review",
-          "link": "https://semiengineering.com/chip-industry-week-in-review-167/"
-        },
-        {
-          "title": "From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow",
-          "link": "https://semiengineering.com/from-polygons-back-to-geometry-completing-the-silicon-photonics-verification-flow/"
-        }
-      ],
-      "score": 44
+      "news": [],
+      "score": 39
     },
     {
       "title": "Open-source RTL-to-GDS flow (OpenLANE) on a small design",
@@ -354,7 +341,7 @@
         "Low power (UPF)"
       ],
       "unconventional": false,
-      "news_count": 2,
+      "news_count": 4,
       "skill_value": 15.0,
       "gap_skills": [
         "Synthesis",
@@ -371,7 +358,7 @@
           "link": "https://anysilicon.com/ramtera-challenges-the-cost-of-chip-design-with-calibre-correlated-physical-verification-and-an-integrated-place-and-route-solution/"
         }
       ],
-      "score": 34
+      "score": 30
     },
     {
       "title": "SRAM / memory controller design with timing analysis",
@@ -383,17 +370,12 @@
         "MBIST"
       ],
       "unconventional": false,
-      "news_count": 2,
+      "news_count": 5,
       "skill_value": 9.5,
       "gap_skills": [
         "RTL design"
       ],
-      "news": [
-        {
-          "title": "The Future Of Memory: Where HBM Goes Next",
-          "link": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/"
-        }
-      ],
+      "news": [],
       "score": 27
     },
     {
@@ -405,13 +387,18 @@
         "Analog IC design",
         "High-speed interfaces"
       ],
-      "news_count": 0,
+      "news_count": 1,
       "skill_value": 17.7,
       "gap_skills": [
         "Analog IC design",
         "High-speed interfaces"
       ],
-      "news": [],
+      "news": [
+        {
+          "title": "CEO Interview with Margot Blouin of Cadstrom",
+          "link": "https://semiwiki.com/ceo-interviews/377305-ceo-interview-with-margot-blouin-of-cadstrom/"
+        }
+      ],
       "score": 23
     },
     {
@@ -426,14 +413,14 @@
         "PCB design"
       ],
       "news_count": 0,
-      "skill_value": 16.3,
+      "skill_value": 19.3,
       "gap_skills": [
         "DSP",
         "Microcontrollers",
         "PCB design"
       ],
       "news": [],
-      "score": 21
+      "score": 22
     },
     {
       "title": "RF front-end or PLL study with phase-noise simulation",
@@ -445,7 +432,7 @@
         "DSP"
       ],
       "unconventional": false,
-      "news_count": 1,
+      "news_count": 2,
       "skill_value": 6.0,
       "gap_skills": [
         "Analog IC design",
@@ -457,7 +444,7 @@
           "link": "https://www.electronicsforu.com/news/a-linux-based-sdr-handheld-radio"
         }
       ],
-      "score": 15
+      "score": 13
     },
     {
       "title": "Low-power analog front-ends for biomedical sensing (survey)",
@@ -476,7 +463,7 @@
         "DSP"
       ],
       "news": [],
-      "score": 8
+      "score": 7
     }
   ]
 }

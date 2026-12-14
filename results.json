@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "areas": [
     {
       "area": "Board hardware",
-      "jobs": 45,
-      "avg_match": 72
+      "jobs": 52,
+      "avg_match": 73
     },
     {
       "area": "Embedded",
-      "jobs": 19,
-      "avg_match": 47
+      "jobs": 26,
+      "avg_match": 48
     },
     {
       "area": "Digital design",
@@ -31,9 +31,16 @@
     {
       "skill": "Post-silicon validation",
       "area": "Verification",
-      "jobs": 25,
+      "jobs": 29,
       "my_level": 1,
-      "priority": 16.7
+      "priority": 19.3
+    },
+    {
+      "skill": "Embedded C",
+      "area": "Embedded",
+      "jobs": 23,
+      "my_level": 1,
+      "priority": 15.3
     },
     {
       "skill": "High-speed interfaces",
@@ -45,9 +52,16 @@
     {
       "skill": "C++",
       "area": "Programming",
-      "jobs": 20,
+      "jobs": 22,
       "my_level": 1,
-      "priority": 13.3
+      "priority": 14.7
+    },
+    {
+      "skill": "Python",
+      "area": "Programming",
+      "jobs": 21,
+      "my_level": 1,
+      "priority": 14.0
     },
     {
       "skill": "SystemVerilog",
@@ -57,13 +71,6 @@
       "priority": 13.0
     },
     {
-      "skill": "Python",
-      "area": "Programming",
-      "jobs": 19,
-      "my_level": 1,
-      "priority": 12.7
-    },
-    {
       "skill": "Computer architecture",
       "area": "ML hardware",
       "jobs": 18,
@@ -71,18 +78,18 @@
       "priority": 12.0
     },
     {
-      "skill": "Embedded C",
-      "area": "Embedded",
-      "jobs": 18,
-      "my_level": 1,
-      "priority": 12.0
-    },
-    {
       "skill": "Automotive (CAN / AUTOSAR)",
       "area": "Embedded",
-      "jobs": 29,
+      "jobs": 34,
       "my_level": 2,
-      "priority": 9.7
+      "priority": 11.3
+    },
+    {
+      "skill": "Embedded Linux / drivers",
+      "area": "Embedded",
+      "jobs": 11,
+      "my_level": 0,
+      "priority": 11.0
     },
     {
       "skill": "RTL design",
@@ -99,10 +106,10 @@
       "priority": 9.0
     },
     {
-      "skill": "Embedded Linux / drivers",
-      "area": "Embedded",
-      "jobs": 9,
-      "my_level": 0,
+      "skill": "Power electronics",
+      "area": "Board hardware",
+      "jobs": 27,
+      "my_level": 2,
       "priority": 9.0
     },
     {
@@ -120,6 +127,13 @@
       "priority": 8.7
     },
     {
+      "skill": "Microcontrollers",
+      "area": "Embedded",
+      "jobs": 25,
+      "my_level": 2,
+      "priority": 8.3
+    },
+    {
       "skill": "UVM",
       "area": "Verification",
       "jobs": 8,
@@ -127,18 +141,11 @@
       "priority": 8.0
     },
     {
-      "skill": "Power electronics",
-      "area": "Board hardware",
-      "jobs": 23,
-      "my_level": 2,
-      "priority": 7.7
-    },
-    {
       "skill": "PCB design",
       "area": "Board hardware",
-      "jobs": 22,
+      "jobs": 24,
       "my_level": 2,
-      "priority": 7.3
+      "priority": 8.0
     },
     {
       "skill": "AMBA / AXI",
@@ -152,6 +159,13 @@
       "area": "Digital design",
       "jobs": 7,
       "my_level": 0,
+      "priority": 7.0
+    },
+    {
+      "skill": "Serial protocols",
+      "area": "Embedded",
+      "jobs": 21,
+      "my_level": 2,
       "priority": 7.0
     },
     {
@@ -176,13 +190,6 @@
       "priority": 6.0
     },
     {
-      "skill": "Serial protocols",
-      "area": "Embedded",
-      "jobs": 18,
-      "my_level": 2,
-      "priority": 6.0
-    },
-    {
       "skill": "ML / AI accelerators",
       "area": "ML hardware",
       "jobs": 6,
@@ -197,11 +204,11 @@
       "priority": 6.0
     },
     {
-      "skill": "Microcontrollers",
-      "area": "Embedded",
-      "jobs": 18,
-      "my_level": 2,
-      "priority": 6.0
+      "skill": "Emulation",
+      "area": "Verification",
+      "jobs": 10,
+      "my_level": 1.5,
+      "priority": 5.0
     },
     {
       "skill": "TCL",
@@ -211,25 +218,18 @@
       "priority": 5.0
     },
     {
+      "skill": "JTAG",
+      "area": "DFT",
+      "jobs": 7,
+      "my_level": 1,
+      "priority": 4.7
+    },
+    {
       "skill": "FPGA",
       "area": "Digital design",
       "jobs": 4,
       "my_level": 0,
       "priority": 4.0
-    },
-    {
-      "skill": "Emulation",
-      "area": "Verification",
-      "jobs": 7,
-      "my_level": 1.5,
-      "priority": 3.5
-    },
-    {
-      "skill": "JTAG",
-      "area": "DFT",
-      "jobs": 5,
-      "my_level": 1,
-      "priority": 3.3
     },
     {
       "skill": "Analog IC design",
@@ -297,35 +297,35 @@
     {
       "skill": "Schematic design",
       "area": "Board hardware",
-      "jobs": 39,
+      "jobs": 43,
       "my_level": 3,
       "priority": 0.0
     },
     {
       "skill": "Lab equipment",
       "area": "Board hardware",
-      "jobs": 12,
+      "jobs": 19,
       "my_level": 3,
       "priority": 0.0
     },
     {
       "skill": "Analog circuits",
       "area": "Board hardware",
-      "jobs": 7,
+      "jobs": 8,
       "my_level": 3,
       "priority": 0.0
     },
     {
       "skill": "Circuit simulation",
       "area": "Board hardware",
-      "jobs": 11,
+      "jobs": 13,
       "my_level": 3,
       "priority": 0.0
     },
     {
       "skill": "MATLAB",
       "area": "Programming",
-      "jobs": 9,
+      "jobs": 11,
       "my_level": 3,
       "priority": 0.0
     }
@@ -577,8 +577,8 @@
     {
       "company": "asteralabs",
       "title": "Principal Physical Design Engineer",
-      "location": "Ahmedabad, Gujarat, India",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4742864005",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4746472005",
       "skills": [
         "Verilog",
         "SystemVerilog",
@@ -597,8 +597,8 @@
     {
       "company": "asteralabs",
       "title": "Principal Physical Design Engineer",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4746472005",
+      "location": "Ahmedabad, Gujarat, India",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4742864005",
       "skills": [
         "Verilog",
         "SystemVerilog",
@@ -961,6 +961,203 @@
       ],
       "match": 32,
       "area": "Digital design"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior Hardware Technical lead",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166830398-senior-hardware-technical-lead",
+      "skills": [
+        "Schematic design",
+        "Lab equipment",
+        "Microcontrollers"
+      ],
+      "match": 89,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Embedded software developer",
+      "location": "coimbatore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829990-embedded-software-developer",
+      "skills": [
+        "JTAG",
+        "Embedded C",
+        "Embedded Linux / drivers",
+        "C++",
+        "Python"
+      ],
+      "match": 27,
+      "area": "Embedded"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Embedded software developer",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166830198-embedded-software-developer",
+      "skills": [
+        "JTAG",
+        "Embedded C",
+        "Embedded Linux / drivers",
+        "C++",
+        "Python"
+      ],
+      "match": 27,
+      "area": "Embedded"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior Technical lead for microcontroller/SoC hardware application development",
+      "location": "bengaluru, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829424-senior-technical-lead-for-microcontroller-soc-hardware-application-development",
+      "skills": [
+        "Emulation",
+        "Post-silicon validation",
+        "Lab equipment",
+        "Embedded C",
+        "Microcontrollers",
+        "Serial protocols",
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 60,
+      "area": "Embedded"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior Technical lead for microcontroller/SoC hardware application development",
+      "location": "bengaluru, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166830058-senior-technical-lead-for-microcontroller-soc-hardware-application-development",
+      "skills": [
+        "Emulation",
+        "Post-silicon validation",
+        "Lab equipment",
+        "Embedded C",
+        "Microcontrollers",
+        "Serial protocols",
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 60,
+      "area": "Embedded"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Hardware Architect (MS/ENG-HWP1-XC)",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829688-hardware-architect-ms-eng-hwp1-xc-",
+      "skills": [
+        "Schematic design",
+        "Lab equipment",
+        "Microcontrollers"
+      ],
+      "match": 89,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Hardware Safety Engineer",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829548-hardware-safety-engineer",
+      "skills": [
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 67,
+      "area": "Embedded"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Hardware Safety Engineer",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829368-hardware-safety-engineer",
+      "skills": [
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 67,
+      "area": "Embedded"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior Hardware Technical lead",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166829199-senior-hardware-technical-lead",
+      "skills": [
+        "Schematic design",
+        "Lab equipment",
+        "Microcontrollers"
+      ],
+      "match": 89,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior Power electronics engineer",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828968-senior-power-electronics-engineer",
+      "skills": [
+        "Power electronics"
+      ],
+      "match": 67,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior Power electronics design engineer",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828928-senior-power-electronics-design-engineer",
+      "skills": [
+        "Power electronics",
+        "Circuit simulation",
+        "MATLAB"
+      ],
+      "match": 89,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Power Electronics - Senior Hardware Engineer",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828758-power-electronics-senior-hardware-engineer",
+      "skills": [
+        "Post-silicon validation",
+        "Schematic design",
+        "PCB design",
+        "Power electronics"
+      ],
+      "match": 67,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Senior Power Electronics Hardware Design Engineer",
+      "location": "bangalore, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828650-senior-power-electronics-hardware-design-engineer",
+      "skills": [
+        "PCB design",
+        "Analog circuits",
+        "Power electronics",
+        "Circuit simulation",
+        "Lab equipment",
+        "Microcontrollers",
+        "MATLAB"
+      ],
+      "match": 86,
+      "area": "Board hardware"
+    },
+    {
+      "company": "BoschGroup",
+      "title": "Architect Microcontroller/SoC hardware application development",
+      "location": "bengaluru, , India",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166828308-architect-microcontroller-soc-hardware-application-development",
+      "skills": [
+        "Emulation",
+        "Post-silicon validation",
+        "Lab equipment",
+        "Embedded C",
+        "Microcontrollers",
+        "Serial protocols",
+        "Automotive (CAN / AUTOSAR)"
+      ],
+      "match": 60,
+      "area": "Embedded"
     },
     {
       "company": "BoschGroup",
@@ -1740,14 +1937,14 @@
       "name": "Embedded Systems Design",
       "group": "Sem 2 core",
       "core": true,
-      "score": 53.0,
+      "score": 61.6,
       "skills": [
         "Embedded C",
-        "RTOS",
         "Embedded Linux / drivers",
-        "AMBA / AXI",
+        "RTOS",
         "Microcontrollers",
         "Serial protocols",
+        "AMBA / AXI",
         "FPGA"
       ],
       "url": "https://www.ee.iitb.ac.in/academics/courses/EE712/",
@@ -1758,13 +1955,13 @@
       "name": "VLSI Design Lab",
       "group": "Sem 2 core",
       "core": true,
-      "score": 51.5,
+      "score": 52.5,
       "skills": [
         "Computer architecture",
         "RTL design",
         "Synthesis",
-        "Verilog",
         "Serial protocols",
+        "Verilog",
         "FPGA",
         "Signal integrity",
         "Testbench",
@@ -1778,10 +1975,10 @@
       "name": "Internet of Things",
       "group": "Sem 2 core",
       "core": true,
-      "score": 39.7,
+      "score": 47.6,
       "skills": [
-        "Python",
         "Embedded C",
+        "Python",
         "Microcontrollers",
         "Serial protocols",
         "DSP"
@@ -1794,7 +1991,7 @@
       "name": "Microprocessor Applications in Power Electronics",
       "group": "Elective I/III",
       "core": false,
-      "score": 43.7,
+      "score": 50.6,
       "skills": [
         "Embedded C",
         "Computer architecture",
@@ -1811,7 +2008,7 @@
       "name": "Systems Design",
       "group": "Other EE (PG)",
       "core": false,
-      "score": 41.9,
+      "score": 43.2,
       "skills": [
         "Computer architecture",
         "RTL design",
@@ -1845,12 +2042,12 @@
       "name": "DSP System Design and Implementation",
       "group": "Sem 1 core",
       "core": true,
-      "score": 36.2,
+      "score": 39.8,
       "skills": [
         "RTL design",
         "Power electronics",
-        "Verilog",
         "Microcontrollers",
+        "Verilog",
         "FPGA",
         "DSP"
       ],
@@ -1862,12 +2059,12 @@
       "name": "Processor Design",
       "group": "Elective I/III",
       "core": false,
-      "score": 34.8,
+      "score": 37.1,
       "skills": [
         "Computer architecture",
         "RTL design",
-        "Verilog",
         "Microcontrollers",
+        "Verilog",
         "Testbench"
       ],
       "url": "https://www.ee.iitb.ac.in/academics/courses/EE739/",
@@ -1878,7 +2075,7 @@
       "name": "Advanced Topics in Computer Architecture",
       "group": "Elective I/III",
       "core": false,
-      "score": 25.3,
+      "score": 26.7,
       "skills": [
         "C++",
         "Computer architecture"
@@ -1891,7 +2088,7 @@
       "name": "Electronic System Design",
       "group": "Sem 1 core",
       "core": true,
-      "score": 21.7,
+      "score": 22.4,
       "skills": [
         "EMI / EMC",
         "PCB design",
@@ -1916,6 +2113,46 @@
       "label": "Additional learning"
     },
     {
+      "code": "EE637",
+      "name": "Microprocessors and Microcomputers",
+      "group": "Other EE (PG)",
+      "core": false,
+      "score": 20.3,
+      "skills": [
+        "Computer architecture",
+        "Microcontrollers"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE637/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE769",
+      "name": "Introduction to Machine Learning",
+      "group": "Sem 2 core",
+      "core": true,
+      "score": 20.0,
+      "skills": [
+        "Python",
+        "ML / AI accelerators"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE769/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE7004",
+      "name": "Power Electronic Converter Hardware Design",
+      "group": "Other EE (PG)",
+      "core": false,
+      "score": 19.7,
+      "skills": [
+        "Power electronics",
+        "PCB design",
+        "Signal integrity"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE7004/",
+      "label": "Additional learning"
+    },
+    {
       "code": "EE789",
       "name": "Algorithmic Design of Digital Systems",
       "group": "Elective I/III",
@@ -1930,24 +2167,11 @@
       "label": "Additional learning"
     },
     {
-      "code": "EE769",
-      "name": "Introduction to Machine Learning",
-      "group": "Sem 2 core",
-      "core": true,
-      "score": 18.7,
-      "skills": [
-        "Python",
-        "ML / AI accelerators"
-      ],
-      "url": "https://www.ee.iitb.ac.in/academics/courses/EE769/",
-      "label": "Additional learning"
-    },
-    {
       "code": "EE785",
       "name": "Electromagnetic Interference and Compatibility",
       "group": "Other EE (PG)",
       "core": false,
-      "score": 18.7,
+      "score": 19.4,
       "skills": [
         "EMI / EMC",
         "PCB design",
@@ -1957,38 +2181,11 @@
       "label": "Additional learning"
     },
     {
-      "code": "EE637",
-      "name": "Microprocessors and Microcomputers",
-      "group": "Other EE (PG)",
-      "core": false,
-      "score": 18.0,
-      "skills": [
-        "Computer architecture",
-        "Microcontrollers"
-      ],
-      "url": "https://www.ee.iitb.ac.in/academics/courses/EE637/",
-      "label": "Additional learning"
-    },
-    {
-      "code": "EE7004",
-      "name": "Power Electronic Converter Hardware Design",
-      "group": "Other EE (PG)",
-      "core": false,
-      "score": 17.7,
-      "skills": [
-        "Power electronics",
-        "PCB design",
-        "Signal integrity"
-      ],
-      "url": "https://www.ee.iitb.ac.in/academics/courses/EE7004/",
-      "label": "Additional learning"
-    },
-    {
       "code": "EE610",
       "name": "Image Processing",
       "group": "Elective I/III",
       "core": false,
-      "score": 15.7,
+      "score": 17.0,
       "skills": [
         "Python",
         "DSP"
@@ -2013,7 +2210,7 @@
       "name": "Computer Vision",
       "group": "Elective I/III",
       "core": false,
-      "score": 12.7,
+      "score": 14.0,
       "skills": [
         "Python"
       ],
@@ -2025,7 +2222,7 @@
       "name": "Computational Techniques in Electrical Engineering",
       "group": "Other EE (PG)",
       "core": false,
-      "score": 12.7,
+      "score": 14.0,
       "skills": [
         "Python"
       ],
@@ -2037,7 +2234,7 @@
       "name": "Power Electronics - II",
       "group": "Other EE (PG)",
       "core": false,
-      "score": 10.7,
+      "score": 12.0,
       "skills": [
         "Power electronics",
         "DSP"
@@ -2050,7 +2247,7 @@
       "name": "Electric Drives",
       "group": "Other EE (PG)",
       "core": false,
-      "score": 10.7,
+      "score": 12.0,
       "skills": [
         "Power electronics",
         "Analog IC design"
@@ -2063,7 +2260,7 @@
       "name": "Power Electronic Converters for Renewable Energy",
       "group": "Other EE (PG)",
       "core": false,
-      "score": 10.7,
+      "score": 12.0,
       "skills": [
         "Power electronics",
         "Analog IC design"
@@ -2076,7 +2273,7 @@
       "name": "Application of Power Electronics to Power Systems",
       "group": "Other EE (PG)",
       "core": false,
-      "score": 10.4,
+      "score": 11.7,
       "skills": [
         "Power electronics",
         "Signal integrity"
@@ -2089,7 +2286,7 @@
       "name": "Simulation of Power System Transients",
       "group": "Other EE (PG)",
       "core": false,
-      "score": 10.4,
+      "score": 11.7,
       "skills": [
         "Power electronics",
         "Signal integrity"
@@ -2124,6 +2321,78 @@
       "label": "Additional learning"
     },
     {
+      "code": "EE6108",
+      "name": "Advanced Electrical Machine Design",
+      "group": "Other EE (PG)",
+      "core": false,
+      "score": 9.0,
+      "skills": [
+        "Power electronics"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE6108/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE6109",
+      "name": "EV Powertrains (EVP)",
+      "group": "Other EE (PG)",
+      "core": false,
+      "score": 9.0,
+      "skills": [
+        "Power electronics"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE6109/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE653",
+      "name": "Power Electronics -I",
+      "group": "Other EE (PG)",
+      "core": false,
+      "score": 9.0,
+      "skills": [
+        "Power electronics"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE653/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE673",
+      "name": "Power Systems & Power Electronics Laboratory",
+      "group": "Other EE (PG)",
+      "core": false,
+      "score": 9.0,
+      "skills": [
+        "Power electronics"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE673/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE713",
+      "name": "Circuit Simulation in Power Electronics",
+      "group": "Other EE (PG)",
+      "core": false,
+      "score": 9.0,
+      "skills": [
+        "Power electronics"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE713/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE753",
+      "name": "High Power Converters and their Utility Applications",
+      "group": "Other EE (PG)",
+      "core": false,
+      "score": 9.0,
+      "skills": [
+        "Power electronics"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE753/",
+      "label": "Additional learning"
+    },
+    {
       "code": "EE771",
       "name": "Recent Topics in Analytical Signal Processing",
       "group": "Other EE (PG)",
@@ -2151,87 +2420,27 @@
       "label": "Additional learning"
     },
     {
-      "code": "EE6108",
-      "name": "Advanced Electrical Machine Design",
-      "group": "Other EE (PG)",
-      "core": false,
-      "score": 7.7,
-      "skills": [
-        "Power electronics"
-      ],
-      "url": "https://www.ee.iitb.ac.in/academics/courses/EE6108/",
-      "label": "Additional learning"
-    },
-    {
-      "code": "EE6109",
-      "name": "EV Powertrains (EVP)",
-      "group": "Other EE (PG)",
-      "core": false,
-      "score": 7.7,
-      "skills": [
-        "Power electronics"
-      ],
-      "url": "https://www.ee.iitb.ac.in/academics/courses/EE6109/",
-      "label": "Additional learning"
-    },
-    {
-      "code": "EE653",
-      "name": "Power Electronics -I",
-      "group": "Other EE (PG)",
-      "core": false,
-      "score": 7.7,
-      "skills": [
-        "Power electronics"
-      ],
-      "url": "https://www.ee.iitb.ac.in/academics/courses/EE653/",
-      "label": "Additional learning"
-    },
-    {
-      "code": "EE673",
-      "name": "Power Systems & Power Electronics Laboratory",
-      "group": "Other EE (PG)",
-      "core": false,
-      "score": 7.7,
-      "skills": [
-        "Power electronics"
-      ],
-      "url": "https://www.ee.iitb.ac.in/academics/courses/EE673/",
-      "label": "Additional learning"
-    },
-    {
-      "code": "EE713",
-      "name": "Circuit Simulation in Power Electronics",
-      "group": "Other EE (PG)",
-      "core": false,
-      "score": 7.7,
-      "skills": [
-        "Power electronics"
-      ],
-      "url": "https://www.ee.iitb.ac.in/academics/courses/EE713/",
-      "label": "Additional learning"
-    },
-    {
-      "code": "EE753",
-      "name": "High Power Converters and their Utility Applications",
-      "group": "Other EE (PG)",
-      "core": false,
-      "score": 7.7,
-      "skills": [
-        "Power electronics"
-      ],
-      "url": "https://www.ee.iitb.ac.in/academics/courses/EE753/",
-      "label": "Additional learning"
-    },
-    {
       "code": "EE617",
       "name": "Sensors in Instrumentation",
       "group": "Sem 1 core",
       "core": true,
-      "score": 6.0,
+      "score": 8.3,
       "skills": [
         "Microcontrollers"
       ],
       "url": "https://www.ee.iitb.ac.in/academics/courses/EE617/",
+      "label": "Additional learning"
+    },
+    {
+      "code": "EE639",
+      "name": "Microprocessor Lab",
+      "group": "Other EE (PG)",
+      "core": false,
+      "score": 8.3,
+      "skills": [
+        "Microcontrollers"
+      ],
+      "url": "https://www.ee.iitb.ac.in/academics/courses/EE639/",
       "label": "Additional learning"
     },
     {
@@ -2245,18 +2454,6 @@
         "DSP"
       ],
       "url": "https://www.ee.iitb.ac.in/academics/courses/EE631/",
-      "label": "Additional learning"
-    },
-    {
-      "code": "EE639",
-      "name": "Microprocessor Lab",
-      "group": "Other EE (PG)",
-      "core": false,
-      "score": 6.0,
-      "skills": [
-        "Microcontrollers"
-      ],
-      "url": "https://www.ee.iitb.ac.in/academics/courses/EE639/",
       "label": "Additional learning"
     },
     {
@@ -3410,8 +3607,8 @@
   "profiles": [
     {
       "profile": "Board hardware",
-      "jobs": 45,
-      "match": 72,
+      "jobs": 52,
+      "match": 73,
       "readiness": 81,
       "missing": [
         "PCB design",
@@ -3484,8 +3681,8 @@
     },
     {
       "profile": "Embedded",
-      "jobs": 19,
-      "match": 47,
+      "jobs": 26,
+      "match": 48,
       "readiness": 39,
       "missing": [
         "RTOS",
